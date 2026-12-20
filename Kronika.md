@@ -1,0 +1,819 @@
+# Krzemieniewo. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## 1354–1378 · Dziesięć włók, za które nie trzeba było płacić
+
+W listopadzie 1354 roku wielki mistrz krzyżacki nadał w Krzemieniewie 64 włóki. Kiedy ponownie zmierzono ziemię, wyszło o dziesięć więcej. Zachował się dokument, w którym komtur rozstrzyga, kto odniesie korzyść z tej pomyłki i kto poniesie stratę, gdyby mierniczy jeszcze raz zmienił zdanie. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Jak daleko sięga historia osady?
+
+Gminny wykaz stanowisk archeologicznych wymienia w obrębie Krzemieniewa ślady osadnictwa pradziejowego, kultury wielbarskiej i wczesnego średniowiecza. Przy numerze 27-28/A13 widnieje wczesnośredniowieczna osada. Sam wykaz nie dowodzi ciągłości zabudowy w miejscu późniejszej wsi. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+![Zanim pojawiła się nazwa](assets/plan52.jpg)
+
+Pozycje od 114. W rubrykach obok miejscowości podano rodzaj i chronologię znaleziska. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+Gmina wywodzi osadę z czasów książąt pomorskich. Wiktor Zybajło uważał, że Krzyżacy założyli wieś od podstaw. Najpewniejsza data dotyczy czynności prawnej. Dokument z 1354 roku pozwala wskazać wystawcę, odbiorcę, obszar i warunki nadania. [1](https://czarne.pl/solestwo-krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Człuchów, 15 listopada 1354
+
+Winrich von Kniprode nadał Hermanowi Schutsakowi i jego spadkobiercom ziemię na prawie chełmińskim. Do 64 włók wliczono jeziora. W zamian posiadacz miał stawać do służby wojskowej w zbroi i uczestniczyć w budowie, naprawianiu oraz burzeniu umocnień. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+![Numer 47. Nadanie dla Hermana](assets/p80.jpg)
+
+Liczbę włók zapisano rzymskimi cyframi LXIIII. To strona wydania źródłowego z 1921 roku. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+W dokumencie znalazła się ocena jakości tutejszych pól. Ze względu na słabą ziemię zakon poprzestał na jednej mierze owsa z włóki na świętego Marcina, 11 listopada. Osobno wspomniano o należności dla biskupa. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Świadkowie i data](assets/p81.jpg)
+
+Wśród świadków występują skarbnik Johan von Langerak i komtur człuchowski Henryk von Thabach. Niżej zaczyna się już następny dokument. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Święto Jakuba, 25 lipca 1378
+
+Z nadwyżki gruntu, zwanej po niemiecku *Übermaß*, skorzystał Jakub Kruse. Komtur człuchowski Konrad von Walrode, znany też jako Konrad Wallenrod, dołączył mu dodatkowe włóki do starszego nadania. Miały pomóc w wykonywaniu dotychczasowych obowiązków. Nie naliczono od nich nowej daniny w owsie, robocizny ani odrębnej służby. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+![Numer 120. Ziemia po ponownym pomiarze](assets/p151.jpg)
+
+W przywileju wraca liczba 64, po niej dodatkowe dziesięć włók. Dalsza nadwyżka przypadłaby posiadaczowi. Ewentualnego niedoboru zakon nie wyrówna. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Koniec dokumentu](assets/p152.jpg)
+
+Listę świadków zamykają ludzie związani z administracją zakonu. Wśród nich Sybold Lewe z Lędyczka. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Oba nadania w jednym wykazie](assets/lor56.jpg)
+
+Friedrich Lorentz zestawił pod hasłem Krummensee Hermanna Schutsaka i Jakuba Krusego. W indeksach przydadzą się różne pisownie ich nazwisk. [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+## 1410–1772 · Kto czyścił kominy we dworze
+
+Dwie gęsi, dwie kury i trzy talary rocznie. Taką daninę pamięta z czasów Wrancke-Demińskich opis gospodarstw w Krzemieniewie. Ponadto każdy gospodarz musiał się liczyć z tym, że przyjdzie na niego kolej czyszczenia dworskich kominów. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+### Trzy wsie i trzy parafie
+
+W 1410 roku dziekan Mikołaj zaliczał tutejszy kościół do dekanatu chojnickiego. Po pokoju toruńskim w 1466 roku okolica znalazła się w Prusach Królewskich. W drugiej połowie XVI wieku Domisław był wsią królewską, Krzemieniewo i Sierpowo należały do szlachty. Każda z tych trzech wsi miała własną parafię. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+### Jak stary jest kościół w kratę?
+
+![Kościół Chrystusa Króla Wszechświata](assets/foto7.webp)
+
+Ciemne belki wydzielają jasne pola ścian. Po prawej drewniana wieża. Zdjęcie MOs810, Wikimedia Commons, CC BY-SA 4.0. [30](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(7).JPG)
+
+W rejestrze przy kościele widnieją rok 1629 i przebudowa w drugiej połowie XVIII wieku. Narodowy Instytut Dziedzictwa obejmuje datowaniem XVII i XVIII wiek. Diecezja wskazuje koniec XVIII stulecia. Wpis do rejestru zabytków nosi datę 21 lutego 1959 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [27](https://zabytek.pl/pl/obiekty/krzemieniewo-kosciol-par-pw-chrystusa-krola) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+![Dwie daty w wykazie zabytków](assets/plan23.jpg)
+
+Wiersz dotyczący świątyni w Krzemieniewie. Numer rejestru 102, dawniej 68. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+![Szczyt kościoła](assets/foto6.webp)
+
+Poziome rygle i ukośne zastrzały najlepiej widać od tej strony. Zdjęcie MOs810, Wikimedia Commons, CC BY-SA 4.0. [32](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(6).JPG)
+
+### Ile kosztowała wolność
+
+W drugiej połowie XVI wieku J. Kleist posiadał tu 40 włók. Późniejszy właściciel z tej rodziny, Egidiusz, uwolnił z poddaństwa miejscowego chłopa Marundę za 55 talarów. Tyle podaje Wiktor Zybajło. W jego opisie dzierżawca płacił 20 talarów czynszu rocznie oraz oddawał drób. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+Inaczej rozliczano pańszczyznę. W tygodniu wypadał dzień pracy konnej i pięć dni ręcznej. W żniwa angażowano również rodzinę. Zybajło pisze o dwóch pomocnikach, gmina o dwóch osobach razem. Zybajło i gmina podają po trzy talary od gospodarza, artykuł w „Kawalierze” dwa. Kwotę warto sprawdzić w inwentarzu. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
+
+### Dorpowscy i Kleistowie pod jednym adresem
+
+Klucz do pozornej sprzeczności kryje się w podziale dóbr na części A i B. Dionizy Dorpowski, królewski poczmistrz, kupił w 1767 roku część A. Friedrich Wilhelm von Kleist zachował część B. W 1772 roku przeszła na jego synów Wilhelma Franza i Karla Friedricha. Zabezpieczone na majątku prawa miały także kobiety i dzieci, w tym żona Dorpowskiego z siedmiorgiem dzieci. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
+
+W 1772 roku po pierwszym rozbiorze Prusy przejęły ziemię człuchowską. W aktach gruntowych z następnych dziesięcioleci warto szukać inwentarzy i zapisów długów. Szczecińskie archiwum opisuje łącznie dziesięć jednostek z lat 1776–1852 dla Krzemieniewa, Skowarnek i Uniechowa. [9](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/69555) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+## 1772–1889 · Dwóch Petterów i dwie pisownie wsi
+
+Przy jednym Petterze Pankeninie dopisano „Sr.”, przy drugim „Jr.”. Obu znajdziemy w indeksie katastru Prus Zachodnich z lat 1772–1773. Gdy zajrzeć pod inną nazwę wsi, znów pojawiają się dwaj Petterowie. Tym razem bez rozróżnienia wieku. [13](https://www.odessa3.org/collections/land/wprussia/) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt)
+
+### Crummensee i zagadka Brunmunsie
+
+W alfabetycznym indeksie Reubena Drefsa warto wyszukać *Crummensee* w okręgu Hammerstein, powiat Schlochau. Pod tą nazwą znajdują się 33 wpisy z oznaczeniami 18113044, 6041, 30, 5. Dwa identyczne wiersze z nazwiskiem Klutsche mają w miejscu imienia znak zapytania. Nie da się na tej podstawie policzyć rodzin. [13](https://www.odessa3.org/collections/land/wprussia/) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt)
+
+Pod nazwą *Brunmunsie*, z tym samym okręgiem i numerem 18113044, występuje 31 wpisów z innym odsyłaczem, 6039, 116, 6. W obu seriach znaleźli się m.in. Jacob Kohlmeier, Martin Larrau, Michel Marun i Jacob Schulke. W obu występują także wpisy Auanten, Kopke i Ramel. [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [19](https://www.odessa3.org/collections/land/wprussia/link/kk-l.txt) [20](https://www.odessa3.org/collections/land/wprussia/link/kk-m.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [14](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt) [18](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) [22](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
+
+Pozostałe pary warto czytać na głos. Peter Dumcke i Peter Dumske. Johan Hinte i Johan Kinte. Lorentz Semcro i Larentz Simero. Peter Warncke i Peter Warnske. W jednym szeregu widzimy nazwisko Michel z imieniem Andreas, w drugim nazwisko Andreas z imieniem Michel. [15](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [24](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt) [25](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [20](https://www.odessa3.org/collections/land/wprussia/link/kk-m.txt) [14](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt)
+
+Zbieżność jest na tyle duża, że najpewniej chodzi o dwa opracowania danych z tej samej wsi. Pozostaje porównać obie podstawy rękopiśmienne. Nazwisk nie sumujemy. Nie ma też pewności, czy Michel Marun był krewnym wspomnianego wcześniej Marundy. [13](https://www.odessa3.org/collections/land/wprussia/) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+### Dwóch braci w pruskich mundurach
+
+Dionizy Dorpowski, dawny polski pułkownik, pełnił później urząd landrata chojnickiego. Zmarł 28 marca 1806 roku w Krzemieniewie. Miejscowe opracowania różnią się w sprawie wprowadzenia czynszu w zamian za pracę. Gmina przypisuje to Dionizemu, Zybajło majorowi Zygmuntowi. Artykuł w „Kawalierze” wskazuje dokładniej na Franciszka Zygmunta. Zybajło odnotował też uwłaszczenie w 1828 roku i dalsze ciężary gospodarzy. [10](https://de.wikipedia.org/wiki/Dionysius_von_Dorpowski) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+W rodzinie Franza Sigismunda von Dorpowskiego i Henriette z domu von der Goltz urodzili się tu dwaj późniejsi generałowie pruscy. Karl Albrecht Hermann przyszedł na świat 9 grudnia 1804 roku. Do 21. pułku piechoty trafił w 1821 roku. Zmarł w Poczdamie w roku 1885. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [11](https://de.wikipedia.org/wiki/Karl_von_Dorpowski)
+
+Adolf Karl Julius, urodzony 11 września 1811 roku, uczył się w korpusach kadetów w Poczdamie i Berlinie. W latach 1837–1840 sam uczył w szkole 14. Dywizji. Dosłużył się stopnia generała porucznika. Zmarł w Berlinie w 1895 roku. [12](https://de.wikipedia.org/wiki/Adolf_von_Dorpowski) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
+
+### Wieś, dwór i cegielnia
+
+W 1789 roku Goldbeck odnotował tu 30 dymów. W 1818 roku w majątku głównym zapisano 37 dymów i 204 osoby. Dym oznaczał dom z paleniskiem. W książce Jacobsona z 1868 roku zabudowania trzeba już rozdzielić według funkcji. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
+![Pola i zabudowania](assets/jacob220.jpg)
+
+Powierzchnię podano w morgach magdeburskich. Dla wsi 1859,57, dla majątku 3959,95. Cegielnia, czyli Ziegelei, dostała osobny wiersz. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
+![414 osób w głównym wierszu](assets/jacob221.jpg)
+
+Spośród 111 budynków 43 były mieszkalne. W osobnej pozycji cegielni widnieją dwa budynki, w tym jeden mieszkalny, oraz trzy osoby. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
+W głównym wierszu było 402 ewangelików i sześcioro katolików. Dla pozostałych sześciu osób ta część tabeli nie daje podstawy do określenia wyznania. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Pierwsze organy
+
+W 1827 roku Krzemieniewo i Sierpowo weszły w skład ewangelickiej parafii w Lędyczku. W 1871 roku ze zborem w Krzemieniewie związano na stałe również ewangelików ze Skowarnek. Dwa lata później Holtz ze Skowarnek wyłożył 50 talarów na remont wnętrza. Stendell dostarczył materiały. Same organy kosztowały 380 talarów. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+![Trzy okna](assets/foto8.webp)
+
+Zbliżenie ściany ryglowej. Zdjęcie MOs810, Wikimedia Commons, CC BY-SA 4.0. [33](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo).JPG)
+
+Harnoch powiązał instrument z remontem w 1873 roku. Katalog elbląskiej firmy Augusta Terletzkiego podaje 1875 rok i osiem głosów. W inwentarzu zabytków z 1887 roku pojawiają się także dwa dzwony i mosiężna misa chrzcielna o średnicy pół metra. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+### Dwie strony i jeszcze dwie
+
+1 grudnia 1885 roku spisano gminę wiejską i obszar dworski oddzielnie. W pierwszej jednostce mieszkało 279 osób, w drugiej 262. Razem 541 osób w 106 gospodarstwach domowych. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Gmina wiejska, numer 46](assets/spis160.jpg)
+
+Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![39 domów i 57 gospodarstw](assets/spis161.jpg)
+
+140 mężczyzn i 139 kobiet. Spisano 257 ewangelików, 13 katolików i 9 osób wyznania mojżeszowego. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Obszar dworski, numer 113](assets/s171.jpg)
+
+1011 ha. Właściwego wiersza trzeba szukać w dalszej części powiatu. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![19 domów i 49 gospodarstw](assets/s172.jpg)
+
+125 mężczyzn i 137 kobiet. Wśród nich 259 ewangelików i troje katolików. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Szkoła Alberta Steinhausa
+
+W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym wymienionym nauczycielem był Albert Steinhaus. Urodzony 6 kwietnia 1860 roku, ukończył w 1880 roku seminarium nauczycielskie w Debrznie, ówczesnym Preußisch Friedland. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+![Nauczyciel, pastor i patron](assets/pom91.jpg)
+
+Przy pozycji 23 obok Steinhausa figurują pastor Müller z Lędyczka i właściciel ziemski Stendell. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+### Aleja lipowa i dziedziniec
+
+Gmina opisuje parterowy murowany dwór z połowy XIX wieku, do którego wiodła aleja lipowa. W programie opieki nad zabytkami pojawia się pałac z 1889 roku i pozostałości założenia po północnej stronie wsi. Nie wiadomo, czy druga data oznacza przebudowę, czy budowę kolejnej siedziby. [1](https://czarne.pl/solestwo-krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+![Zespół majątku](assets/plan33.jpg)
+
+Opis sporządzony dla programu na lata 2015–2018 pozwala umiejscowić podwórze względem dawnej wsi. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+## 1900–1945 · Od szkolnego wykazu do księgi pamięci
+
+Budynek szkolny datuje się na rok 1900. O samej szkole można opowiedzieć znacznie dłuższą historię. W archiwum w Pile zachowało się pięć teczek. Najwcześniejsza zaczyna się w 1809 roku, ostatnia sięga roku 1943. Daty graniczne akt nie wyznaczają początku ani końca nauki we wsi. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Gmina i majątek w 1910 roku
+
+1 grudnia spisano 261 osób w gminie i 153 na obszarze dworskim. Razem 414. Choć ta sama liczba wystąpiła w książce z 1868 roku, granice i sposób wydzielania przysiółków wymagają każdorazowego sprawdzenia. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
+![Numer 47. Gmina](assets/l64a.jpg)
+
+125 mężczyzn i 136 kobiet. W następnym wycinku ten sam wiersz po drugiej stronie rozkładówki. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Dokąd po metrykę](assets/l65a.jpg)
+
+Dla obu wyznań wskazano różne miejsca. Krummensee i Heinrichswalde. Miejscowy urząd stanu cywilnego występuje jako Krummensee. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Numer 117. Majątek](assets/l66.jpg)
+
+68 mężczyzn i 85 kobiet. Oznaczenie Gutsbezirk odróżnia ten wpis od gminy wiejskiej. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Urzędy dla obszaru dworskiego](assets/l67.jpg)
+
+Osobny wiersz w spisie, te same miejscowości w rubrykach dotyczących kościołów i urzędu stanu cywilnego. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+### Pieniądze na drogę do Krummensee
+
+Tuż przed Bożym Narodzeniem 1911 roku „Die Presse” donosiła o przyznaniu powiatowi 18 292 marek na przedłużenie drogi biegnącej przez Wyczechy i Domisław. Właśnie Krzemieniewo miało być kolejnym punktem na trasie. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+
+![Szosa w prasie](assets/pr.jpg)
+
+W druku warto odszukać sąsiadujące nazwy Geglenfelde, Domslaff i Krummensee. Zawiadomienie dotyczy dofinansowania. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+
+W latach 1917–1918 w wykazie członków Towarzystwa Naukowego w Toruniu przy tej wsi pojawił się Leon Raszkowski. Wiktor Zybajło, który zwrócił uwagę na wpis, pozostawił otwartą kwestię jego zawodu. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+### Dzwon ze stali
+
+W czasie pierwszej wojny światowej oddano dzwon z brązu. W 1925 roku odlano na jego miejsce stalowy. Fritz Mertinat zanotował w latach 1941–1942 wagę 460 kilogramów i metr średnicy. To dane o konkretnym dzwonie. Losy pozostałych wymagają dalszych ustaleń. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+![Wejście pod wieżą](assets/foto3.webp)
+
+Na tle pionowych desek wyróżniają się rzeźbione drzwi. Zdjęcie MOs810, Wikimedia Commons, CC BY-SA 4.0. [31](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(3).JPG)
+
+### Gdzie kończyło się Krummensee?
+
+W leksykonie wydanym w 1930 roku pod jedną nazwą znalazły się również Amalienruh, czyli Malinowo, oraz zabudowania robotników leśnych Birkenbusch i Lindenhof. Wykaz łączy wyniki spisu z 16 czerwca 1925 roku z późniejszym podziałem administracyjnym. [40](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+![464 osoby i 64 domy](assets/lex.jpg)
+
+Nr 39 i przypis u dołu strony. 98 gospodarstw domowych. Wśród mieszkańców 438 ewangelików i 22 katolików. [40](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+![Crummensee przez C](assets/klasa.jpg)
+
+1 maja szkoła miała jedną klasę. W pozycji 67 znajdziemy 23 chłopców i 22 dziewczynki. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+W 1933 roku gmina liczyła 427 mieszkańców, w 1939 roku 428. Na początku 1945 roku do okręgu urzędowego Krummensee należały też Domisław, Sierpowo i Sokole. Mieszkańcy tych wsi mieli sąd w Czarnem, samo Krzemieniewo w Debrznie. [42](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [44](https://www.territorial.de/pommern/schlocha/gem1945.htm)
+
+![Krummensee na arkuszu Ruthenberg](assets/mapa.webp)
+
+Napis Gut oznacza majątek na północ od stawu. Większy obszar i cztery punkty do obejrzenia w części „Mapa”. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Klara, Hella i Arthur
+
+Wśród żydowskich rodzin związanych z wsią była rodzina Freundlich. Klara Freundlich, po mężu Gerwin, urodziła się tu 20 lutego 1888 roku. Jej córka Hella również przyszła na świat w Krzemieniewie, 10 stycznia 1923 roku. Kolejne miejsca w ich biografii to Lędyczek, Neuendorf i getto warszawskie, dokąd zostały deportowane. Dokładne daty ich śmierci pozostają nieustalone. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
+
+Arthur Wohlgemuth urodził się tutaj 25 listopada 1920 roku. Podczas pogromu w listopadzie 1938 roku został zatrzymany i uwięziony w obozie koncentracyjnym Sachsenhausen. Miał siedemnaście lat. Zwolniono go w grudniu pod warunkiem wyjazdu z Niemiec. [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/) [45](https://www.bundesarchiv.de/gedenkbuch/de995430)
+
+Bundesarchiv odnotowuje deportację do getta warszawskiego pod datą 2 kwietnia 1942 roku. Franz-Josef Wittstamm, który zapisuje imię jako Artur, podaje dla transportu grupy z Neuendorfu 3 kwietnia. Nie ustalono, z czego wynika różnica jednego dnia. [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/)
+
+## 1945–1989 · Kromża, Krzemieniewo i sąsiednie Malinowo
+
+W wykazie z 1947 roku w dwóch kolejnych wierszach stoją dwa Krzemieniewa. Przy numerze 305 jest powiat szczecinecki. Dopiero przy numerze 306 znajdziemy powiat człuchowski i niemieckie Krummensee. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5)
+
+### Po dawnych sąsiadach
+
+Koniec wojny przyniósł zmianę granic, ucieczki, wysiedlenia niemieckich mieszkańców i przyjazd polskich osadników. Śladów dawnego sąsiedztwa można szukać w zbiorze Ost-Dok 3. Jego inwentarz wymienia dla Krummensee trzy listy mieszkańców. Rubryka planu pozostaje pusta. [52](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) [53](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5)
+
+![Kreis Schlochau, pozycja 37](assets/seel49.jpg)
+
+Trójka wskazuje liczbę zestawień. Imiona i nazwiska trzeba sprawdzić w samych listach. [52](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
+W niemieckiej księdze gości powiatu 11 stycznia 2004 roku wnuk Augusta Gutzkego pytał o jego rodzeństwo i żonę. 18 maja Nico Schneider wymienił dziadków Richarda i Friedę Balkow oraz mamę Erikę Schneider urodzoną w Krummensee. To rodzinne poszukiwania po wielu latach. Nie opisują przebiegu wojny w samej wsi. [53](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+### Dwa miejsca pochówku
+
+Kościół otaczał niegdyś cmentarz. Już w 1887 roku nie udało się odczytać napisu na granitowej płycie. Drugi cmentarz, oddalony o około 350 metrów, służył dawniej ewangelikom, a po wojnie stał się cmentarzem parafialnym. W atlasie oba miejsca mają osobne karty. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [28](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz-2.html) [29](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+![Co odnotowano na cmentarzu](assets/plan29.jpg)
+
+W opisie z programu na lata 2015–2018 mowa o około 60 mogił bez nagrobkówach. To stan opisany przy sporządzaniu ewidencji. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Dwa wiersze z tą samą nazwą
+
+W XIX wieku pojawiała się po polsku forma Krumza. Jako nazwę przejściową po wojnie gmina podaje Kromżę, a Krzemieniewo wiąże z okólnikiem z 1946 roku. Dwa dokumenty z 1947 roku pozwalają sprawdzić nazwę w urzędowym druku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [1](https://czarne.pl/solestwo-krzemieniewo.html) [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
+
+![Numer 306](assets/gm5.jpg)
+
+Szczeciński Dziennik Wojewódzki, s. 261. Dwa sąsiednie Krzemieniewa rozróżnia kolumna powiatów. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5)
+
+![Krummensee w Monitorze Polskim](assets/nazwa7.jpg)
+
+Rozporządzenie z 1 lipca, ogłoszone 22 sierpnia. Sprawdź również przymiotnik od nazwy wsi. [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
+
+![Gmina Cierznie, gromada 4](assets/wyk17.jpg)
+
+Obok wsi Krzemieniewo ujęto majątek Malinowo, dawniej Amalienruh. [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+![Za polami w stronę Domisławia](assets/plan34.jpg)
+
+W opisie majątku wymieniono część mieszkalną, podwórze i park. Najstarszą oborę datowano na 1880 rok. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Cierznie, Sierpowo, Czarne
+
+![Siedziba rady w Sierpowie](assets/gr3.jpg)
+
+Punkt 20 wymienia Krzemieniewo wśród miejscowości dawnej gminy Cierznie. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+![Dwie gromady w jedną](assets/gromada71.webp)
+
+Paragraf 2 pkt 5 uchwały z 29 września łączy obszary Sierpowa i Wyczech w gromadę Czarne. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+![Krzemieniewo w gminie Czarne](assets/gmina72.webp)
+
+Uchwała z 9 grudnia wymienia sołectwa nowej gminy. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+### Praca i mieszkanie dla dwóch rodzin
+
+W 1968 roku Państwowe Gospodarstwo Rolne Krzemieniewo szukało dwóch rodzin do pracy przy bydle i traktorzysty z uprawnieniami na kombajn oraz ciągnik DT. Od kandydatów do pracy w oborze wymagano przynajmniej dwóch lat praktyki. Zapewniano mieszkanie. Zachętą miały być też ośmioklasowa szkoła, przedszkole, sklep, przystanek PKS oraz gabinet lekarsko-dentystyczny. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
+
+W 1970 roku Krzemieniewo liczyło według gminy 448 mieszkańców. Na początku tej dekady 1028 hektarów gruntów ornych użytkował PGR, 157 hektarów rolnicy indywidualni. We wsi działały sklep GS i klub „Ruch”, po południowej stronie żwirownia. [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+### Szkoła potrzebuje dziesięciu milionów
+
+W lutym 1986 roku koszt dokończenia rozbudowy szkoły szacowano na dziesięć milionów ówczesnych złotych. Z budżetu przyznano sześć. Resztę miały przynieść dobrowolne wpłaty. W czerwcu następnego roku po kolejnych opóźnieniach naczelnik wskazał nowy termin, październik. Zebrano mieszkańców Krzemieniewa, Domisławia i Sierpowa. Zadeklarowali prace warte około trzech milionów. Do zakończenia robót potrzeba było wówczas ośmiu. [61](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+### Gdzie mieszkał proboszcz
+
+Kościół poświęcono 18 czerwca 1947 roku. W 1974 roku powstała parafia w Krzemieniewie z siedzibą w Bińczu. Od 1980 roku nosiła nazwę Bińcze, a kościół w Krzemieniewie był filialny. W grudniu 1988 roku ustanowiono tutaj samodzielny wikariat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+Dzisiejszą parafię Chrystusa Króla Wszechświata erygowano 4 sierpnia 1989 roku. Pierwszym proboszczem był ks. Stanisław Niewiński. Parafia obejmuje również kościół w Sierpowie i kaplicę w Domisławiu, poświęconą 25 listopada 1991 roku. [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+### Krzemieniewo wygrywa fraszką
+
+Na turnieju ośmiu wsi w Sokolu w 1989 roku gospodarze zwyciężyli przed Krzemieniewem i Biernatką. Krzemieniewo wygrało konkurs na fraszkę o własnej wsi. Miss turnieju została Zuzanna Kaszubowska z Krzemieniewa. W gazecie zachował się wynik. Kto przechował słowa zwycięskiej fraszki? [63](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+## 1993–2026 · Świetlica pełna ludzi i coraz mniejsze klasy
+
+W 1993 roku gazeta pokazała wybieg z krowami. Pięć lat później w obiegu były już zupełnie inne rachunki. Zamiast liczby zwierząt liczyło się to, ile pieniędzy zostanie rodzinie na jeden dzień. [64](https://bibliotekacyfrowa.eu/Content/26291/27994-0001.pdf#page=12) [66](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10)
+
+### Spotkanie w świetlicy
+
+W podpisie pod zdjęciem z 1993 roku reporter odnotował kurczenie się stada. Zakład Rolny w Krzemieniewie podlegał już Gospodarstwu Rolno-Przemysłowemu Skarbu Państwa w Wyczechach. W 1996 roku szkoła nadal była jedną z trzech ośmioklasowych w gminie, obok Czarnego i Wyczech. [64](https://bibliotekacyfrowa.eu/Content/26291/27994-0001.pdf#page=12) [65](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
+
+12 lutego 1998 roku „Głos Pomorza” opisał protest po przyznaniu niskich zasiłków okresowych. Mieszkańcy chcieli pracy lub pomocy wystarczającej na utrzymanie rodziny. Na spotkanie w świetlicy przyjechali m.in. burmistrz Jan Zieniuk i kierująca pomocą społeczną Sabina Nowakowska. W sprawę zaangażowali się też mieszkańcy Kijna. [66](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10)
+
+W czerwcu ukazał się reportaż z Malinowa. W niszczejącym pałacu, w którym dawniej mieszkało sześć rodzin, pozostała jedna. Odcięto wodę. Autor opisywał mijane po drodze zniszczone obory i cielętniki. To zapis stanu z 1998 roku. [67](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6)
+
+### Czy telefon wymaga wycięcia lip?
+
+W sierpniu 1999 roku mieszkańcy czekali na telefony bezprzewodowe. Maszt już stał, ale między nim a częścią domowych anten rosły drzewa. Przeciw wycince zdrowych lip zaprotestowali mieszkańcy. Po sprzeciwie komisji rady miejskiej wycinkę wstrzymano. Nie wiadomo, czy chodziło o drzewa z dawnej alei dworskiej. [68](https://bibliotekacyfrowa.eu/Content/13840/8343-0001.pdf#page=10) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+### Zawody na wodzie i na lądzie
+
+Po zwycięstwie w 2000 roku Krzemieniewo gościło następny turniej. W lipcu 2001 roku Rafał Żarnowski wygrał łowienie ryb w stawie, Alicja Gorgol rzut piłką lekarską, a Andrzej Broniewicz podnoszenie ciężarka i pchnięcie kulą. Wygrali zawodnicy Nadziejewa przed Wyczechami i gospodarzami. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+
+650 lat od nadania ziemi świętowano w 2004 roku. Podczas jarmarku i festiwalu wystąpiło 213 wykonawców w 15 zespołach. Pierwszą nagrodę zdobyły „Pomorzanki” z Czarnego. Dopiero w styczniu 2006 roku prasa informowała o formalnej zmianie rodzaju miejscowości z osady na wieś. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16) [71](https://bibliotekacyfrowa.eu/Content/78243/85388.pdf#page=9) [72](https://bibliotekacyfrowa.eu/Content/30991/34682-0001.pdf#page=8)
+
+### Powrót liczby 448
+
+W 2025 roku centrum kultury ogłosiło zapytanie o prace przy świetlicy. W grudniu tego roku w Krzemieniewie było zameldowanych 448 osób. Tyle samo mieszkańców podano dla 1970 roku. Jedna liczba dotyczy meldunków, przy drugiej gmina nie podaje sposobu liczenia. [74](https://cckczarne.pl/zapytanie-ofertowe-modernizacja-terenu-utwardzonego-przy-swietlicy-wiejskiej-w-krzemieniewie%2C758%2Cpl) [73](https://bip.czarne.pl/pobierz/13669#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+![Od 452 do 448](assets/gmina14.jpg)
+
+Liczba zameldowanych w ciągu roku zmalała o cztery. Malinowo ujęto osobno. [73](https://bip.czarne.pl/pobierz/13669#page=14)
+
+![W stronę Krzemieniewa](assets/gmina149.jpg)
+
+We wrześniu 2024 roku do szkoły dowożono z Sierpowa i Domisławia po siedmioro dzieci. Rok później łącznie dziewięcioro. [73](https://bip.czarne.pl/pobierz/13669#page=14)
+
+### Ostatni rok szkoły pod numerem 16
+
+We wrześniu 2014 roku do szkoły chodziło 67 uczniów i 11 przedszkolaków. W ostatnim roku szkolnym do klas I–VIII uczęszczało 28 dzieci, a do oddziału przedszkolnego siedmioro. W klasie piątej było jedno dziecko. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [75](https://prk24.pl/92152372/szkola-podstawowa-w-krzemieniewie-w-gminie-czarne-ma-zostac-zlikwidowana) [77](https://weekendfm.pl/?n=125774&slug=szkoa-podstawowa-w-krzemieniewie-ostatecznie-zlikwidowana-placowka-bedzie-dziaac-tylko-do-konca-roku-szkolnego)
+
+![Jak zmieniały się roczniki](assets/uch2.jpg)
+
+Uzasadnienie uchwały. Ostatnia kolumna obejmuje uczniów bez dzieci z oddziału przedszkolnego. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+![Ostatnie dwa wiersze](assets/uch3.jpg)
+
+30 września 2025 roku klasa pierwsza liczyła dwoje dzieci, a siódma pięcioro. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+27 kwietnia 2026 roku Rada Miejska w Czarnem zdecydowała o likwidacji szkoły i oddziału przedszkolnego z końcem sierpnia. Kurator zaopiniował zamiar pozytywnie, związki zawodowe negatywnie. Od 1 września gmina zapewniła w uchwale możliwość nauki oraz bezpłatny transport z opieką do Czarnego lub Wyczech. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [77](https://weekendfm.pl/?n=125774&slug=szkoa-podstawowa-w-krzemieniewie-ostatecznie-zlikwidowana-placowka-bedzie-dziaac-tylko-do-konca-roku-szkolnego) [80](https://bip.czarne.pl/dokumenty/8893)
+
+![Krzemieniewo 16](assets/uch1.jpg)
+
+Uchwała nr 0007.20.2026. Data zakończenia działalności szkoły i placówki wskazane dla dzieci. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+W lipcu powołano zespół do opracowania koncepcji wykorzystania budynku. Samo powołanie zespołu nie przesądza o przyszłej funkcji obiektu. [78](https://bip.czarne.pl/dokumenty/8824) [79](https://weekendfm.pl/?n=127787&slug=co-dalej-z-budynkiem-zlikwidowanej-szkoly-podstawowej-w-krzemieniewie-burmistrz-czarnego-powolal-do-tego-specjalny-zespol)
+
+### Trzy tysiące na ryby
+
+W grudniowym planie funduszu sołeckiego Krzemieniewa zapisano 45 402,62 zł. Na liście są m.in. dokończenie chodnika, ławki, kosze, siatki do piłkochwytów, remont remizy oraz 3000 zł na zarybienie stawu. Dokument podaje plan po zmianach. Faktycznie poniesione koszty pokaże rozliczenie. [81](https://bip.czarne.pl/pobierz/14108#page=7)
+
+![Początek wykazu sołectwa](assets/bud7.jpg)
+
+Pod koniec strony siódmej zaczyna się część dotycząca Krzemieniewa. [81](https://bip.czarne.pl/pobierz/14108#page=7)
+
+![Chodnik, ławki, staw i remiza](assets/bud8.jpg)
+
+Dalszy ciąg wykazu w górnej części strony ósmej. Niżej zaczyna się już Sokole. [81](https://bip.czarne.pl/pobierz/14108#page=7)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1354** — Herman Schutsak otrzymuje 64 włóki na prawie chełmińskim. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1378** — Dziesięć dodatkowych włók dla Jakuba Krusego. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1410** — Kościół w dekanacie chojnickim. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**1653** — Wizytacja wymienia zbór luterański. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**1767** — Dionizy Dorpowski kupuje część A majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**1772–1773** — Pruski kataster. Dwie serie nazwisk do porównania. [13](https://www.odessa3.org/collections/land/wprussia/)
+
+**1804 i 1811** — Narodziny Karla i Adolfa von Dorpowskich. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
+
+**1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+**1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
+**1873–1875** — Remont wnętrza i pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**1885** — 541 osób w gminie i obszarze dworskim. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+**1887** — W szkolnym wykazie 104 uczniów i jeden nauczyciel. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+**1900** — Budowa szkoły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+**1911** — Dofinansowanie przedłużenia szosy. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+
+**1925** — Odlanie stalowego dzwonu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**1927** — Szkoła liczy 45 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+**1938–1942** — Uwięzienie Arthura Wohlgemutha i deportacja do Warszawy. [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/)
+
+**1947** — Krzemieniewo w dwóch urzędowych wykazach. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
+
+**1954** — Wieś w gromadzie Sierpowo. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**1959** — Wpis kościoła i jego otoczenia do rejestru. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+**1968** — PGR zatrudnia rodziny do pracy przy bydle. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
+
+**1972** — Uchwała o utworzeniu gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**1986–1987** — Zbiórka i prace przy szkole. [61](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+**1989** — Powstaje obecna parafia. [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+**1998** — Protest w świetlicy i reportaż z Malinowa. [66](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10) [67](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6)
+
+**2001** — Krzemieniewo gospodarzem turnieju wsi. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+
+**2004** — Festiwal na 650-lecie. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16)
+
+**2026** — 31 sierpnia kończy działalność szkoła pod numerem 16. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [80](https://bip.czarne.pl/dokumenty/8893)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Krzemieniewie?
+
+*Poszczególne wykazy obejmują różne obszary i kategorie mieszkańców.*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1818 | 204 | Majątek główny. Liczba dymów wynosiła 37. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
+| 1868 | 414 + 3 | Rok wydania. Główny wpis i oddzielny wiersz cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) |
+| 1885 | 541 | Gmina 279, obszar dworski 262. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1905 | 403 | Gmina 255, obszar dworski 148. Dane z omówienia leksykonu gmin. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
+| 1910 | 414 | Gmina 261, obszar dworski 153. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 464 | W przeliczeniu na podział z 1930 r., z Malinowem. [40](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
+| 1933 | 427 | Gmina Krummensee według Rademachera. [42](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 428 | Ten sam wykaz gmin. [42](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1970 | 448 | Mieszkańcy według gminy Czarne. [1](https://czarne.pl/solestwo-krzemieniewo.html) |
+| 2025 | 448 | Zameldowani na koniec roku. W osobnym wierszu Malinowo, 15 osób. [73](https://bip.czarne.pl/pobierz/13669#page=14) |
+
+### Imiona i nazwiska
+
+**Herman Schutsak** — Odbiorca nadania z 1354 roku
+
+**Jakub Kruse** — Posiadacz dodatkowych dziesięciu włók
+
+**Egidiusz Kleist i Marunda** — Opłata za uwolnienie z poddaństwa
+
+**Dionizy Dorpowski** — Poczmistrz i właściciel części A
+
+**Petter Pankenin** — Starszy i młodszy w indeksie katastru
+
+**Martin Larrau i Jacob Schulke** — Dwie pisownie miejscowości
+
+**Karl i Adolf von Dorpowscy** — Bracia urodzeni w Krzemieniewie
+
+**Stendell i Holtz** — Fundatorzy remontu
+
+**Albert Steinhaus** — Nauczyciel w wykazie z 1887 roku
+
+**Leon Raszkowski** — Członek Towarzystwa Naukowego w Toruniu
+
+**Klara i Hella Gerwin** — Matka i córka urodzone w Krummensee
+
+**Arthur Wohlgemuth** — Zapis w księdze pamięci
+
+**August Gutzke** — Poszukiwania wnuka
+
+**Richard i Frieda Balkow** — Rodzinna korespondencja z 2004 roku
+
+**Ks. Stanisław Niewiński** — Pierwszy proboszcz po erygowaniu parafii w 1989 roku
+
+**Zuzanna Kaszubowska** — Turniej w Sokolu
+
+**Jan Zieniuk i Sabina Nowakowska** — Spotkanie z mieszkańcami
+
+**Alicja Gorgol, Rafał Żarnowski i Andrzej Broniewicz** — Zawodnicy gospodarzy w 2001 roku
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj pod hasłem *Krummensee, Kreis Schlochau*. Sprawdź też *Crummensee*, Krumza i Kromża. Skorowidz ksiąg ewangelickich kieruje także do Sierpowa (Breitenfelde) i Domisławia (Domslaff). Sprawdź, dla jakiego okresu dana miejscowość należała do parafii. [50](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=618) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+W słupskim oddziale Archiwum Państwowego w Koszalinie zespół 27/917/0 obejmuje dwie jednostki z 1939 r. Zajrzyj także do bazy Metryki. Dla lat wojennych sprawdź według rodzaju aktu berliński Standesamt I i Landesarchiv Berlin. Przed zamówieniem odpisu ustal, gdzie jest właściwy rocznik. [48](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/164121) [49](https://metryki.genealodzy.pl/opozespole-id5408) [51](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=304)
+
+### Akta szkolne w Pile
+
+Archiwum Państwowe w Poznaniu, Oddział w Pile. W serii 55/907/0/2.1.2.5 teczka 5602 dotyczy szkoły w latach 1809–1898. Budynki opisują 5603 (1893–1901) i 5604 (1901–1941). W sprawach nauczycieli sięgnij po 5605 (1900–1941), a w sprawach uposażenia po 5606 (1898–1943). [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Co może kryć domowy album?
+
+Zdjęcia sprzed i po rozbudowie szkoły pomogłyby ustalić, które części budynku były najstarsze. Warto zapisać rok szkolny, nazwisko wychowawcy, kierunek, z którego zrobiono zdjęcie, i zeskanować odwrotną stronę odbitki.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z historią Krzemieniewa. Możesz przełączać polskie i niemieckie podpisy.
+
+### Krzemieniewo (Krummensee)
+
+Owal dróg otacza staw. Na północ od niego widać zabudowania majątku. Obejrzyj powiększenie poniżej. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Domisław (Domslaff)
+
+Po drodze na północ leżą zabudowania Domisławia. Jeszcze we wrześniu 2025 roku troje dzieci dowożono stąd do szkoły w Krzemieniewie. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [73](https://bip.czarne.pl/pobierz/13669#page=14)
+
+### Malinowo (Amalienruh)
+
+Zespół majątku z podwórzem i kolonią mieszkalną. W wykazie z 1948 roku należy do gromady Krzemieniewo. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [56](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Wyczechy (Geglenfelde)
+
+Jeden z punktów na trasie opisanej w gazecie z 1911 roku. W 2026 roku tutejszą szkołę wskazano jako jedno z miejsc dalszej nauki. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+### Raciniewo (Ruthenberg)
+
+Od tej miejscowości pochodzi tytuł arkusza 2368, który obejmuje również Krzemieniewo. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Nadziejewo (Hansfelde)
+
+Na zachód od Wyczech. Drużyna Nadziejewa zwyciężyła w turnieju zorganizowanym w Krzemieniewie w 2001 roku. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Sokole](https://adamzorib.github.io/sokole/)
+
+## Od rozwidlenia do majątku
+
+Wybierz numer lub rozwiń opis. Punkty wskazują okolice znaków na historycznej mapie. Północ jest u góry.
+
+### Rozwidlenie na zachodzie (Weggabelung)
+
+Z lewej strony mapy zbiegają się drogi. Idąc wzrokiem ku wschodowi, mijamy po obu stronach ciągi zabudowań. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Staw (Dorfteich)
+
+Jasnoniebieski kształt w centrum. Drogi obchodzą wodę, a na wschód od niej ponownie się łączą. Ten układ wsi nazywamy owalnicą. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Majątek (Gut)
+
+Po północnej stronie stawu widnieje skrótowy opis Gut. Dłuższe prostokąty zabudowań otaczają podwórze. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Wschodni wylot wsi (Östlicher Ortsausgang)
+
+Tuż na południe od drogi widać oznaczenie cmentarza. Dawny cmentarz przy samym kościele opisano w osobnej karcie. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [28](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz-2.html) [29](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz.html)
+
+## Krummensee im Kreis Schlochau
+
+Das heutige Krzemieniewo gehört zur Gemeinde Czarne. Am 15. November 1354 erhielt Herman Schutsak 64 Hufen zu kulmischem Recht. Am 25. Juli 1378 kamen für Jacob Kruse zehn Hufen Übermaß hinzu, ohne zusätzliche Dienste. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+Im westpreußischen Katasterindex von 1772/73 findet man den Ort als Crummensee. Die Einträge unter Brunmunsie könnten sich ebenfalls auf Krummensee beziehen. Zahlreiche Namen stimmen überein. Bei der Volkszählung von 1885 wurden die Landgemeinde (279 Einwohner) und der Gutsbezirk (262) getrennt erfasst. [13](https://www.odessa3.org/collections/land/wprussia/) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Die evangelische Schule hatte laut Verzeichnis von 1887 einen Lehrer und 104 Kinder. In der Kirche wurde im 19. Jahrhundert eine Orgel eingebaut. 1947 wurde das Gotteshaus katholisch geweiht. Die heutige Pfarrei entstand 1989. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+Die Lebenswege von Klara und Hella Gerwin sowie Arthur Wohlgemuth führen von hier bis ins Warschauer Ghetto. Das alte Gästebuch des Kreises enthält Suchanfragen zu den Familien Gutzke und Balkow. Für die Familienforschung sind auch die drei Gemeindeseelenlisten im Bestand Ost-Dok 3 von Interesse. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/) [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [53](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [52](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Gmina Czarne, Sołectwo Krzemieniewo](https://czarne.pl/solestwo-krzemieniewo.html) · PL  
+   Zarys dziejów, pańszczyzna, dwór, tymczasowa nazwa, PGR i wieś w 1970 r. Chronologię początków, własności i świątyni zestawiono z innymi publikacjami. — Rozbieżności w tekście · XII 2026
+
+2. [Program opieki nad zabytkami miasta i gminy Czarne na lata 2015–2018](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) · PL  
+   Dz. Urz. Woj. Pomorskiego 2016, poz. 317. Strony 23, 29, 33–34 i 52. Opis zabudowy, cmentarzy, założeń dworskich i stanowisk archeologicznych. — Odczyt wykazów · XII 2026
+
+3. [Paul Panske (wyd.), Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
+   Gdańsk 1921, nr 47, s. 62–63 i nr 120, s. 133–134. Wydanie dokumentów z 1354 i 1378 roku. Kopia w Kujawsko-Pomorskiej Bibliotece Cyfrowej. — Odczyt obu nadań · XII 2026
+
+4. [Friedrich Lorentz, Die Bevölkerung der Kaschubei zur Ordenszeit](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56) · DE  
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 66, 1926, s. 54. Zestawienie nadań dla Krummensee. — Odczyt ze skanu · XII 2026
+
+5. [Wiktor Zybajło, Dzieje wsi i parafii Krzemieniewo w XIV–XIX wieku](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) · PL  
+   Naji Gòchë 4/2008, s. 50–51. Lokacja, parafia, obowiązki gospodarzy, przekształcenia własności i szkoła. — Opracowanie regionalne · XII 2026
+
+6. [Generałowie z Krzemieniewa](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) · PL  
+   Kawaliera 4/2010, s. 14–15. Rodzina Dorpowskich. Przy opisie należności pierwszeństwo dano tekstowi u Panskego. — Artykuł regionalny · XII 2026
+
+7. [Familienverband von Kleist, Vasallenliste 1772](https://v-kleist.com/FG/urkunden/u0621a.htm) · DE  
+   Kleistowie w Prusach Zachodnich. Friedrich Wilhelm, Krummensee, Hauptmann. — Wykaz rodowy · XII 2026
+
+8. [Łukasz Sikorra, Krzemieniewo, dawny kościół ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) · PL  
+   Atlas dziedzictwa poewangelickiego. Części majątku, wyposażenie, organy i ewidencja dzwonów. Starsze inwentarze przywołane za autorem. — Opracowanie i bibliografia · XII 2026
+
+9. [Archiwum Państwowe w Szczecinie, Komisja Sądu Powiatowego w Debrznie](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/69555) · AKTA  
+   Zespół 65/1165/0. Akta gruntowe z lat 1776–1852 dla trzech miejscowości łącznie. Katalog bez wglądu w treść poszczególnych teczek. — Opis zespołu · XII 2026
+
+10. [Dionysius von Dorpowski](https://de.wikipedia.org/wiki/Dionysius_von_Dorpowski) · DE  
+   Wikipedia niemiecka. Urząd w powiecie chojnickim i data śmierci. Pomoc do identyfikacji osób. — Biogram pomocniczy · XII 2026
+
+11. [Karl von Dorpowski](https://de.wikipedia.org/wiki/Karl_von_Dorpowski) · DE  
+   Wikipedia niemiecka. Karl Albrecht Hermann, rodzice, służba wojskowa i daty życia. Por. artykuł w Kawalierze. — Biogram pomocniczy · XII 2026
+
+12. [Adolf von Dorpowski](https://de.wikipedia.org/wiki/Adolf_von_Dorpowski) · DE  
+   Wikipedia niemiecka. Adolf Karl Julius, nauka i służba w wojsku pruskim. Por. artykuł w Kawalierze. — Biogram pomocniczy · XII 2026
+
+13. [Reuben R. Drefs, West Prussian Land Register 1772/73](https://www.odessa3.org/collections/land/wprussia/) · DE  
+   Odessa Digital Library. Indeks z odpisów, wprowadzenie angielskie. W obu seriach Hammerstein, Schlochau, 18113044. Crummensee 6041/30/5, Brunmunsie 6039/116/6. Druga identyfikacja jest wnioskiem z porównania. — Indeks pośredni · XII 2026
+
+14. [West Prussian Land Register, plik kk-a.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt) · DE  
+   Auanten. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+15. [West Prussian Land Register, plik kk-c.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) · DE  
+   Cirr, Dorposks, Dumcke i Dummer. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+16. [West Prussian Land Register, plik kk-h.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt) · DE  
+   Hinte. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+17. [West Prussian Land Register, plik kk-k1.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) · DE  
+   Kinte, Klutke, Klutsche, Knuth i Kohlmeier. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+18. [West Prussian Land Register, plik kk-k2.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) · DE  
+   Kopke. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+19. [West Prussian Land Register, plik kk-l.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-l.txt) · DE  
+   Larrau. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+20. [West Prussian Land Register, plik kk-m.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-m.txt) · DE  
+   Marun i Michel. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+21. [West Prussian Land Register, plik kk-p.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) · DE  
+   Pammerenink, Pankenin, Poeplau i Prill. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+22. [West Prussian Land Register, plik kk-r.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt) · DE  
+   Ramel. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+23. [West Prussian Land Register, plik kk-s1.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) · DE  
+   Schulke, Schult i Schultz. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+24. [West Prussian Land Register, plik kk-s2.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt) · DE  
+   Semcro i Splitstoter. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+25. [West Prussian Land Register, plik kk-w.txt](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) · DE  
+   Warncke i Warnske. Wyszukiwanie po nazwie miejscowości w pliku tekstowym. — Porównanie wpisów · XII 2026
+
+26. [Diecezja Koszalińsko-Kołobrzeska, Krzemieniewo](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata) · PL  
+   Parafia Chrystusa Króla Wszechświata. Poświęcenie, ustanowienie parafii, wykaz duszpasterzy i miejscowości. — Opis diecezjalny · XII 2026
+
+27. [Narodowy Instytut Dziedzictwa, kościół pw. Chrystusa Króla](https://zabytek.pl/pl/obiekty/krzemieniewo-kosciol-par-pw-chrystusa-krola) · PL  
+   Zabytek.pl. Datowanie w karcie obiektu zestawiono z opisem diecezji i ochroną konserwatorską. — Karta obiektu · XII 2026
+
+28. [Atlas des evangelischen Erbes, Krummensee, Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz-2.html) · DE  
+   Opis jednego z dwóch miejsc pochówku w Krzemieniewie. Zob. również drugą kartę atlasu. — Karta cmentarza · XII 2026
+
+29. [Atlas des evangelischen Erbes, Krummensee, Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz.html) · DE  
+   Druga karta. Porównanie lokalizacji i informacji o zachowanych śladach. — Karta cmentarza · XII 2026
+
+30. [MOs810, kościół w Krzemieniewie, widok ogólny](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(7).JPG) · PL  
+   Wikimedia Commons, 8 III 2016. CC BY-SA 4.0. Zmniejszono i zapisano jako WebP. — Fotografia · XII 2026
+
+31. [MOs810, kościół w Krzemieniewie, wejście](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(3).JPG) · PL  
+   Wikimedia Commons, 8 III 2016. CC BY-SA 4.0. Zmniejszono i zapisano jako WebP. — Fotografia · XII 2026
+
+32. [MOs810, kościół w Krzemieniewie, szczyt](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(6).JPG) · PL  
+   Wikimedia Commons, 8 III 2016. CC BY-SA 4.0. Zmniejszono i zapisano jako WebP. — Fotografia · XII 2026
+
+33. [MOs810, kościół w Krzemieniewie, okna](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo).JPG) · PL  
+   Wikimedia Commons, 8 III 2016. CC BY-SA 4.0. Zmniejszono i zapisano jako WebP. — Fotografia · XII 2026
+
+34. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) · DE  
+   Gdańsk 1868, powiat Schlochau, nr 171–172. Zestawienie Krummensee i cegielni na sąsiednich stronach PDF 220–221. — Odczyt obu stron · XII 2026
+
+35. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
+   Spis 1 XII 1885, Kreis Schlochau, s. 160–163. Gmina nr 46 i obszar dworski nr 113. Pomorska Biblioteka Cyfrowa. — Odczyt czterech stron · XII 2026
+
+36. [B. Pompecki, Schul-Schematismus der Provinz Westpreußen](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) · DE  
+   Gdańsk 1887, s. 83, nr 23. Albert Steinhaus i szkoła ewangelicka. Biblioteka Elbląska. — Odczyt ze skanu · XII 2026
+
+37. [Archiwum Państwowe w Poznaniu, Oddział w Pile, szkoła w Krummensee](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Zespół 55/907/0, seria 2.1.2.5, jednostki 5602–5606. Daty graniczne 1809–1943. Przy pozycjach brak skanów. — Inwentarz archiwalny · XII 2026
+
+38. [Gemeindelexikon, zeszyt 3, Regierungsbezirk Marienwerder](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   Spis 1 XII 1910, s. 54–57. Nr 47 i 117. Urzędy i przynależność wyznaniowa. Internet Archive. — Odczyt czterech stron · XII 2026
+
+39. [Die Presse, 23 XII 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) · DE  
+   Nr 301. Wiadomość o dotacji na przedłużenie szosy do Krummensee. — Odczyt ze skanu · XII 2026
+
+40. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
+   Berlin 1930, s. 18. Nr 39 i wykaz Wohnplätze u dołu. Spis z 1925 r. i podział z 1930 r. — Odczyt ze skanu · XII 2026
+
+41. [Die öffentlichen Volksschulen in Preußen, stan 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) · DE  
+   Cz. 2, s. 71, obraz n78, poz. 67. Szkoła pod nazwą Crummensee. — Odczyt ze skanu · XII 2026
+
+42. [Michael Rademacher, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Zestawienie historyczne. Nr 37, Krummensee, lata 1933 i 1939. Kopia serwisu Verwaltungsgeschichte. — Zestawienie wtórne · XII 2026
+
+43. [Meßtischblatt 2368 (976), Ruthenberg](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) · DE  
+   Skala 1∶25 000, arkusz z 1934 r., poprawki 1935. IfL Leipzig, Archiwum Map WIG. Dwa wycinki w kronice. — Odczyt mapy · XII 2026
+
+44. [Rolf Jehke, Landkreis Schlochau, Gemeinden 1. Januar 1945](https://www.territorial.de/pommern/schlocha/gem1945.htm) · DE  
+   Wykaz gmin, okręgów i sądów. Numery 11, 21, 26 i 40. — Zestawienie administracyjne · XII 2026
+
+45. [Bundesarchiv, Gedenkbuch, Arthur Wohlgemuth](https://www.bundesarchiv.de/gedenkbuch/de995430) · DE  
+   Wpis 995430. Miejsce i data urodzenia, miejsca zamieszkania, uwięzienie i deportacja. — Księga pamięci · XII 2026
+
+46. [Franz-Josef Wittstamm, Artur Wohlgemuth](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/) · DE  
+   Spuren im Vest, 30 IV 2024. Biogram, pobyt w obozie, przygotowanie rolnicze i los grupy z Neuendorfu. Pisownia imienia i datowanie transportu różnią się od zapisu Bundesarchiv. — Biogram · XII 2026
+
+47. [Franz-Josef Wittstamm, Klara Gerwin](https://spurenimvest.de/2024/03/09/gerwin-klara/) · DE  
+   Spuren im Vest, 9 III 2024. Urodzenia Klary i Helli w Krummensee, Landeck, Neuendorf i Warszawa. — Biogram rodzinny · XII 2026
+
+48. [Archiwum Państwowe w Koszalinie, Oddział w Słupsku, USC Krzemieniewo](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/164121) · AKTA  
+   Zespół 27/917/0. Rok 1939, dwie jednostki. — Opis zespołu · XII 2026
+
+49. [Polskie Towarzystwo Genealogiczne, Metryki, Krzemieniewo](https://metryki.genealodzy.pl/opozespole-id5408) · AKTA  
+   Zespół w bazie nr 5408. Sprawdź rodzaj księgi i rok. — Katalog · XII 2026
+
+50. [Westpreussen.de, Kirchenbücher, Krummensee](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=618) · DE  
+   Lokalizacje ksiąg, związki z Breitenfelde i Domslaff. Zakresy według wykazu. — Katalog · XII 2026
+
+51. [Westpreussen.de, Standesamtsregister, Krummensee](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=304) · DE  
+   Księgi stanu cywilnego i ich rozmieszczenie w archiwach niemieckich. — Katalog · XII 2026
+
+52. [K.-D. Kreplin, Ost-Dok 3, Gemeindeseelenlisten und Ortspläne](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · AKTA  
+   Pommerscher Greif, s. 49, Kreis Schlochau, poz. 37. Trzy listy. Wykaz bez treści imiennych. — Inwentarz · XII 2026
+
+53. [Schlochau, Altes Gästebuch](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) · DE  
+   Wpisy z 11 I i 18 V 2004. Nazwiska rodzin Gutzke, Balkow i Schneider podane przez poszukujących. — Korespondencja rodzinna · XII 2026
+
+54. [Szczeciński Dziennik Wojewódzki, 1947, nr 8, poz. 42](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) · PL  
+   S. 261, wiersz 306, powiat człuchowski. Odróżnić od sąsiedniego wiersza 305. — Odczyt ze skanu · XII 2026
+
+55. [Rozporządzenie z 1 VII 1947 r. o przywróceniu i ustaleniu urzędowych nazw miejscowości](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7) · PL  
+   Monitor Polski z 22 VIII 1947, nr 111, poz. 719. Nazwa i przymiotnik w wykazie dla powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
+
+56. [Szczeciński Dziennik Wojewódzki, 1948, nr 13, poz. 103](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) · PL  
+   Obwieszczenie z 1 VII, wydanie z 5 VIII, s. 181, gmina Cierznie, gromada nr 4. Krzemieniewo i Malinowo. — Odczyt ze skanu · XII 2026
+
+57. [Uchwała nr 43/54 WRN w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Dz. Urz. WRN 1954, nr 17, poz. 72, s. 97, pkt 20. Obszar nowej gromady Sierpowo. — Odczyt ze skanu · XII 2026
+
+58. [Uchwała WRN w Koszalinie nr XIII/39/71 z 29 IX 1971](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+   Dz. Urz. WRN nr 9, poz. 82, § 2 pkt 5. Zniesienie gromad Sierpowo i Wyczechy oraz utworzenie gromady Czarne. — Odczyt ze skanu · XII 2026
+
+59. [Uchwała WRN w Koszalinie nr XXIII/77/72 z 9 XII 1972](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) · PL  
+   Dz. Urz. WRN nr 13, poz. 76, § 3 pkt 2. Sołectwa tworzące gminę Czarne. — Odczyt ze skanu · XII 2026
+
+60. [Głos, 1968, nr 103 (4833), ogłoszenie K-1377](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4) · PL  
+   S. 4. Warunki zatrudnienia w PGR Krzemieniewo i wyposażenie wsi. — Ogłoszenie · XII 2026
+
+61. [Głos Pomorza, 22–23 II 1986](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) · PL  
+   Obraz 11. Finansowanie robót w szkole w Krzemieniewie. — Prasa regionalna · XII 2026
+
+62. [Głos Pomorza, czerwiec 1987](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) · PL  
+   S. 8. Nowy termin ukończenia szkoły i udział mieszkańców trzech wsi. — Prasa regionalna · XII 2026
+
+63. [Głos Pomorza, 31 VII 1989](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7) · PL  
+   S. 7. Turniej wsi w Sokolu. Wyniki i fraszka. — Relacja prasowa · XII 2026
+
+64. [Głos Słupski, 1993](https://bibliotekacyfrowa.eu/Content/26291/27994-0001.pdf#page=12) · PL  
+   Obraz 12. Podpis pod fotografią wybiegu w Zakładzie Rolnym w Krzemieniewie. — Fotokronika · XII 2026
+
+65. [Głos Słupski, 10 VI 1996](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16) · PL  
+   Obraz 16. Organizacja szkół w gminie Czarne. — Prasa regionalna · XII 2026
+
+66. [Robert Małolepszy, Została tylko cebula](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10) · PL  
+   Głos Pomorza, 12 II 1998, obraz 10. Spotkanie z władzami w świetlicy i postulaty mieszkańców. — Reportaż · XII 2026
+
+67. [Malinowo ’98](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6) · PL  
+   Magazyn, 13–14 VI 1998, obraz 6. Życie rodziny na terenie dawnego majątku. — Reportaż · XII 2026
+
+68. [Głos Pomorza, 17 VIII 1999](https://bibliotekacyfrowa.eu/Content/13840/8343-0001.pdf#page=10) · PL  
+   Obraz 10. Drzewa na drodze sygnału radiowego w Krzemieniewie. — Prasa regionalna · XII 2026
+
+69. [Dziennik Człuchowski, 27 VII 2001](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7) · PL  
+   Obraz 7. Turniej w Krzemieniewie. Wyniki zawodów i nazwiska. — Relacja prasowa · XII 2026
+
+70. [Naji Gòchë, Krzemieniewo – Czarne](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16) · PL  
+   Obraz 16. Festiwal folklorystyczny i 650-lecie wsi. Liczba zespołów i wykonawców. — Relacja regionalna · XII 2026
+
+71. [Dziennik Bałtycki, 6 VIII 2004](https://bibliotekacyfrowa.eu/Content/78243/85388.pdf#page=9) · PL  
+   Obraz 9. Jarmark ludowy i festiwal w Krzemieniewie. — Prasa regionalna · XII 2026
+
+72. [Głos Pomorza, 3 I 2006](https://bibliotekacyfrowa.eu/Content/30991/34682-0001.pdf#page=8) · PL  
+   Obraz 8. Zmiana rodzaju miejscowości z osady na wieś. — Prasa regionalna · XII 2026
+
+73. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669#page=14) · PL  
+   S. 12 i 147, obrazy 14 i 149. Liczba zameldowanych i dzieci dowożonych do szkół. — Odczyt tabel · XII 2026
+
+74. [Czarneńskie Centrum Kultury, świetlica w Krzemieniewie](https://cckczarne.pl/zapytanie-ofertowe-modernizacja-terenu-utwardzonego-przy-swietlicy-wiejskiej-w-krzemieniewie%2C758%2Cpl) · PL  
+   Zapytanie ofertowe dotyczące modernizacji nawierzchni przy świetlicy, 2025. Nie przesądza o wyniku. — Ogłoszenie · XII 2026
+
+75. [Polskie Radio Koszalin, 18 III 2026](https://prk24.pl/92152372/szkola-podstawowa-w-krzemieniewie-w-gminie-czarne-ma-zostac-zlikwidowana) · PL  
+   Planowana likwidacja szkoły w Krzemieniewie, liczby uczniów i przedszkolaków. — Materiał radiowy · XII 2026
+
+76. [Rada Miejska w Czarnem, uchwała nr 0007.20.2026 z 27 IV 2026](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) · PL  
+   Likwidacja Szkoły Podstawowej w Krzemieniewie, §§ 1–9 oraz dwie strony uzasadnienia z danymi z lat 2014–2025. — Treść uchwały · XII 2026
+
+77. [Weekend FM, 28 IV 2026](https://weekendfm.pl/?n=125774&slug=szkoa-podstawowa-w-krzemieniewie-ostatecznie-zlikwidowana-placowka-bedzie-dziaac-tylko-do-konca-roku-szkolnego) · PL  
+   Decyzja o zamknięciu szkoły. Liczba uczniów i oddział przedszkolny. — Materiał radiowy · XII 2026
+
+78. [BIP Gminy Czarne, powołanie zespołu, 7 VII 2026](https://bip.czarne.pl/dokumenty/8824) · PL  
+   Koncepcja wykorzystania budynku po szkole w Krzemieniewie. — Zarządzenie · XII 2026
+
+79. [Weekend FM, 30 VII 2026](https://weekendfm.pl/?n=127787&slug=co-dalej-z-budynkiem-zlikwidowanej-szkoly-podstawowej-w-krzemieniewie-burmistrz-czarnego-powolal-do-tego-specjalny-zespol) · PL  
+   Rozmowa o przyszłości budynku szkoły w Krzemieniewie. — Materiał radiowy · XII 2026
+
+80. [BIP Gminy Czarne, 1 IX 2026](https://bip.czarne.pl/dokumenty/8893) · PL  
+   Dokument dotyczący świadczeń socjalnych po likwidacji szkoły w Krzemieniewie. — Dokument gminy · XII 2026
+
+81. [Burmistrz Gminy Czarne, zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=7) · PL  
+   Załącznik nr 3, Fundusz Sołecki 2026, obrazy 7 i 8. Plan po zmianach. — Odczyt tabeli · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Dzieci i otoczenie są wyobrażone. Cztery zdjęcia i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Ruthenberg ze zbiorów IfL w Lipsku, skan z Archiwum Map WIG.
