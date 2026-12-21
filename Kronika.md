@@ -248,6 +248,8 @@ Podpisał je w imieniu rodziny Johannes Stendell. [106](https://archive.org/det
 
 Rok po jego śmierci zmienił się też podział administracyjny. Dekretem z 4 maja 1898 roku majątek Amalienruh, dzisiejsze Malinowo, wyłączono z obszaru dworskiego Crummensee. Odtąd był osobnym obszarem dworskim. [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up) W spisie z 1885 roku obszar dworski Krummensee miał 1011 hektarów, w 1910 roku już tylko 525,5. Różnica to właśnie Amalienruh. W 1910 roku miało 485,6 hektara, siedem zamieszkanych domów i 113 osób. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+Oba majątki opisuje książka adresowa z 1903 roku. Krummensee, zapisane po prostu pod nazwiskiem Stendell, miało 521 hektarów i gorzelnię parową. Trzymano tam 52 konie, 169 sztuk bydła, 126 świń i 1130 owiec. Właścicielem Amalienruh, liczącego 491 hektarów, był Johannes Stendell. Zapewne to on podpisał w 1897 roku zawiadomienie o śmierci Wilhelma. [121](https://archive.org/details/WestPrussia-AddressBooks) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up)
+
 ![Amalienruh staje się osobnym obszarem](assets/amal98.jpg)
 
 Punkt pierwszy ogłoszenia dotyczy dzisiejszego Malinowa. [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up)
@@ -1251,6 +1253,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Der Gesellige (Graudenzer Zeitung), 8 XII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_288_246048/page/n2/mode/1up) · DE  
    Nr 288. Korespondencja z Hammerstein z 6 XII. — Odczyt ze skanu · XII 2026
+
+121. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+   S. 140–141 Amalienruh, s. 144–145 Krummensee. W zbiorze plik „Westpreussisches Gueter-Adressbuch- 1903”, strony pliku 176–181. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
