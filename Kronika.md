@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 W listopadzie 1354 roku wielki mistrz krzyżacki nadał w Krzemieniewie 64 włóki. Kiedy ponownie zmierzono ziemię, wyszło o dziesięć więcej. Zachował się dokument, w którym komtur rozstrzyga, kto odniesie korzyść z tej pomyłki i kto poniesie stratę, gdyby mierniczy jeszcze raz zmienił zdanie. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+> **W tej kronice**Pięć nowych sal i remont szkołyZdjęcie szkolnego zespołu z 1994 rokuSpór radnych o salę gimnastycznąIle dzieci chodziło do szkoły w latach 2014–2025
+
 ### Jak daleko sięga historia osady?
 
 Gminny wykaz stanowisk archeologicznych wymienia w obrębie Krzemieniewa ślady osadnictwa pradziejowego, kultury wielbarskiej i wczesnego średniowiecza. Przy numerze 27-28/A13 widnieje wczesnośredniowieczna osada. Sam wykaz nie dowodzi ciągłości zabudowy w miejscu późniejszej wsi. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
@@ -158,6 +160,14 @@ W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym w
 
 Przy pozycji 23 obok Steinhausa figurują pastor Müller z Lędyczka i właściciel ziemski Stendell. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
+### Pięć teczek jednej szkoły
+
+Kto stawał przy tablicy przed Albertem Steinhausem? W Pile najstarszą teczkę opisano po prostu *Schule in Krummensee*. Ma numer 5602 i obejmuje lata 1809–1898. Rocznik z nazwiskiem Steinhausa przypada na ostatnie lata tego okresu. To przydatny punkt wyjścia, kiedy na odwrocie klasowego zdjęcia ocalała tylko niemiecka nazwa wsi. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+Osobną historię mają szkolne budynki. Przebieg prac może dać się odtworzyć z dwóch następujących po sobie teczek budowlanych. Pierwsza, 5603, obejmuje lata 1893–1901, a druga, 5604, zaczyna się w 1901 roku i sięga 1941. Rok 1900 podany w opracowaniu Zybajły wypada w zakresie dat pierwszej z nich. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+O nauczycielach z XX wieku więcej obiecuje numer 5605. W opisie są zasady nauczania, zatrudnianie i sprawy osobowe. W tytule 5606 pojawiają się dochody nauczyciela oraz uposażenie szkoły. W internetowym inwentarzu przy każdej z tych sygnatur jest zero skanów. Dopiero z akt będzie można wydobyć nazwiska następców Steinhausa. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
 ### Aleja lipowa i dziedziniec
 
 Gmina opisuje parterowy murowany dwór z połowy XIX wieku, do którego wiodła aleja lipowa. W programie opieki nad zabytkami pojawia się pałac z 1889 roku i pozostałości założenia po północnej stronie wsi. Nie wiadomo, czy druga data oznacza przebudowę, czy budowę kolejnej siedziby. [1](https://czarne.pl/solestwo-krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
@@ -189,6 +199,16 @@ Dla obu wyznań wskazano różne miejsca. Krummensee i Heinrichswalde. Miejscow
 ![Urzędy dla obszaru dworskiego](assets/l67.jpg)
 
 Osobny wiersz w spisie, te same miejscowości w rubrykach dotyczących kościołów i urzędu stanu cywilnego. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+### Adres w Malinowie
+
+Na niemieckiej mapie można mieszkać w *Amalienruh*, a w spisie figurować pod Krummensee. Tak jest z Malinowem. Gminny opis dawnego majątku wymienia trzy sąsiadujące ze sobą części. Do pałacu przylegał park, obok było podwórze gospodarcze, a rodziny pracowników mieszkały w osobnej kolonii. Wiek najstarszego ze wskazanych budynków gospodarczych, obory, określono datą 1880. [40](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+Gdy w czerwcu 1998 roku przyjechał tam reporter, ostatnia z sześciu rodzin mieszkających w pałacu wciąż miała tam swój dom. Późniejszy opis konserwatorski mówi już o pojedynczych zagrodach dawnej kolonii. Kiedy na starym zdjęciu z Malinowa ktoś wskaże okno mieszkania, warto dopytać, o który z tych budynków chodziło. [67](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+![Trzy części Malinowa](assets/malinowo16.jpg)
+
+Gminny program opieki nad zabytkami, s. 34, punkt 5. Opis założenia i zabudowy kolonii. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ### Pieniądze na drogę do Krummensee
 
@@ -290,6 +310,16 @@ Paragraf 2 pkt 5 uchwały z 29 września łączy obszary Sierpowa i Wyczech w�
 
 Uchwała z 9 grudnia wymienia sołectwa nowej gminy. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+### Co przeniesiono do powiatu szczecineckiego
+
+W sierpniu 1953 roku w rozporządzeniu zmieniającym granice powiatów pojawiają się obok siebie Sokole, Sierpowo i Krzemieniewo. Wystarczy pominąć jeden wiersz, żeby na mapie przesunąć całą wieś. Do gminy Szczecinek włączono południowo-zachodnią część karty 2 wymienionych obrębów. Przy Krzemieniewie wydrukowano numer 117. [83](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
+Rok później wieś wymienia uchwała o gromadzie Sierpowo. W poszukiwaniu powojennego gospodarstwa znaczenie mają oba adresy. W zasobie oddziału archiwum w Słupsku pod sygnaturą 27/800/0 zachowały się statystyki dawnej gminy Cierznie i dokumenty komisji podziału administracyjnego. Można tam szukać śladów tego, jak przebiegało przekazywanie gruntów. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [82](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966)
+
+![Krzemieniewo ma numer 117](assets/granica53.jpg)
+
+Dz.U. z 1953 r., s. 312. Punkt 4 wymienia trzy obręby. Zdanie kończy się dopiero pod wyliczeniem. [83](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
 ### Praca i mieszkanie dla dwóch rodzin
 
 W 1968 roku Państwowe Gospodarstwo Rolne Krzemieniewo szukało dwóch rodzin do pracy przy bydle i traktorzysty z uprawnieniami na kombajn oraz ciągnik DT. Od kandydatów do pracy w oborze wymagano przynajmniej dwóch lat praktyki. Zapewniano mieszkanie. Zachętą miały być też ośmioklasowa szkoła, przedszkole, sklep, przystanek PKS oraz gabinet lekarsko-dentystyczny. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
@@ -299,6 +329,26 @@ W 1970 roku Krzemieniewo liczyło według gminy 448 mieszkańców. Na początku
 ### Szkoła potrzebuje dziesięciu milionów
 
 W lutym 1986 roku koszt dokończenia rozbudowy szkoły szacowano na dziesięć milionów ówczesnych złotych. Z budżetu przyznano sześć. Resztę miały przynieść dobrowolne wpłaty. W czerwcu następnego roku po kolejnych opóźnieniach naczelnik wskazał nowy termin, październik. Zebrano mieszkańców Krzemieniewa, Domisławia i Sierpowa. Zadeklarowali prace warte około trzech milionów. Do zakończenia robót potrzeba było wówczas ośmiu. [61](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+### Pięć sal i wciąż trwający remont
+
+Przed rokiem szkolnym 1986/87 z Krzemieniewa nadeszła wiadomość o przekazaniu do użytku pięciu sal lekcyjnych. Starszą część szkoły nadal remontowano. Do końca września zamierzano przygotować jeszcze dwa mieszkania dla nauczycieli. Z komunikatu nie dowiemy się, komu przypadły klucze. [84](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
+
+Dzięki temu łatwiej zrozumieć pozorną sprzeczność. Dzieci mogły już korzystać z nowych izb, kiedy dorośli z trzech wsi radzili jeszcze nad dokończeniem robót. Ogłoszony w następnym roku październikowy termin dotyczył końca prac. Obie wiadomości w dzienniku dzielił prawie cały rok szkolny. [84](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+### Gdzie zostawały młodsze dzieci
+
+Przed rokiem szkolnym 1986/87 w Krzemieniewie można było ukończyć osiem klas. W Sierpowie i Domisławiu uczono wtedy w zakresie czterech. Z późniejszego zestawienia w „Głosie Czarnego” wiadomo, że w Sierpowie działała filia szkoły w Krzemieniewie. To cenna wskazówka dla kogoś, kto szuka swoich dawnych świadectw. [84](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [88](https://bibliotekacyfrowa.eu/Content/26337/28063-0001.pdf#page=6)
+
+Po książkę nie zawsze trzeba było dojeżdżać do szkoły. Jesienią 1989 roku biblioteka w Czarnem miała punkty wypożyczania w obu wsiach, a także w Nadziejewie i Bińczu. Wyczechy miały osobną filię. Jedna rodzina mogła więc pamiętać dwa zupełnie różne miejsca, w których dzieci oddawały przeczytane książki. [87](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
+
+### Drogi od strony lasu
+
+W lipcu 1988 roku pod nazwą Nadleśnictwa Czarne zapisano połączenia z Domyśla i Prądów do Krzemieniewa. Znacznie niżej w tabeli, wśród dróg związanych z gospodarstwem w Wyczechach, znajdziemy odcinek z Krzemieniewa do Uniechowa. Tą samą nazwą wsi opisano więc drogi prowadzące w kilku kierunkach. Wykaz nie wymienia przystanków szkolnego autobusu. [85](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+![Przez las od Domyśla i Prądów](assets/szosy88.jpg)
+
+Wojewódzki wykaz dróg, pozycje 7 i 9. Obok zapisano też dojazd do Lędyczka II. [85](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 ### Gdzie mieszkał proboszcz
 
@@ -314,6 +364,18 @@ Na turnieju ośmiu wsi w Sokolu w 1989 roku gospodarze zwyciężyli przed Krze
 
 W 1993 roku gazeta pokazała wybieg z krowami. Pięć lat później w obiegu były już zupełnie inne rachunki. Zamiast liczby zwierząt liczyło się to, ile pieniędzy zostanie rodzinie na jeden dzień. [64](https://bibliotekacyfrowa.eu/Content/26291/27994-0001.pdf#page=12) [66](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10)
 
+### Jak odnaleźć zdjęcie szkolnego zespołu
+
+W poniedziałek 24 stycznia 1994 roku na szóstej stronie lokalnego dodatku do gazety znalazły się dwa zdjęcia z Krzemieniewa. Jedno przedstawia kościół. Na drugim są dziewczęta z klas od trzeciej do ósmej podczas próby. Podpis podaje nazwę zespołu, odczytaną w tekście cyfrowym jako „Triltonki”, oraz nazwisko instruktora muzyki Henryka Kowalczyka. Na dole kolumny zdjęcia przypisano Radosławowi Brzostkowi. [89](https://bibliotekacyfrowa.eu/Content/51587/29066.pdf#page=6)
+
+Nazwisk dziewcząt brakuje. Kto ma własną odbitkę albo rozpozna się w gazecie, może pomóc odtworzyć skład zespołu. Warto zapisać rok szkolny i tytuł piosenki, którą wtedy ćwiczono. Rok później w relacji z dożynek nazwisko Henryka Kowalczyka pojawia się wśród trzech akordeonistów. [89](https://bibliotekacyfrowa.eu/Content/51587/29066.pdf#page=6) [86](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
+
+### Osiem oddziałów
+
+Rok szkolny w 1995 roku rozpoczął się w poniedziałek 4 września. W Krzemieniewie spodziewano się 172 dzieci w ośmiu oddziałach. W Wyczechach na 298 uczniów przypadało trzynaście oddziałów, a w Czarnem na 1046 uczniów czterdzieści trzy. Notatka z 13 września pozwala policzyć, że w Krzemieniewie na oddział przypadało przeciętnie nieco ponad 21 dzieci. [86](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
+
+Jak wyglądało zaplecze szkoły, widać w kolejnych rocznikach prasy. Kilka lat później przed radnymi stanęło pytanie, ile miejsca będą potrzebowały dzieci na lekcje wychowania fizycznego. [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14)
+
 ### Spotkanie w świetlicy
 
 W podpisie pod zdjęciem z 1993 roku reporter odnotował kurczenie się stada. Zakład Rolny w Krzemieniewie podlegał już Gospodarstwu Rolno-Przemysłowemu Skarbu Państwa w Wyczechach. W 1996 roku szkoła nadal była jedną z trzech ośmioklasowych w gminie, obok Czarnego i Wyczech. [64](https://bibliotekacyfrowa.eu/Content/26291/27994-0001.pdf#page=12) [65](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
@@ -326,11 +388,35 @@ W czerwcu ukazał się reportaż z Malinowa. W niszczejącym pałacu, w któ
 
 W sierpniu 1999 roku mieszkańcy czekali na telefony bezprzewodowe. Maszt już stał, ale między nim a częścią domowych anten rosły drzewa. Przeciw wycince zdrowych lip zaprotestowali mieszkańcy. Po sprzeciwie komisji rady miejskiej wycinkę wstrzymano. Nie wiadomo, czy chodziło o drzewa z dawnej alei dworskiej. [68](https://bibliotekacyfrowa.eu/Content/13840/8343-0001.pdf#page=10) [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
+### Dwadzieścia cztery metry na dwanaście
+
+Na początku 2000 roku Jan Zieniuk wymieniał wśród potrzeb gminy dwie sale gimnastyczne. Jedną w Czarnem, drugą w Krzemieniewie. Burmistrz mówił o zamiarze emisji obligacji o łącznej wartości czterech milionów złotych w ciągu trzech lat. Był to pomysł na sfinansowanie kilku inwestycji gminnych. [91](https://bibliotekacyfrowa.eu/Content/59837/66346.pdf#page=3)
+
+W kwietniu następnego roku „Głos Pomorza” opisał spór na sesji. Według przedstawionych tam założeń sala w Krzemieniewie miała mieć 24 na 12 metrów. Koszt szacowano na milion złotych. Na pierwszy rok przewidziano 244 tysiące. Włodzimierz Foryszewski chciał przed podjęciem decyzji poznać przewidywaną liczbę urodzeń. Odpowiadał mu Wojciech Gorgol. Ireneusz Witkowski obawiał się, że przy dwóch rozpoczętych budowach może zabraknąć środków na ukończenie obu. [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14)
+
+Większość radnych opowiedziała się za budową. We wrześniu gazeta informowała o przygotowaniu dokumentacji i planowanym na październik rozstrzygnięciu przetargu. W tej samej notatce padła data zakończenia robót przy drugiej sali, w Czarnem. Dla budynku w Krzemieniewie przydałby się protokół odbioru albo fotografia z pierwszych zawodów. [93](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3) [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14)
+
+### Czterdzieści osób na zebraniu
+
+W marcu 2002 roku na dole strony „Dziennika Człuchowskiego” znalazła się krótka wiadomość o zebraniu założycielskim koła Związku Młodzieży Wiejskiej. Przyszło czterdzieści osób. Przewodniczącym wybrano Krzysztofa Pomorczaka z Krzemieniewa. Było to wówczas drugie koło w gminie. Organizatorzy chcieli przygotowywać dla młodzieży imprezy kulturalne i rozrywkowe. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
+
 ### Zawody na wodzie i na lądzie
 
 Po zwycięstwie w 2000 roku Krzemieniewo gościło następny turniej. W lipcu 2001 roku Rafał Żarnowski wygrał łowienie ryb w stawie, Alicja Gorgol rzut piłką lekarską, a Andrzej Broniewicz podnoszenie ciężarka i pchnięcie kulą. Wygrali zawodnicy Nadziejewa przed Wyczechami i gospodarzami. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
 
 650 lat od nadania ziemi świętowano w 2004 roku. Podczas jarmarku i festiwalu wystąpiło 213 wykonawców w 15 zespołach. Pierwszą nagrodę zdobyły „Pomorzanki” z Czarnego. Dopiero w styczniu 2006 roku prasa informowała o formalnej zmianie rodzaju miejscowości z osady na wieś. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16) [71](https://bibliotekacyfrowa.eu/Content/78243/85388.pdf#page=9) [72](https://bibliotekacyfrowa.eu/Content/30991/34682-0001.pdf#page=8)
+
+### Kto miał oczyścić zbiornik
+
+W lipcu 1994 roku Zarząd Gminy Czarne zaprosił wykonawców do składania ofert na odnowienie zbiornika wodnego w Krzemieniewie. Dokumentację można było przeczytać w pokoju numer 9 przy ul. Moniuszki. Termin otwarcia ofert wyznaczono na 2 sierpnia o dziesiątej. Ogłoszenie nie podaje, kto podjął się pracy. Od tego zaproszenia do zawodów wędkarskich z 2001 roku upłynęło siedem lat. [90](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+
+### Sześć nazw w jednym statucie
+
+Podczas zebrania wiejskiego mogą spotkać się ludzie, którzy na pytanie o miejsce zamieszkania udzielą sześciu różnych odpowiedzi. W statucie uchwalonym w 2007 roku obok samego Krzemieniewa wyliczono Lędyczek Drugi, Malinowo, Rębno, Prądy oraz Lestnicę. Gdy w zestawieniu liczbowym pojawia się słowo „sołectwo”, warto sprawdzić, czy liczono mieszkańców wszystkich tych miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
+
+![Krzemieniewo i pięciu sąsiadów](assets/krzem07.jpg)
+
+Załącznik nr 5 do uchwały z 21 listopada 2007 r. Początek statutu w prawej kolumnie. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
 
 ### Powrót liczby 448
 
@@ -344,9 +430,36 @@ Liczba zameldowanych w ciągu roku zmalała o cztery. Malinowo ujęto osobno. 
 
 We wrześniu 2024 roku do szkoły dowożono z Sierpowa i Domisławia po siedmioro dzieci. Rok później łącznie dziewięcioro. [73](https://bip.czarne.pl/pobierz/13669#page=14)
 
+### Kiedy zaczęło ubywać uczniów
+
+We wrześniu 2014 i 2017 roku wpisano do tabeli dokładnie tyle samo uczniów. Po 67. Tymczasem w pierwszym z tych lat ostatnią klasą była szósta, a w drugim już siódma. W 2018 roku wróciła klasa ósma, do której zapisano trzynaścioro dzieci. Łatwiej porównać wrzesień 2021 i 2022 roku. Liczba klas się nie zmieniła, a uczniów w ciągu roku ubyło dwadzieścioro. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+*Dzieci w szkole i w oddziale przedszkolnym. Stan na 30 września.*
+
+| Rok | Klasy szkolne | Przedszkole | Zakres klas |
+|---|---|---|---|
+| 2014 | 67 | 11 | I–VI [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2015 | 62 | 13 | I–VI [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2016 | 60 | 20 | I–VI [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2017 | 67 | 16 | I–VII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2018 | 68 | 20 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2019 | 65 | 20 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2020 | 57 | 20 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2021 | 68 | 15 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2022 | 48 | 12 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2023 | 45 | 11 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2024 | 37 | 6 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+| 2025 | 28 | 7 | I–VIII [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) |
+
+W styczniu 2026 roku w strategii gminy przy szkole w Krzemieniewie zapisano 35 uczniów. Zestawienie zachowane na dwóch stronach uzasadnienia pozwala odtworzyć ten wynik. W dniu 30 września 2025 roku 28 dzieci uczyło się w klasach I–VIII, a siedmioro w oddziale przedszkolnym. Między tymi dwiema liczbami w ostatnim wierszu widać liczebność wszystkich ośmiu klas. W czwartej uczyło się jedno dziecko, w piątej sześcioro. [96](https://rada.czarne.pl/pliki/czarne/zalaczniki/514/0007-2-2026.pdf#page=14) [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+![Skąd się wzięła liczba 35](assets/szkola25.jpg)
+
+Strategia gminy, s. 12. Liczby dla Czarnego, Wyczech i Krzemieniewa zapisano razem. Ich zakres trzeba sprawdzić dla każdej szkoły osobno. [96](https://rada.czarne.pl/pliki/czarne/zalaczniki/514/0007-2-2026.pdf#page=14)
+
 ### Ostatni rok szkoły pod numerem 16
 
-We wrześniu 2014 roku do szkoły chodziło 67 uczniów i 11 przedszkolaków. W ostatnim roku szkolnym do klas I–VIII uczęszczało 28 dzieci, a do oddziału przedszkolnego siedmioro. W klasie piątej było jedno dziecko. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [75](https://prk24.pl/92152372/szkola-podstawowa-w-krzemieniewie-w-gminie-czarne-ma-zostac-zlikwidowana) [77](https://weekendfm.pl/?n=125774&slug=szkoa-podstawowa-w-krzemieniewie-ostatecznie-zlikwidowana-placowka-bedzie-dziaac-tylko-do-konca-roku-szkolnego)
+We wrześniu 2014 roku do szkoły chodziło 67 uczniów i 11 przedszkolaków. W ostatnim roku szkolnym do klas I–VIII uczęszczało 28 dzieci, a do oddziału przedszkolnego siedmioro. W klasie czwartej było jedno dziecko. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [75](https://prk24.pl/92152372/szkola-podstawowa-w-krzemieniewie-w-gminie-czarne-ma-zostac-zlikwidowana) [77](https://weekendfm.pl/?n=125774&slug=szkoa-podstawowa-w-krzemieniewie-ostatecznie-zlikwidowana-placowka-bedzie-dziaac-tylko-do-konca-roku-szkolnego)
 
 ![Jak zmieniały się roczniki](assets/uch2.jpg)
 
@@ -394,6 +507,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1804 i 1811** — Narodziny Karla i Adolfa von Dorpowskich. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
 
+**1809** — Początek zakresu dat najstarszej zachowanej teczki szkolnej w Pile. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
@@ -406,7 +521,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1900** — Budowa szkoły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
+**1 XII 1910** — W spisie 261 osób w gminie i 153 na obszarze dworskim. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
 **1911** — Dofinansowanie przedłużenia szosy. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+
+**10 I 1923** — W Krzemieniewie rodzi się Hella Gerwin. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
 
 **1925** — Odlanie stalowego dzwonu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -416,25 +535,63 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Krzemieniewo w dwóch urzędowych wykazach. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
 
+**18 VI 1947** — Poświęcenie kościoła po wojnie. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+**22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 117. [83](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
 **1954** — Wieś w gromadzie Sierpowo. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1959** — Wpis kościoła i jego otoczenia do rejestru. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 **1968** — PGR zatrudnia rodziny do pracy przy bydle. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
 
+**1970** — W opisie gminy wieś ma 448 mieszkańców. [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
 **1972** — Uchwała o utworzeniu gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**1974** — Parafia w Krzemieniewie z siedzibą w Bińczu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 **1986–1987** — Zbiórka i prace przy szkole. [61](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
+**1986** — Prasa potwierdza oddanie pięciu sal lekcyjnych. [84](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
+
+**11 VII 1988** — W wykazie dróg połączenia z Domyślem i Prądami. [85](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
 **1989** — Powstaje obecna parafia. [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+**21 X 1989** — Wiadomość o punkcie bibliotecznym we wsi. [87](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
+
+**24 I 1994** — Gazeta zamieszcza zdjęcie z próby szkolnego zespołu. [89](https://bibliotekacyfrowa.eu/Content/51587/29066.pdf#page=6)
+
+**2 VIII 1994** — Planowane otwarcie ofert na renowację zbiornika. [90](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+
+**4 IX 1995** — Na rozpoczynający się rok szkolny przewidziano 172 uczniów. [86](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
 **1998** — Protest w świetlicy i reportaż z Malinowa. [66](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10) [67](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6)
 
+**7 I 2000** — Burmistrz wymienia dwie planowane sale gimnastyczne. [91](https://bibliotekacyfrowa.eu/Content/59837/66346.pdf#page=3)
+
 **2001** — Krzemieniewo gospodarzem turnieju wsi. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+
+**5 IV 2001** — Prasa relacjonuje spór o koszt i termin inwestycji. [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14)
+
+**14 IX 2001** — Gotowa dokumentacja sali i zapowiedź przetargu. [93](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
+
+**1 III 2002** — Informacja o utworzeniu koła ZMW. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
 
 **2004** — Festiwal na 650-lecie. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16)
 
-**2026** — 31 sierpnia kończy działalność szkoła pod numerem 16. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [80](https://bip.czarne.pl/dokumenty/8893)
+**21 XI 2007** — Statut sołectwa wymienia sześć miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
+
+**30 IX 2021** — W ośmiu klasach 68 dzieci. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+**30 IX 2025** — W szkole 28 uczniów i siedmioro dzieci w oddziale przedszkolnym. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [96](https://rada.czarne.pl/pliki/czarne/zalaczniki/514/0007-2-2026.pdf#page=14)
+
+**24 XI 2025** — Uchwała o zamiarze likwidacji szkoły. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+**27 IV 2026** — Rada decyduje o likwidacji szkoły z końcem sierpnia. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+
+**31 VIII 2026** — Kończy działalność szkoła pod numerem 16. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [80](https://bip.czarne.pl/dokumenty/8893)
 
 ## Liczby, nazwy, osoby
 
@@ -492,6 +649,18 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jan Zieniuk i Sabina Nowakowska** — Spotkanie z mieszkańcami
 
 **Alicja Gorgol, Rafał Żarnowski i Andrzej Broniewicz** — Zawodnicy gospodarzy w 2001 roku
+
+**Henryk Kowalczyk** — Instruktor na próbie szkolnego zespołu
+
+**Radosław Brzostek** — Zdjęcia na stronie „Głosu Czarnego” w 1994 roku
+
+**Włodzimierz Foryszewski** — Głos w dyskusji o liczbie przyszłych uczniów
+
+**Wojciech Gorgol** — Debata o sali gimnastycznej
+
+**Ireneusz Witkowski** — Przewodniczący komisji budżetowej podczas debaty
+
+**Krzysztof Pomorczak** — Przewodniczący koła ZMW w 2002 roku
 
 ### Gdzie szukać śladów rodziny?
 
@@ -566,6 +735,8 @@ Im westpreußischen Katasterindex von 1772/73 findet man den Ort als Crummensee.
 Die evangelische Schule hatte laut Verzeichnis von 1887 einen Lehrer und 104 Kinder. In der Kirche wurde im 19. Jahrhundert eine Orgel eingebaut. 1947 wurde das Gotteshaus katholisch geweiht. Die heutige Pfarrei entstand 1989. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 Die Lebenswege von Klara und Hella Gerwin sowie Arthur Wohlgemuth führen von hier bis ins Warschauer Ghetto. Das alte Gästebuch des Kreises enthält Suchanfragen zu den Familien Gutzke und Balkow. Für die Familienforschung sind auch die drei Gemeindeseelenlisten im Bestand Ost-Dok 3 von Interesse. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/) [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [53](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [52](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
+Im September 1995 rechnete die Grundschule in Krzemieniewo mit 172 Kindern in acht Klassen. Von der Probe einer Gesangsgruppe der Schule berichtet bereits die örtliche Zeitung vom 24. Januar 1994. Am 30. September 2025 besuchten noch 28 Kinder die Klassen eins bis acht, sieben weitere die Vorschulgruppe. Die Tabelle im Anhang des Ratsbeschlusses vom 27. April 2026 verzeichnet ein Kind in der vierten Klasse und sechs in der fünften. [89](https://bibliotekacyfrowa.eu/Content/51587/29066.pdf#page=6) [86](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6) [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
 
 ## Źródła i opracowania
 
@@ -814,6 +985,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 81. [Burmistrz Gminy Czarne, zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=7) · PL  
    Załącznik nr 3, Fundusz Sołecki 2026, obrazy 7 i 8. Plan po zmianach. — Odczyt tabeli · XII 2026
 
+82. [Gmina wiejska Cierznie, 27/800/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 40 jednostek z lat 1946–1954, m.in. statystyki gospodarcze i protokoły. Katalog bez skanów. — Opis archiwalny · XII 2026
+
+83. [Dz.U. z 1953 r. nr 41, poz. 194](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) · PL  
+   Rozporządzenie Rady Ministrów z 22 VIII, § 1 pkt 4. S. 312. Wśród trzech obrębów z gminy Cierznie jest Krzemieniewo nr 117. — Odczyt ze skanu · XII 2026
+
+84. [„Głos Pomorza”, przygotowania do roku szkolnego 1986/87](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) · PL  
+   Obraz 8. Informacja z gminy Czarne. Oddanie pięciu sal, remont starszej części, zapowiedź mieszkań dla nauczycieli. — Tekst cyfrowy numeru · XII 2026
+
+85. [Wykaz dróg, Dz. Urz. Woj. Słupskiego, 11 VII 1988 r.](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) · PL  
+   Poz. 95, obraz 11. Drogi do Krzemieniewa w pozycjach 7, 9, 32 i 41. Dojazd do Malinowa w pozycji 31. — Odczyt ze skanu · XII 2026
+
+86. [„Głos Czarnego”, 13 IX 1995 r., s. 6](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6) · PL  
+   Dodatek do „Głosu Słupskiego”. Notatka „Witaj szkoło!” oraz relacja z dożynek. Osobne zestawienia wyników konkursów. — Tekst cyfrowy numeru · XII 2026
+
+87. [„Głos Pomorza”, wydanie z 21–22 X 1989 r.](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11) · PL  
+   S. 11. Placówki biblioteczne w gminie Czarne. Wykaz punktów wypożyczania i informacja o filii w Wyczechach. — Tekst cyfrowy numeru · XII 2026
+
+88. [„Głos Czarnego”, Pomagają szkole](https://bibliotekacyfrowa.eu/Content/26337/28063-0001.pdf#page=6) · PL  
+   Bałtycka Biblioteka Cyfrowa, obiekt 26337, s. 6. Wzmianka o podporządkowaniu filii w Sierpowie. Podane obok zatrudnienie dotyczy szkoły w Czarnem. — Tekst cyfrowy numeru · XII 2026
+
+89. [„Głos Czarnego”, 24 I 1994 r.](https://bibliotekacyfrowa.eu/Content/51587/29066.pdf#page=6) · PL  
+   S. 6. Podpis fotografii z próby dziewczęcego zespołu z Krzemieniewa. Na tej samej stronie materiał o projekcie budżetu. — Tekst cyfrowy numeru · XII 2026
+
+90. [Zarząd Gminy Czarne, ogłoszenie o renowacji zbiornika](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) · PL  
+   „Głos Czarnego”, lipiec 1994 r., s. 6. Termin składania i otwarcia ofert. Dane o dokumentacji. — Tekst cyfrowy numeru · XII 2026
+
+91. [„Dziennik Człuchowski”, 7 I 2000 r.](https://bibliotekacyfrowa.eu/Content/59837/66346.pdf#page=3) · PL  
+   S. 3. Wypowiedź Jana Zieniuka o zamierzeniach gminy, finansowaniu inwestycji i gimnazjum. — Tekst cyfrowy numeru · XII 2026
+
+92. [Nowa budowa, „Głos Pomorza”, 5 IV 2001 r.](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14) · PL  
+   S. 14. Spór o równoległą realizację dwóch sal. Nazwiska radnych, wymiary, plan wydatków. — Tekst cyfrowy numeru · XII 2026
+
+93. [Sala z poślizgiem, „Dziennik Człuchowski”, 14 IX 2001 r.](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3) · PL  
+   S. 3. Osobno budowa w Czarnem i przygotowana dokumentacja w Krzemieniewie. Zapowiedź przetargu. — Tekst cyfrowy numeru · XII 2026
+
+94. [Kolejne koło, „Dziennik Człuchowski”, nr 9 (174), 1 III 2002 r.](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6) · PL  
+   S. 6, lewa kolumna u dołu. Powstanie koła ZMW, liczba obecnych i nazwisko przewodniczącego. — Odczyt ze skanu · XII 2026
+
+95. [Uchwała Rady Miejskiej w Czarnem nr XII/79/07 z 21 XI 2007 r.](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44) · PL  
+   Dz. Urz. Woj. Pomorskiego nr 34 z 8 V 2008 r., poz. 1051. Załącznik nr 5, § 1 ust. 2 na s. 3536 (obraz 44). Źródło historyczne. — Odczyt ze skanu · XII 2026
+
+96. [Strategia Rozwiązywania Problemów Społecznych Gminy Czarne na lata 2026–2032](https://rada.czarne.pl/pliki/czarne/zalaczniki/514/0007-2-2026.pdf#page=14) · PL  
+   Uchwała nr 0007.2.2026 z 29 I 2026 r. S. 12 strategii, obraz 14. Stan na 30 IX 2025 r. według SIO. Rozbicie na klasy podaje uzasadnienie uchwały z 27 IV. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Dzieci i otoczenie są wyobrażone. Cztery zdjęcia i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Ruthenberg ze zbiorów IfL w Lipsku, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Dzieci i otoczenie są wyobrażone. Cztery zdjęcia i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Ruthenberg ze zbiorów IfL w Lipsku, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
