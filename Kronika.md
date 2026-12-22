@@ -581,6 +581,10 @@ Dz.U. z 1953 r., s. 312. Punkt 4 wymienia trzy obręby. Zdanie kończy się dop
 
 ### Spółdzielnia „Wolność”
 
+W marcu 1947 roku ogłoszono listę zakładów przechodzących na własność państwa. Jest na niej młyn elektryczny we wsi zapisanej jako „Krzemjenowo, gm. Człuchów”. Jako właściciela podano Hermanna Kemmera. Najpewniej chodzi o Krzemieniewo, choć należało ono do gminy Cierznie. Innej wsi o tej nazwie w powiecie nie znamy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n60/mode/1up)
+
+Na początku 1949 roku w wykazie trzyletnich szkół przysposobienia rolniczego pojawia się Krumża z pocztą w Cierzniach. To najpewniej Krzemieniewo pod dawniejszą nazwą. Ilu uczniów miała szkoła i jak długo działała, nie wiemy. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
+
 W marcu 1953 roku tygodnik „Wieś” opisywał spółdzielnie produkcyjne w powiecie człuchowskim. Krzemieniewo posłużyło za przykład kłopotów. Rok wcześniej dwa razy wprowadzano tu normy pracy, lecz „mało kto ich przestrzegał”. Ludzie obawiali się, że przez normy wyrobią mniej dniówek. Autor uznał, że nie zrozumieli celu. Był to tekst propagandowy, a głosu samych spółdzielców w nim nie ma. [111](https://archive.org/details/pbc.gda.pl.Nr_012_106400/page/n6/mode/1up)
 
 W grudniu 1958 roku ogłoszono, że Rolniczy Zespół Spółdzielczy „Wolność” w Krzemieniewie rozwiązano dwiema uchwałami ogólnego zebrania. Wierzyciele mieli sześć miesięcy na zgłoszenie roszczeń. Najprawdopodobniej była to ta sama spółdzielnia, o której pisano pięć lat wcześniej. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958/page/n3/mode/1up)
@@ -876,9 +880,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 II 1945** — Radziecka 19. Armia dochodzi do linii przez Krummensee. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
+**III 1947** — Młyn elektryczny w wykazie zakładów przejmowanych przez państwo. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n60/mode/1up)
+
 **1947** — Krzemieniewo w dwóch urzędowych wykazach. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
 
 **18 VI 1947** — Poświęcenie kościoła po wojnie. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+**II 1949** — Krumża w wykazie szkół przysposobienia rolniczego. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
 **22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 117. [83](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
@@ -1600,6 +1608,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) · DE  
    S. 67, wykaz sędziów patrymonialnych z 14 lutego 1845 r., poz. 20: Zweigert, Crummensee. — Odczyt ze skanu · XII 2026
+
+157. [Szczeciński Dziennik Wojewódzki, nr 5 z 15 III 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n60/mode/1up) · PL  
+   Poz. 33, siódmy wykaz przedsiębiorstw przechodzących na własność państwa, nr 4170: młyn elektryczny, „Krzemjenowo, gm. Człuchów”. — Odczyt ze skanu · XII 2026
+
+158. [Szczeciński Dziennik Wojewódzki, nr 3 z 28 II 1949 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) · PL  
+   Wykaz trzyletnich szkół przysposobienia rolniczego w województwie, nr 53–64, powiat człuchowski. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
