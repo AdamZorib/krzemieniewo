@@ -945,6 +945,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Szukaj pod hasłem *Krummensee, Kreis Schlochau*. Sprawdź też *Crummensee*, Krumza i Kromża. Skorowidz ksiąg ewangelickich kieruje także do Sierpowa (Breitenfelde) i Domisławia (Domslaff). Sprawdź, dla jakiego okresu dana miejscowość należała do parafii. [50](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=618) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
+
 W słupskim oddziale Archiwum Państwowego w Koszalinie zespół 27/917/0 obejmuje dwie jednostki z 1939 r. Zajrzyj także do bazy Metryki. Dla lat wojennych sprawdź według rodzaju aktu berliński Standesamt I i Landesarchiv Berlin. Przed zamówieniem odpisu ustal, gdzie jest właściwy rocznik. [48](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/164121) [49](https://metryki.genealodzy.pl/opozespole-id5408) [51](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=304)
 
 ### Akta szkolne w Pile
