@@ -58,7 +58,7 @@ W 1410 roku dziekan Mikołaj zaliczał tutejszy kościół do dekanatu chojnick
 
 Z drugiej połowy XVI wieku znamy kilku tutejszych duchownych. Atlas wymienia Jerzego Mokera, Jakuba Tulichiusa pod rokiem 1586 i Johanna Bornego pod rokiem 1589. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
-O dwóch z nich mówi zachowany spis ordynacji ze Stolp, dzisiejszego Słupska. 13 lutego 1586 roku wyświęcono tam Jakuba Tulichiusa z Koszalina dla kościołów „Crummenseh et Lesen” w sąsiednich Prusach. 3 kwietnia 1589 roku Johann Borne dostał te same dwa kościoły. Lesen to według wydawcy spisu Łoża. Innych wiadomości o najdawniejszych ewangelickich czasach tych parafii wydawca nie znał. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+O dwóch z nich mówi zachowany spis ordynacji ze Stolp, dzisiejszego Słupska. 13 lutego 1586 roku wyświęcono tam Jakuba Tulichiusa z Koszalina dla kościołów „Crummenseh et Lesen” w sąsiednich Prusach. 3 kwietnia 1589 roku Johann Borne dostał te same dwa kościoły. Lesen to według wydawcy spisu zapewne Łoża. Innych wiadomości o najdawniejszych ewangelickich czasach tych parafii wydawca nie znał. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
 ![Dwaj pastorzy dla Krzemieniewa i Łoży](assets/ordynacje86.webp)
 
@@ -102,13 +102,13 @@ Inaczej rozliczano pańszczyznę. W tygodniu wypadał dzień pracy konnej i pi
 
 Klucz do pozornej sprzeczności kryje się w podziale dóbr na części A i B. Dionizy Dorpowski, królewski poczmistrz, kupił w 1767 roku część A. Friedrich Wilhelm von Kleist zachował część B. W 1772 roku przeszła na jego synów Wilhelma Franza i Karla Friedricha. Zabezpieczone na majątku prawa miały także kobiety i dzieci, w tym żona Dorpowskiego z siedmiorgiem dzieci. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
 
-Kim był Dorpowski? Pruska lista właścicieli z 1774 roku zapisuje go jako Dionysa, lat 41, dawnego polskiego pułkownika. Mieszkał w Krzemieniewie. Rok później miał synów Karla Friedricha, lat 7, i Franza, lat 3. Młodszy to najpewniej późniejszy Franz Sigismund, ojciec dwóch generałów. Brat pułkownika, także Franz, dawny polski major, mieszkał w Dolgen na Pomorzu. Żona nazywała się Anna Rosina z domu von Jagwitz. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
+Kim był Dorpowski? Pruska lista właścicieli z 1774 roku zapisuje go jako Dionysa, lat 41, dawnego polskiego pułkownika. Mieszkał w Krzemieniewie. Rok później miał synów Karla Friedricha, lat 7, i Franza, lat 3. Młodszy to najpewniej późniejszy Franz Sigismund, ojciec dwóch generałów. Brat pułkownika, także Franz, dawny polski major, mieszkał w Dolgen na Pomorzu. Żona Dionizego nazywała się Anna Rosina z domu von Jagwitz. Księga hipoteczna wspomina o siedmiorgu ich dzieci. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
 
 ![Kleist i Dorpowski na liście z 1774 roku](assets/bar359.webp)
 
 Wydanie Maxa Bära, s. 15, poz. 358 i 359. Liczby w nawiasach to wiek, G oznacza dobra, Wg miejsce zamieszkania, S syna, Br brata. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
 
-Lista opisuje też część B. Kapitan von Kleist już nie żył. Jego synowie Wilhelm Franz, lat 9, i Karl Friedrich, lat 2, byli u dziadka i opiekuna, barona von Rotenhofa, w Peterkau. W 1776 roku baron mieszkał już w Krzemieniewie. Imię kapitana się nie zgadza. Lista podaje Franza, a księga hipoteczna Friedricha Wilhelma. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
+Lista opisuje też część B. Kapitan von Kleist już nie żył. Jego synowie Wilhelm Franz, lat 9, i Karl Friedrich, lat 2, byli u dziadka i opiekuna, barona von Rotenhofa, w Peterkau. W 1776 roku baron mieszkał już w Krzemieniewie. Imię kapitana się nie zgadza. Lista podaje Franza, a księga hipoteczna Friedricha Wilhelma. Friedrich Wilhelm miał brata Franza Christiana Bernharda, więc urzędnik mógł ich pomylić. To tylko przypuszczenie. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
 
 W domu Dorpowskich przez rok mieszkał Cas. Andr. Daniel Vogler, urodzony w 1756 roku syn pastora. Trafił tu po studiach w Halle, które ukończył 20 października 1778 roku. W maju 1781 roku objął posadę w szczecineckim gimnazjum. Szkolny biogram nie wyjaśnia, czym zajmował się w Krzemieniewie. Skoro w domu były dzieci, mógł być ich nauczycielem. To jednak tylko domysł. [98](https://archive.org/details/kpbc.umk.pl.1684_Neustettin_programm_1902_001_235393/page/n21/mode/1up)
 
