@@ -6,7 +6,7 @@ Kronika wsi w gminie Czarne, powiat człuchowski. Wydanie z 21 grudnia 2026 r.
 
 Po rozpakowaniu otwórz `index.html`. Liczba pozycji bibliograficznych wynosi 180. Kronika zawiera reprodukcje w czytelni (69), dwie mapy z punktami i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Przy powiększaniu skanu można sprawdzić, co znajduje się w sąsiednich wierszach.
 
-Osobną opowieść „Którędy do szkoły?” otwiera plik `opowiesc.html`. Prolog, 38 rozdziałów i epilog liczą łącznie około 8000 słów tekstu głównego. Przy tempie 200 słów na minutę lektura zajmuje około 40 min. To wydanie tekstowe bez nagrania audio.
+Osobną opowieść „Którędy do szkoły?” otwiera plik `opowiesc.html`. Prolog, 38 rozdziałów i epilog liczą łącznie około 5400 słów tekstu głównego. Przy tempie 200 słów na minutę lektura zajmuje około 27 min. To wydanie tekstowe bez nagrania audio.
 
 Obie strony, ilustracje i kroje pisma działają lokalnie. Odsyłacze do bibliotek, archiwów i sąsiednich kronik wymagają internetu.
 
