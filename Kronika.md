@@ -140,6 +140,8 @@ Zbieżność jest na tyle duża, że najpewniej chodzi o dwa opracowania danych
 
 Dionizy Dorpowski, dawny polski pułkownik, pełnił później urząd landrata chojnickiego. Zmarł 28 marca 1806 roku w Krzemieniewie. Miejscowe opracowania różnią się w sprawie wprowadzenia czynszu w zamian za pracę. Gmina przypisuje to Dionizemu, Zybajło majorowi Zygmuntowi. Artykuł w „Kawalierze” wskazuje dokładniej na Franciszka Zygmunta. Zybajło odnotował też uwłaszczenie w 1828 roku i dalsze ciężary gospodarzy. [10](https://de.wikipedia.org/wiki/Dionysius_von_Dorpowski) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
+Kilka miesięcy wcześniej, 7 grudnia 1805 roku o pierwszej w nocy, uciekł z Krzemieniewa myśliwy Friedrich Lütcke. Służył tu od wiosny. Pan von Dorpowsky zarzucił mu kradzieże i ogłosił list gończy. Opisał jasne włosy splecione w mały warkocz, nowy zielony surdut z białymi metalowymi guzikami i czarny trójgraniasty kapelusz. Podpisał się jako dziedzic, bez imienia, więc nie wiemy, czy był to Dionizy. [203](https://www.digitale-sammlungen.de/de/view/bsb10688010?page=28)
+
 W rodzinie Franza Sigismunda von Dorpowskiego i Henriette z domu von der Goltz urodzili się tu dwaj późniejsi generałowie pruscy. Karl Albrecht Hermann przyszedł na świat 9 grudnia 1804 roku. Do 21. pułku piechoty trafił w 1821 roku. Zmarł w Poczdamie w roku 1885. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [11](https://de.wikipedia.org/wiki/Karl_von_Dorpowski)
 
 Adolf Karl Julius, urodzony 11 września 1811 roku, uczył się w korpusach kadetów w Poczdamie i Berlinie. W latach 1837–1840 sam uczył w szkole 14. Dywizji. Dosłużył się stopnia generała porucznika. [12](https://de.wikipedia.org/wiki/Adolf_von_Dorpowski) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
@@ -188,7 +190,7 @@ Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. K
 
 Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy niej lata 1773 i 1810. To daty, pod którymi autor znalazł rodzinę w źródłach, a nie początek i koniec jej rządów. Potem herbarz zna ich już tylko w Dolgen koło Szczecinka, w 1836 i 1854 roku. Z ogłoszeń w dzienniku urzędowym wiemy jednak, że Krzemieniewo mieli jeszcze w styczniu 1830 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58) Z lat między nimi a Stendelem znamy troje właścicieli: von Rohra z 1848 roku, panią Werth sprzed 1858 roku i Grätzela, który wyjechał najpóźniej w 1857 roku. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up) [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
-W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski, nie wiemy. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
+W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski? Najpewniej to on był wtedy właścicielem. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696) Dwa spisy szlachty z XIX wieku wymieniają Hertzbergów przy Crummensee, ale żaden nie podaje roku. [204](https://www.digitale-sammlungen.de/de/view/bsb10013950?page=343) [205](https://www.digitale-sammlungen.de/de/view/bsb10428286?page=364)
 
 Hertzberg szukał dzierżawcy już trzy lata wcześniej, w 1820 roku. Pisał wtedy o łąkach zalewanych przez dziewięć śluz, o cegielni wypalającej trzy duże piece rocznie i o browarze urządzonym na nowo rok wcześniej. W 1829 roku na dobrach był już major von Dorpowski. Stany powiatu człuchowskiego wybrały go wtedy na deputowanego powiatowego. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
 
@@ -240,7 +242,7 @@ Cegłę chciał wypalać także chłop. W czerwcu 1863 roku landrat ogłosił, 
 
 Ogłoszenie nr 51 w dodatku do dziennika urzędowego, 15 lipca 1863 r. W trzecim wierszu odległość od zagrody, 428 prętów. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up)
 
-Ze zwierząt gospodarskich urząd pisał o owcach. 18 kwietnia 1845 roku z powodu świerzbu zakazano wywozić z Crummensee owce, wełnę, skóry i paszę. Zakaz zniesiono 17 września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
+Ze zwierząt gospodarskich urząd pisał o owcach. 28 grudnia 1843 roku z powodu świerzbu zakazano handlu owcami, wełną, skórami i paszą w Crummensee i Remmen. W Crummensee zakaz zniesiono 18 maja 1844 roku. [206](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=60) Niecały rok później, 18 kwietnia 1845 roku, wprowadzono go tam znowu, z tego samego powodu. Zakaz zniesiono 17 września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
 
 Od cegielni wzięło nazwę jezioro Ziegeleisee. Opis rybactwa z lat 1890–1891 daje mu 4 hektary i 5 metrów głębokości. Brzegi były strome, trzciny mało, dno twarde i nierówne. Żyły tu szczupaki, okonie, liny, płocie i uklejki. [122](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131/mode/1up)
 
@@ -1878,6 +1880,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 202. [Königlich privilegirte Berlinische Zeitung z 4 II 1849 r.](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=688) · DE  
    Zawiadomienie o śmierci Adolpha von Rohra, „Krummensee bei Hammerstein in W.-Pr.”, 1 lutego 1849 r. — Odczyt ze skanu · XII 2026
+
+203. [Allgemeine deutsche Justiz- und Policeifama, 1806 r.](https://www.digitale-sammlungen.de/de/view/bsb10688010?page=28) · DE  
+   Szp. 39–40, list gończy za Friedrichem Lütckem, „Crummensee bei Conitt in Westpreußen”, 7 grudnia 1805 r., podpis „von Dorpowsky, Erbherr benannten Guts”. — Odczyt ze skanu · XII 2026
+
+204. [Entwurf einer Adelsmatrikel, w: Neue Preußische Provinzial-Blätter, t. 6, 1854 r.](https://www.digitale-sammlungen.de/de/view/bsb10013950?page=343) · DE  
+   S. 329, poz. 708: hrabiowie von Hertzberg „auf Crummensee (in Westprß.)”, bez daty. — Odczyt ze skanu · XII 2026
+
+205. [Leopold von Ledebur, Adelslexicon der Preußischen Monarchie, t. 1](https://www.digitale-sammlungen.de/de/view/bsb10428286?page=364) · DE  
+   S. 348, hasło Herzberg: „Crummensee (Schlochau)”, bez roku. — Odczyt ze skanu · XII 2026
+
+206. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1844 r.](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=60) · DE  
+   S. 18, pkt XI: świerzb owiec w Crummensee i Remmen, 28 grudnia 1843 r. S. 213, pkt VII: koniec zakazu dla Crummensee, 18 maja 1844 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
