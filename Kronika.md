@@ -637,6 +637,8 @@ W marcu 1947 roku ogłoszono listę zakładów przechodzących na własność pa
 
 Na początku 1949 roku w wykazie trzyletnich szkół przysposobienia rolniczego pojawia się Krumża z pocztą w Cierzniach. To najpewniej Krzemieniewo pod dawniejszą nazwą. Ilu uczniów miała szkoła i jak długo działała, nie wiemy. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
+W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [196](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
 W marcu 1953 roku tygodnik „Wieś” opisywał spółdzielnie produkcyjne w powiecie człuchowskim. Krzemieniewo posłużyło za przykład kłopotów. Rok wcześniej dwa razy wprowadzano tu normy pracy, lecz „mało kto ich przestrzegał”. Ludzie obawiali się, że przez normy wyrobią mniej dniówek. Autor uznał, że nie zrozumieli celu. Był to tekst propagandowy, a głosu samych spółdzielców w nim nie ma. [111](https://archive.org/details/pbc.gda.pl.Nr_012_106400/page/n6/mode/1up)
 
 W grudniu 1958 roku ogłoszono, że Rolniczy Zespół Spółdzielczy „Wolność” w Krzemieniewie rozwiązano dwiema uchwałami ogólnego zebrania. Wierzyciele mieli sześć miesięcy na zgłoszenie roszczeń. Najprawdopodobniej była to ta sama spółdzielnia, o której pisano pięć lat wcześniej. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958/page/n3/mode/1up)
@@ -1002,6 +1004,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1959** — Wpis kościoła i jego otoczenia do rejestru. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+**1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [195](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
+
 **31 XII 1966** — PGR Malinowo w spisie dróg zakładowych. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 **1968** — PGR zatrudnia rodziny do pracy przy bydle. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
@@ -1182,6 +1186,8 @@ Szukaj pod hasłem *Krummensee, Kreis Schlochau*. Sprawdź też *Crummensee*, Kr
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
 W słupskim oddziale Archiwum Państwowego w Koszalinie zespół 27/917/0 obejmuje dwie jednostki z 1939 r. Zajrzyj także do bazy Metryki. Dla lat wojennych sprawdź według rodzaju aktu berliński Standesamt I i Landesarchiv Berlin. Przed zamówieniem odpisu ustal, gdzie jest właściwy rocznik. [48](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/164121) [49](https://metryki.genealodzy.pl/opozespole-id5408) [51](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=304)
+
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należało Krzemieniewo, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi były wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [195](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [197](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 ### Akta szkolne w Pile
 
@@ -1844,6 +1850,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 194. [Główny Urząd Statystyczny, Bank Danych Lokalnych, ludność miejscowości w spisach z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
    Krzemieniewo, identyfikator 0742523: 534 osoby w 1988 r., 575 w 2002 r. i 482 w 2021 r. Tematy P2883, P2867 i P4182. Bank podaje pierwszą liczbę pod rokiem 1998, ale temat nosi tytuł „Ludność wg faktycznego miejsca zamieszkania i płci (dane NSP - 1988)”. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
+
+195. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) · PL  
+   Poz. 60, uchwała nr XXXI/334 z 31 XII 1959 r. o rejonowych urzędach stanu cywilnego, § 3 pkt 2, § 17 i § 21. Czarne z gromadami Wyczechy i Sierpowo. — Odczyt ze skanu · XII 2026
+
+196. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 25 V 1951 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) · PL  
+   Poz. 13, s. 3–4. Plan sprawdzania narzędzi mierniczych w powiecie człuchowskim, pkt 3, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+197. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
+   Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
