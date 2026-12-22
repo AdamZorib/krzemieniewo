@@ -142,6 +142,8 @@ Spośród 111 budynków 43 były mieszkalne. W osobnej pozycji cegielni widniej
 
 Osobno, pod numerem 5, Jacobson ujął folwark Amalienruh, dzisiejsze Malinowo. Było tam dziewięć budynków, w tym cztery mieszkalne, i 72 osoby, 71 ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Krzemieniewie. Wieś z majątkiem, cegielnia i folwark dają razem 489 osób. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
+Od cegielni wzięło nazwę jezioro Ziegeleisee. Opis rybactwa z lat 1890–1891 daje mu 4 hektary i 5 metrów głębokości. Brzegi były strome, trzciny mało, dno twarde i nierówne. Żyły tu szczupaki, okonie, liny, płocie i uklejki. [122](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131/mode/1up)
+
 W głównym wierszu było 402 ewangelików i sześcioro katolików. Dla pozostałych sześciu osób ta część tabeli nie daje podstawy do określenia wyznania. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ### Pierwsze organy
@@ -308,6 +310,32 @@ W grudniu 1912 roku prasa podała, że Wilhelm Büttner sprzedał w Buchholz c
 
 Ostatnie zdanie mówi o przejęciu dóbr Krummensee. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
 
+### Twaróg, sery i trzydzieści pięć świń
+
+W sierpniu 1913 roku P. Brämer z Crummensee ogłosił w gazecie mleczarskiej, że może sprzedać jeszcze trzy do czterech cetnarów twarogu tygodniowo, czyli od 150 do 200 kilogramów. Nieznajomym wysyłał próbkę tylko za zaliczeniem. To najstarszy ślad mleczarni w Krzemieniewie, jaki znamy. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
+
+![Twaróg z Crummensee](assets/braemer13.webp)
+
+Ogłoszenie P. Brämera z 13 sierpnia 1913 r. Słowo Quark oznacza twaróg. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
+
+Dwa miesiące później ta sama gazeta nazwała właścicielem mleczarni Klarsena z Krummensee. Kupił wtedy za 18 tysięcy marek „Brauereiwirtschaft” Augusta Lobiga w Hansfelde, dzisiejszym Nadziejewie. Chodziło najpewniej o gospodarstwo z browarem. Czy Klarsen przejął zakład po Brämerze, nie wiemy. W sierpniu 1914 roku mleczarnia szukała stałego odbiorcy na twaróg i kwadratowy ser. Tym razem nazwiska nie podano. [124](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up) [125](https://archive.org/details/molkereizeitung282unse/page/n277/mode/1up)
+
+W maju 1919 roku zakład prowadził już Otto Schulz. Szukał silnego ucznia, ewangelika, który skończył szesnaście lat. Nauka w mleczarni parowej i serowarni miała trwać dwa lata. Uczeń dostawał kieszonkowe, najpierw 10 marek, w drugim roku 20 marek miesięcznie. W lutym 1920 roku Schulz potrzebował też pomocnika. Dawał 80 marek i utrzymanie, a pracę nazwał lekką i przyjemną. Na końcu dopisał „deutschbl. Gegend”, okolica pozostająca przy Niemczech. Najpewniej chciał uspokoić tych, którzy śledzili wieści o nowej granicy z Polską. [127](https://archive.org/details/molkereizeitung331unse/page/n330/mode/1up) [129](https://archive.org/details/molkereizeitung341unse/page/n103/mode/1up)
+
+![Otto Schulz szuka pomocnika](assets/schulz20.webp)
+
+Ogłoszenie z 5 lutego 1920 r. Ostatni wiersz kończy się słowami „deutschbl. Gegend”. [129](https://archive.org/details/molkereizeitung341unse/page/n103/mode/1up)
+
+Schulz odpowiadał w gazecie na pytania innych mleczarzy. W listopadzie 1919 roku polecał silnik elektryczny, bo brakowało węgla. Starą maszynę parową radził zostawić na wypadek zwarcia. Dodał, że miał takie urządzenie w poprzednim zakładzie i właśnie zamierza ustawić silnik ponownie. Na planie sieci z 1907 roku przy Krummensee nie ma jeszcze transformatora. W 1919 roku prąd najpewniej już tu docierał albo miał zaraz dotrzeć. W lipcu 1920 roku Schulz radził, jak uniknąć wadliwego sera. Naczynia do serów słodkich i kwaśnych trzeba trzymać osobno, a kocioł latem dokładnie czyścić. [128](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up) [136](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) [130](https://archive.org/details/molkereizeitung342unse/page/n10/mode/1up)
+
+W styczniu 1921 roku ojciec szukał posady dla syna. Chłopak miał siedemnaście i pół roku i fachu uczył się w domu. Rok później Schulz rozglądał się za inną mleczarnią, która zimą dostaje co najmniej 300 litrów mleka dziennie. Ogłoszenie z kwietnia 1922 roku podpisał już Aug. Bentler. [131](https://archive.org/details/molkereizeitung351unse/page/n100/mode/1up) [132](https://archive.org/details/molkereizeitung361unse/page/n69/mode/1up) [133](https://archive.org/details/molkereizeitung361unse/page/n619/mode/1up)
+
+W styczniu 1923 roku właściciel „małej mleczarni” szukał jedynego pomocnika. Do obowiązków należała też opieka nad około 35 świniami i koniem. Nazwiska właściciela znów nie ma. W lipcu posady szukał dziewiętnastoletni Fritz Schneider z Krummensee. Chciał trafić do większej serowarni i nauczyć się pracy w kantorze. Późniejszych ogłoszeń stąd nie znaleźliśmy. Nie wiemy, w którym budynku działała mleczarnia ani kiedy ją zamknięto. [134](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up) [135](https://archive.org/details/molkereizeitung372unse/page/n130/mode/1up)
+
+![Trzydzieści pięć świń i koń](assets/swinie23.webp)
+
+Ogłoszenie z 12 stycznia 1923 r. Nazwę wsi wydrukowano jako Krummsee, ale podano Domslaff i powiat. [134](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up)
+
 ### Dzwon ze stali
 
 W czasie pierwszej wojny światowej oddano dzwon z brązu. W 1925 roku odlano na jego miejsce stalowy. Fritz Mertinat zanotował w latach 1941–1942 wagę 460 kilogramów i metr średnicy. Starszy dzwon przetrwał. Narodowy Instytut Dziedzictwa wymienia w 2014 roku dwa, z 1607 i 1925 roku. O pierwszym gmina pisze, że wymaga remontu. Dlaczego Mertinat go pominął, nie wiadomo. Jeśli data jest odczytana poprawnie, dzwon jest starszy od roku 1629, z którym łączy się budowę kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [27](https://zabytek.pl/pl/obiekty/krzemieniewo-kosciol-par-pw-chrystusa-krola) [1](https://czarne.pl/solestwo-krzemieniewo.html)
@@ -334,7 +362,13 @@ W 1933 roku gmina liczyła 427 mieszkańców, w 1939 roku 428. Na początku 19
 
 Napis Gut oznacza majątek na północ od stawu. Większy obszar i cztery punkty do obejrzenia w części „Mapa”. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
-### Numery 28 i 34
+### Od numeru 1 do numeru 34
+
+W książce telefonicznej z października 1914 roku centrala Domslaff ma cztery numery. Pierwszy należał do majątku Amalienruh, drugi do kupca B. Freundlicha z Crummensee, trzeci do majątku Crummensee, którego właścicielem był Büttner. Pod czwartym zapisano właściciela ziemskiego E. Marquardta, bez nazwy wsi. Co najmniej trzy z czterech telefonów były więc w dzisiejszym Krzemieniewie i Malinowie. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
+
+![Cztery numery w Domslaff](assets/tel14.webp)
+
+Książka telefoniczna z października 1914 r. Kfm. to skrót od Kaufmann, kupiec. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
 
 W książce telefonicznej Rzeszy z 1942 roku abonentów z Krummensee trzeba szukać pod centralą Domslaff. Numer 28 miał rolnik Buettner z Crummensee, numer 34 zarząd majątku Amalienruh. Innych abonentów z podanym adresem w tych dwóch miejscowościach na liście nie ma. [110](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
@@ -344,9 +378,15 @@ Wśród żydowskich rodzin związanych z wsią była rodzina Freundlich. Klara 
 
 Arthur Wohlgemuth urodził się tutaj 25 listopada 1920 roku. Franz-Josef Wittstamm przypuszcza, że był synem Klary z pierwszego małżeństwa, z Martinem Wohlgemuthem. Z Krzemieniewa pochodziły także jej siostry, Erna i Selma. Obie wyszły za braci Bähr i obie zginęły w getcie warszawskim. Selma urodziła się 11 sierpnia 1892 roku. Przy Ernie w opracowaniu wydrukowano rok 1990, co jest oczywistą pomyłką. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
 
+Rodziców Klary opracowanie nie zna. Tropem może być kupiec B. Freundlich, który w 1914 roku miał we wsi telefon. Nazwisko jest to samo, ale pokrewieństwa nic jeszcze nie potwierdza. Trzeba szukać w aktach urzędu stanu cywilnego Krummensee. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/) [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
+
 Podczas pogromu w listopadzie 1938 roku Arthur został zatrzymany i uwięziony w obozie koncentracyjnym Sachsenhausen. Miał siedemnaście lat. Zwolniono go w grudniu pod warunkiem wyjazdu z Niemiec. [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/) [45](https://www.bundesarchiv.de/gedenkbuch/de995430)
 
 Bundesarchiv odnotowuje deportację do getta warszawskiego pod datą 2 kwietnia 1942 roku. Franz-Josef Wittstamm, który zapisuje imię jako Artur, podaje dla transportu grupy z Neuendorfu 3 kwietnia. Różnicę wyjaśnia jego opis kolejnych dni. 2 kwietnia ludzi zatrzymano i ciężarówkami przewieziono do sali gimnastycznej we Frankfurcie nad Odrą, 3 kwietnia wywieziono ich do Warszawy. Wśród deportowanych z Neuendorfu było dziewiętnaście osób z rodzin Bähr, Freundlich i Gerwin. [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/) [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
+
+### Wieczór 25 lutego 1945 roku
+
+Radzieckie studium wojskowe z 1960 roku wymienia Krummensee przy natarciu 19. Armii. Po dwóch dniach walk, pod koniec 25 lutego, jej oddziały doszły do linii prowadzącej spod Człuchowa przez Krummensee do Prützenwalde. Posunęły się o 20–25 kilometrów i zostały daleko za własnym korpusem pancernym. Studium nie opisuje walki o wieś. Nie mówi też nic o mieszkańcach ani o zniszczeniach. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 ## 1945–1989 · Kromża, Krzemieniewo i sąsiednie Malinowo
 
@@ -589,6 +629,10 @@ Uchwała nr 0007.20.2026. Data zakończenia działalności szkoły i placówki 
 
 W lipcu powołano zespół do opracowania koncepcji wykorzystania budynku i hali gimnastycznej. Samo powołanie zespołu nie przesądza o przyszłej funkcji obiektu. [78](https://bip.czarne.pl/dokumenty/8824) [79](https://weekendfm.pl/?n=127787&slug=co-dalej-z-budynkiem-zlikwidowanej-szkoly-podstawowej-w-krzemieniewie-burmistrz-czarnego-powolal-do-tego-specjalny-zespol)
 
+### Plan dla farmy wiatrowej
+
+1 sierpnia 2025 roku rada miejska uchwaliła miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne. Osobny rozdział dotyczy części Krzemieniewa i przysiółka Malinowo. Sam plan nie oznacza jeszcze, że wiatraki staną. [138](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf)
+
 ### Trzy tysiące na ryby
 
 W grudniowym planie funduszu sołeckiego Krzemieniewa zapisano 45 402,62 zł. Na liście są m.in. dokończenie chodnika, ławki, kosze, siatki do piłkochwytów, remont remizy oraz 3000 zł na zarybienie stawu. Dokument podaje plan po zmianach. Faktycznie poniesione koszty pokaże rozliczenie. [81](https://bip.czarne.pl/pobierz/14108#page=7)
@@ -657,6 +701,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1912** — Dobra przejmuje Büttner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
 
+**VIII 1913** — P. Brämer ogłasza sprzedaż twarogu. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
+
+**X 1914** — Cztery numery w centrali Domslaff, w tym kupiec Freundlich. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
+
+**XI 1919** — Otto Schulz chce ustawić w mleczarni silnik elektryczny. [128](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up)
+
+**IV 1922** — Ogłoszenie mleczarni podpisuje Aug. Bentler. [133](https://archive.org/details/molkereizeitung361unse/page/n619/mode/1up)
+
 **10 I 1923** — W Krzemieniewie rodzi się Hella Gerwin. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
 
 **1925** — Odlanie stalowego dzwonu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
@@ -664,6 +716,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1927** — Szkoła liczy 45 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 **1938–1942** — Uwięzienie Arthura Wohlgemutha i deportacja do Warszawy. [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/)
+
+**25 II 1945** — Radziecka 19. Armia dochodzi do linii przez Krummensee. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 **1947** — Krzemieniewo w dwóch urzędowych wykazach. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
 
@@ -722,6 +776,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 IX 2021** — W ośmiu klasach 68 dzieci. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
 
 **I 2025** — Protest w obronie szkoły. Radni odkładają decyzję. [114](https://weekendfm.pl/?n=118060)
+
+**1 VIII 2025** — Miejscowy plan dla farmy wiatrowej obejmuje część wsi i Malinowo. [138](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf)
 
 **30 IX 2025** — W szkole 28 uczniów i siedmioro dzieci w oddziale przedszkolnym. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [96](https://rada.czarne.pl/pliki/czarne/zalaczniki/514/0007-2-2026.pdf#page=14)
 
@@ -882,7 +938,7 @@ Das heutige Krzemieniewo gehört zur Gemeinde Czarne. Am 15. November 1354 erhie
 
 Im westpreußischen Katasterindex von 1772/73 findet man den Ort als Crummensee. Die Einträge unter Brunmunsie könnten sich ebenfalls auf Krummensee beziehen. Zahlreiche Namen stimmen überein. Bei der Volkszählung von 1885 wurden die Landgemeinde (279 Einwohner) und der Gutsbezirk (262) getrennt erfasst. [13](https://www.odessa3.org/collections/land/wprussia/) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Seit dem 1. Juni 1884 hatte Crummensee eine Postagentur, seit September auch den Telegraphen. Der Rittergutsbesitzer Wilhelm Stendell starb am 16. Juni 1897. Amalienruh wurde 1898 ein eigener Gutsbezirk, und Ende 1912 übernahm Wilhelm Büttner das Gut Krummensee. Im Reichstelefonbuch von 1942 stehen Buettner und die Gutsverwaltung Amalienruh unter Domslaff. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up) [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [110](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+Seit dem 1. Juni 1884 hatte Crummensee eine Postagentur, seit September auch den Telegraphen. Der Rittergutsbesitzer Wilhelm Stendell starb am 16. Juni 1897. Amalienruh wurde 1898 ein eigener Gutsbezirk, und Ende 1912 übernahm Wilhelm Büttner das Gut Krummensee. Die Dampfmolkerei Crummensee ist durch Anzeigen von 1913 bis 1923 belegt. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up) [134](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up) Im Oktober 1914 hatte der Kaufmann B. Freundlich in Crummensee die Rufnummer 2 im Netz Domslaff. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up) Im Reichstelefonbuch von 1942 stehen Buettner und die Gutsverwaltung Amalienruh unter Domslaff. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up) [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [110](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
 Die evangelische Schule hatte laut Verzeichnis von 1887 einen Lehrer und 104 Kinder. In der Kirche wurde im 19. Jahrhundert eine Orgel eingebaut. 1947 wurde das Gotteshaus katholisch geweiht. Die heutige Pfarrei entstand 1989. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
@@ -1256,6 +1312,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
    S. 140–141 Amalienruh, s. 144–145 Krummensee. W zbiorze plik „Westpreussisches Gueter-Adressbuch- 1903”, strony pliku 176–181. — Odczyt ze skanu · XII 2026
+
+122. [Arthur Seligo, Die Fischerei in Westpreußen. Das Küddowgebiet](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131/mode/1up) · DE  
+   Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, 1890–1891, s. 118, jezioro 31 a. Ziegeleisee bei Krummensee. — Odczyt ze skanu · XII 2026
+
+123. [Molkerei-Zeitung (Hildesheim), nr 62, 13 VIII 1913](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up) · DE  
+   Ogłoszenie 2904. P. Brämer, Crummensee b. Domslaff, sprzedaje twaróg. — Odczyt ze skanu · XII 2026
+
+124. [Molkerei-Zeitung (Hildesheim), nr 81, 17 X 1913](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up) · DE  
+   Wiadomości handlowe. Klarsen z Krummensee kupuje w Hansfelde. — Odczyt ze skanu · XII 2026
+
+125. [Molkerei-Zeitung (Hildesheim), nr 66, 26 VIII 1914](https://archive.org/details/molkereizeitung282unse/page/n277/mode/1up) · DE  
+   Molkerei Crummensee b. Domslaff szuka odbiorcy twarogu i sera. — Odczyt ze skanu · XII 2026
+
+126. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, X 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up) · DE  
+   Książka telefoniczna okręgów Bromberg, Danzig, Gumbinnen, Königsberg i Köslin, s. 57. Centrala Domslaff. — Odczyt ze skanu · XII 2026
+
+127. [Molkerei-Zeitung (Hildesheim), nr 22, 30 V 1919](https://archive.org/details/molkereizeitung331unse/page/n330/mode/1up) · DE  
+   Schulz, Dampfmolkerei Crummensee, szuka ucznia. — Odczyt ze skanu · XII 2026
+
+128. [Molkerei-Zeitung (Hildesheim), nr 45, 6 XI 1919](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up) · DE  
+   Dział porad. Odpowiedź Otto Schulza o silniku elektrycznym. — Odczyt ze skanu · XII 2026
+
+129. [Molkerei-Zeitung (Hildesheim), nr 5, 5 II 1920](https://archive.org/details/molkereizeitung341unse/page/n103/mode/1up) · DE  
+   Ogłoszenie 1279. Otto Schulz szuka pomocnika. — Odczyt ze skanu · XII 2026
+
+130. [Molkerei-Zeitung (Hildesheim), nr 25, 1 VII 1920](https://archive.org/details/molkereizeitung342unse/page/n10/mode/1up) · DE  
+   Dział porad. Odpowiedź Otto Schulza o wadach sera. — Odczyt ze skanu · XII 2026
+
+131. [Molkerei-Zeitung (Hildesheim), nr 4, 27 I 1921](https://archive.org/details/molkereizeitung351unse/page/n100/mode/1up) · DE  
+   Otto Schulz szuka posady dla syna. — Odczyt ze skanu · XII 2026
+
+132. [Molkerei-Zeitung (Hildesheim), nr 3, 13 I 1922](https://archive.org/details/molkereizeitung361unse/page/n69/mode/1up) · DE  
+   Otto Schulz szuka innej mleczarni. Ogłoszenie powtórzono w dwóch kolejnych numerach. — Odczyt ze skanu · XII 2026
+
+133. [Molkerei-Zeitung (Hildesheim), nr 27, 13 IV 1922](https://archive.org/details/molkereizeitung361unse/page/n619/mode/1up) · DE  
+   Molkerei Crummensee, podpis Aug. Bentler. — Odczyt ze skanu · XII 2026
+
+134. [Molkerei-Zeitung (Hildesheim), nr 4, 12 I 1923](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up) · DE  
+   Ogłoszenie 575. Molkerei „Krummsee” bei Domslaff, Krs. Schlochau. — Odczyt ze skanu · XII 2026
+
+135. [Molkerei-Zeitung (Hildesheim), nr 57, 20 VII 1923](https://archive.org/details/molkereizeitung372unse/page/n130/mode/1up) · DE  
+   Fritz Schneider, pomocnik mleczarski z Krummensee, szuka posady. — Odczyt ze skanu · XII 2026
+
+136. [Elektrotechnische Zeitschrift, z. 43, 24 X 1907, s. 1028](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) · DE  
+   E. W. Lehmann-Richter, plan linii elektrowni Vangerow-Breitenfelde. — Odczyt ze skanu · XII 2026
+
+137. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracyja, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+   Rozdział 4, s. 116. Radziecki opis operacji, po rosyjsku. Zapis „Круммензее”. — Odczyt tekstu cyfrowego · XII 2026
+
+138. [Rada Miejska w Czarnem, uchwała nr 0007.57.2025 z 1 sierpnia 2025 r.](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf) · PL  
+   Miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne, s. 1. Rozdział 3 dotyczy Krzemieniewa i Malinowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
