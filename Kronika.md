@@ -152,7 +152,13 @@ Gazeta z Poznania podaje dzień i miejsce urodzenia oraz przebieg służby. [9
 
 ### Dwór sądzi i licytuje
 
+19 grudnia 1831 roku o dziesiątej rano miano sprzedać w Crummensee gospodarstwo po zmarłym chłopie Davidzie Ziegenhagenie. O licytację prosili spadkobiercy. Gospodarstwo wyceniono na 570 talarów. Kto je kupił, nie wiemy. [183](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=821)
+
 Latem 1846 roku wystawiono na przymusową sprzedaż gospodarstwo małżeństwa Johanna Jacoba Weinkego, zapisane pod numerem 1 w księdze hipotecznej wsi. Wyceniono je na 1431 talarów. Licytację wyznaczono na 24 września o dziesiątej rano w Crummensee. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
+
+Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
+
+Prowadził ją Patrimonialgericht Crummensee, czyli sąd związany z miejscowym majątkiem. Ogłoszenie datowano w Neustettin, dzisiejszym Szczecinku, zapewne więc tam urzędował sędzia. Powodu sprzedaży ani nazwiska nabywcy nie znamy. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
 
 Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
@@ -160,11 +166,11 @@ Kilka lat później dobra miała już kobieta. Wykaz dóbr rycerskich Prus, wyda
 
 Jest jeszcze jedno nazwisko. W 1857 roku dziennik urzędowy podał, że właściciel dóbr Grätzel wyprowadził się z Crummensee. Pełnił tu obowiązki oskarżyciela policyjnego dla obszaru dworskiego. Przejął je urzędnik Kossack z Debrzna. Czy Grätzel miał dobra przed panią Werth, czy po niej, nie wiemy. [182](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205)
 
+Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i Crummensee. Budżety państwa na 1871 i 1872 rok wymieniają ten drenaż wśród robót w toku. Na oba te lata i na 1873 rok zapisano po 5000 talarów. Ile z tego przypadło na Krzemieniewo i czy roboty ukończono, nie wiemy. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [187](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
+
 W czerwcu 1874 roku właścicielem był już Stendell. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
-Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
-
-Prowadził ją Patrimonialgericht Crummensee, czyli sąd związany z miejscowym majątkiem. Ogłoszenie datowano w Neustettin, dzisiejszym Szczecinku, zapewne więc tam urzędował sędzia. Powodu sprzedaży ani nazwiska nabywcy nie znamy. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
+Jesienią tego samego roku ogłoszono podział powiatu na okręgi stanu cywilnego. W nich miano zapisywać urodzenia, śluby i zgony. Okręg numer 8 nazwano Krummensee, ale urzędnikiem został baron von Ledebur z Breitenfelde. Należały do niego też Domslaff, Schönwerder i Eggebrechtsmühle. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 ![Gospodarstwo nr 1 na licytacji](assets/licytacja46.jpg)
 
@@ -206,6 +212,8 @@ Sześć lat później Prusy powołały obronę krajową, Landwehrę. Krzemieniew
 
 Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Krzemieniewa trafił do Landwehry, nie wiemy. [172](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
+W Krzemieniewie zmarł jeden z oficerów z tamtych lat, Wilhelm Splittgerber. Urodził się w Kołobrzegu w 1783 roku. W styczniu 1814 roku awansował ze starszego sierżanta na podporucznika, a w sierpniu 1815 roku odszedł z wojska. Zmarł w Krummensee 9 września 1852 roku. Kiedy tu zamieszkał i czym się zajmował, nie wiemy. [184](https://www.digitale-sammlungen.de/de/view/bsb11534569?page=408)
+
 ### Wieś, dwór i cegielnia
 
 W książce Jacobsona z 1868 roku zabudowania trzeba już rozdzielić według funkcji. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
@@ -236,7 +244,7 @@ W głównym wierszu było 402 ewangelików i sześcioro katolików. Dla pozost
 
 ### Pierwsze organy
 
-W 1827 roku Krzemieniewo i Sierpowo weszły w skład ewangelickiej parafii w Lędyczku. W 1871 roku ze zborem w Krzemieniewie związano na stałe również ewangelików ze Skowarnek. Dwa lata później odnowiono wnętrze. Stendell, patron kościoła, dał cały materiał, a Holtz ze Skowarnek 50 talarów. Resztę pokryła gmina kościelna, sięgając także po około 200 talarów z majątku kościoła. Patron i gmina sprawili przy tym za 380 talarów pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+W 1827 roku Krzemieniewo i Sierpowo weszły w skład ewangelickiej parafii w Lędyczku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) Jesienią 1866 roku jej pastorem został Gustav Daniel Natango Hartwich, wcześniej rektor w Mewe, dzisiejszym Gniewie. [185](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) W 1871 roku ze zborem w Krzemieniewie związano na stałe również ewangelików ze Skowarnek. Dwa lata później odnowiono wnętrze. Stendell, patron kościoła, dał cały materiał, a Holtz ze Skowarnek 50 talarów. Resztę pokryła gmina kościelna, sięgając także po około 200 talarów z majątku kościoła. Patron i gmina sprawili przy tym za 380 talarów pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 ![Trzy okna](assets/foto8.webp)
 
@@ -593,6 +601,10 @@ Obok wsi Krzemieniewo ujęto majątek Malinowo, dawniej Amalienruh. [56](https:/
 
 W opisie majątku wymieniono część mieszkalną, podwórze i park. Najstarszą oborę datowano na 1880 rok. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+### Rodziny we wsi i w majątku, 1947
+
+W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych miejscach 14 września 1947 roku. We wsi Krzemieniewo było 21 rodzin polskich i 5 ukraińskich. Osobno policzono majątek, który należał do Państwowych Nieruchomości Ziemskich. Tam było 25 rodzin polskich i 18 ukraińskich. Liczby osób tabela nie podaje. [190](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 ### Cierznie, Sierpowo, Czarne
 
 ![Siedziba rady w Sierpowie](assets/gr3.jpg)
@@ -613,6 +625,8 @@ W sierpniu 1953 roku w rozporządzeniu zmieniającym granice powiatów pojawia
 
 Rok później wieś wymienia uchwała o gromadzie Sierpowo. W poszukiwaniu powojennego gospodarstwa znaczenie mają oba adresy. W zasobie oddziału archiwum w Słupsku pod sygnaturą 27/800/0 zachowały się statystyki dawnej gminy Cierznie i dokumenty komisji podziału administracyjnego. Można tam szukać śladów tego, jak przebiegało przekazywanie gruntów. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [82](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966)
 
+Latem 1954 roku ogłoszono nowe granice obwodów łowieckich. Jedna z nich biegła szosą z Czarnego przez Sierpowo i Krzemieniewo do Buszkowa. Po jednej stronie drogi był obwód Domisław, po drugiej, za Sierpowem, Lędyczek. [191](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
+
 ![Krzemieniewo ma numer 117](assets/granica53.jpg)
 
 Dz.U. z 1953 r., s. 312. Punkt 4 wymienia trzy obręby. Zdanie kończy się dopiero pod wyliczeniem. [83](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
@@ -632,6 +646,8 @@ W grudniu 1958 roku ogłoszono, że Rolniczy Zespół Spółdzielczy „Wolnoś
 Ogłoszenie nie podaje dat obu uchwał. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958/page/n3/mode/1up)
 
 ### Praca i mieszkanie dla dwóch rodzin
+
+W spisie telefonów na 1954 rok Krzemieniewo ma dwa numery w sieci Domisław. Pod jedynką było Państwowe Gospodarstwo Rolne, pod szóstką sołtys. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [192](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
 W 1968 roku Państwowe Gospodarstwo Rolne Krzemieniewo szukało dwóch rodzin do pracy przy bydle i traktorzysty z uprawnieniami na kombajn oraz ciągnik DT. Od kandydatów do pracy w oborze wymagano przynajmniej dwóch lat praktyki. Zapewniano mieszkanie. Zachętą miały być też ośmioklasowa szkoła, przedszkole, sklep, przystanek PKS oraz gabinet lekarsko-dentystyczny. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
 
@@ -878,6 +894,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1830** — Major von Dorpowski, właściciel dóbr, szuka dzierżawcy. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
+**19 XII 1831** — Termin licytacji gospodarstwa po Davidzie Ziegenhagenie. [183](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=821)
+
 **19–20 VI 1834** — Wyprzedaż inwentarza dzierżawcy Hackbarta. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
 
 **18 IV 1845** — Świerzb owiec. Zakaz handlu trwa do września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
@@ -896,9 +914,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
+**1871–1873** — Państwo daje pieniądze na drenaż dóbr Breitenfelde i Crummensee. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
+
 **1873–1875** — Remont wnętrza i pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 **VI 1874** — Stendell z Krummensee zaprzysiężony na naczelnika obwodu. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
+
+**X 1874** — Powstaje okręg stanu cywilnego Krummensee. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 **1878** — Niewidomy powroźnik Johann Senkpiel wraca z zakładu w Królewcu. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.32.1541619/page/n7/mode/1up)
 
@@ -966,11 +988,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 VI 1947** — Poświęcenie kościoła po wojnie. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
+**14 IX 1947** — Spis rodzin: we wsi 21 polskich i 5 ukraińskich, w majątku 25 i 18. [190](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 **II 1949** — Krumża w wykazie szkół przysposobienia rolniczego. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
 **22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 117. [83](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
 **1954** — Wieś w gromadzie Sierpowo. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**1954** — PGR i sołtys w spisie telefonów. [192](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
 **5 XII 1958** — Ogłoszenie o rozwiązaniu spółdzielni „Wolność”. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958/page/n3/mode/1up)
 
@@ -1778,6 +1804,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 182. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205) · DE  
    S. 135 (obraz 205), kronika personalna. — Odczyt ze skanu · XII 2026
+
+183. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1831, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=821) · DE  
+   S. 249 (obraz 821), ogłoszenie sądu patrymonialnego Crummensee z 2 sierpnia 1831 r. — Odczyt ze skanu · XII 2026
+
+184. [Geschichte des 3. Westfälischen Infanterie-Regiments Nr. 16, Berlin 1880](https://www.digitale-sammlungen.de/de/view/bsb11534569?page=408) · DE  
+   S. 390 (obraz 408), spis oficerów pułku. — Odczyt ze skanu · XII 2026
+
+185. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) · DE  
+   S. 296 (obraz 338), kronika personalna. — Odczyt ze skanu · XII 2026
+
+186. [Budżet państwa pruskiego na 1871 rok, aneks 3, dodatek D](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) · DE  
+   S. 28, poz. 26: drenaż dóbr Breitenfelde i Crummensee w dziale prac będących w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+
+187. [Budżet państwa pruskiego na 1872 rok, wykaz melioracji](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) · DE  
+   S. 32, poz. 33: ten sam drenaż w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+
+188. [Plan wydatków na większe melioracje w 1873 roku](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692) · DE  
+   Dodatek E.2, s. 64: „Drainage der Güter Breitenfelde-Krummensee, Kreis Schlochau”, 5000 talarów. — Odczyt ze skanu · XII 2026
+
+189. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1874, dodatek nadzwyczajny](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   S. 2 (obraz 402), okręg stanu cywilnego nr 8, Krummensee. — Odczyt ze skanu · XII 2026
+
+190. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11) · PL  
+   Słupskie Studia Historyczne, nr 5, 1997, tabela 1 na s. 236. Stan na 14 IX 1947 według sprawozdania starostwa w Człuchowie. Krzemieniewo: 21 rodzin polskich i 5 ukraińskich. Majątek PNZ: 25 i 18. — Odczyt ze skanu · XII 2026
+
+191. [Dziennik Urzędowy WRN w Koszalinie, nr 7 z 14 VII 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up) · PL  
+   Poz. 19, s. 37–38. Granice obwodów łowieckich nr 120, 121 i 124. — Odczyt ze skanu · XII 2026
+
+192. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up) · PL  
+   S. 57, sieć Domisław: PGR Krzemieniewo, numer 1, i sołtys, numer 6. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
