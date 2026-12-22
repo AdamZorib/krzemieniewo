@@ -102,6 +102,14 @@ Inaczej rozliczano pańszczyznę. W tygodniu wypadał dzień pracy konnej i pi
 
 Klucz do pozornej sprzeczności kryje się w podziale dóbr na części A i B. Dionizy Dorpowski, królewski poczmistrz, kupił w 1767 roku część A. Friedrich Wilhelm von Kleist zachował część B. W 1772 roku przeszła na jego synów Wilhelma Franza i Karla Friedricha. Zabezpieczone na majątku prawa miały także kobiety i dzieci, w tym żona Dorpowskiego z siedmiorgiem dzieci. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
 
+Kim był Dorpowski? Pruska lista właścicieli z 1774 roku zapisuje go jako Dionysa, lat 41, dawnego polskiego pułkownika. Mieszkał w Krzemieniewie. Rok później miał synów Karla Friedricha, lat 7, i Franza, lat 3. Młodszy to najpewniej późniejszy Franz Sigismund, ojciec dwóch generałów. Brat pułkownika, także Franz, dawny polski major, mieszkał w Dolgen na Pomorzu. Żona nazywała się Anna Rosina z domu von Jagwitz. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
+
+![Kleist i Dorpowski na liście z 1774 roku](assets/bar359.webp)
+
+Wydanie Maxa Bära, s. 15, poz. 358 i 359. Liczby w nawiasach to wiek, G oznacza dobra, Wg miejsce zamieszkania, S syna, Br brata. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
+
+Lista opisuje też część B. Kapitan von Kleist już nie żył. Jego synowie Wilhelm Franz, lat 9, i Karl Friedrich, lat 2, byli u dziadka i opiekuna, barona von Rotenhofa, w Peterkau. W 1776 roku baron mieszkał już w Krzemieniewie. Imię kapitana się nie zgadza. Lista podaje Franza, a księga hipoteczna Friedricha Wilhelma. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
+
 W domu Dorpowskich przez rok mieszkał Cas. Andr. Daniel Vogler, urodzony w 1756 roku syn pastora. Trafił tu po studiach w Halle, które ukończył 20 października 1778 roku. W maju 1781 roku objął posadę w szczecineckim gimnazjum. Szkolny biogram nie wyjaśnia, czym zajmował się w Krzemieniewie. Skoro w domu były dzieci, mógł być ich nauczycielem. To jednak tylko domysł. [98](https://archive.org/details/kpbc.umk.pl.1684_Neustettin_programm_1902_001_235393/page/n21/mode/1up)
 
 W 1772 roku po pierwszym rozbiorze Prusy przejęły ziemię człuchowską. W aktach gruntowych z następnych dziesięcioleci warto szukać inwentarzy i zapisów długów. Szczecińskie archiwum opisuje łącznie dziesięć jednostek z lat 1776–1852 dla Krzemieniewa, Skowarnek i Uniechowa. [9](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/69555) [1](https://czarne.pl/solestwo-krzemieniewo.html)
@@ -148,7 +156,7 @@ Sprzedaż prowadził sąd patrymonialny w Crummensee. [117](https://archive.org
 
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Crummensee* to w nim szlachecka wieś z dwoma folwarkami i luterańskim kościołem. Ma 30 dymów, czyli domów z paleniskiem. Kościół był filią parafii w Breitenfelde, dzisiejszym Sierpowie. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
 
-Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Którego Kleista miał na myśli Goldbeck, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
+Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Kleist to najpewniej jeden z braci z części B, Wilhelm Franz albo Karl Friedrich. Który, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
 
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -778,6 +786,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Pruski kataster. Dwie serie nazwisk do porównania. [13](https://www.odessa3.org/collections/land/wprussia/)
 
+**1774** — Na pruskiej liście właścicieli: Dionizy Dorpowski, lat 41, i dzieci zmarłego kapitana von Kleista. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
+
 **1789** — Crummensee u Goldbecka: 30 dymów, właściciele Dorpowski i Kleist. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
 
 **1804 i 1811** — Narodziny Karla i Adolfa von Dorpowskich. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
@@ -964,6 +974,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Egidiusz Kleist i Marunda** — Opłata za uwolnienie z poddaństwa
 
 **Dionizy Dorpowski** — Poczmistrz i właściciel części A
+
+**Anna Rosina von Dorpowska z domu von Jagwitz** — Żona Dionizego
+
+**baron von Rotenhof** — Dziadek i opiekun młodych Kleistów
 
 **Petter Pankenin** — Starszy i młodszy w indeksie katastru
 
@@ -1552,6 +1566,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 150. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 3](https://archive.org/details/10000947bsb/page/n28/mode/1up) · DE  
    Halle 1822, s. 26, poz. 5606 i 5607. — Odczyt ze skanu · XII 2026
+
+151. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26) · DE  
+   Lipsk 1911, s. 15, poz. 358 i 359, lista właścicieli z powiatu chojnickiego z lat 1774–1776. [S. 17, poz. 380](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28), baron von Rotenhof. [S. 108, nr 1259](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/119), wypis z księgi hipotecznej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
