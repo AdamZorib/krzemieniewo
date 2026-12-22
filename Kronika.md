@@ -152,6 +152,8 @@ Gazeta z Poznania podaje dzień i miejsce urodzenia oraz przebieg służby. [9
 
 Latem 1846 roku wystawiono na przymusową sprzedaż gospodarstwo małżeństwa Johanna Jacoba Weinkego, zapisane pod numerem 1 w księdze hipotecznej wsi. Wyceniono je na 1431 talarów. Licytację wyznaczono na 24 września o dziesiątej rano w Crummensee. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
 
+Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
+
 Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
 
 Prowadził ją Patrimonialgericht Crummensee, czyli sąd związany z miejscowym majątkiem. Ogłoszenie datowano w Neustettin, dzisiejszym Szczecinku, zapewne więc tam urzędował sędzia. Powodu sprzedaży ani nazwiska nabywcy nie znamy. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
@@ -831,6 +833,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 IV 1845** — Świerzb owiec. Zakaz handlu trwa do września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
 
 **1846** — Leksykon Huhna: 45 domów i 280 mieszkańców. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up)
+
+**1848** — Von Rohr z Krummensee podpisuje protest przeciw trasie kolei. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 **1858** — Książka adresowa: 463 mieszkańców, właściciel Stendel. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
@@ -1649,6 +1653,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 163. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
+
+164. [Berliner Revolutions-Chronik: Darstellung der Berliner Bewegungen im Jahre 1848](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) · DE  
+   Rozdział z 20–26 czerwca, s. 559. „Offener Protest” z powiatu człuchowskiego w sprawie trasy Ostbahn. Podpisy: „v. Rohr auf Brummensee. v. Versen auf Schönwerder. Carl Wien auf Breitenfelde. v. Zitzewitz auf Bärenwalde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
