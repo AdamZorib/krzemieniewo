@@ -152,6 +152,8 @@ Spośród 111 budynków 43 były mieszkalne. W osobnej pozycji cegielni widniej
 
 Osobno, pod numerem 5, Jacobson ujął folwark Amalienruh, dzisiejsze Malinowo. Było tam dziewięć budynków, w tym cztery mieszkalne, i 72 osoby, 71 ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Krzemieniewie. Wieś z majątkiem, cegielnia i folwark dają razem 489 osób. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
+Jeszcze jeden wiersz, z numerem 125, dotyczy leśniczówki Heinriettenthal. Podlegała policyjnie dobrom Krummensee. Stały tam dwa budynki, w tym jeden dom, i mieszkały trzy osoby. Razem z nimi byłoby 492. Do szkoły w Krzemieniewie przypisano też Skowarnki, czyli Adl. Schönwerder, ze 129 mieszkańcami, i tamtejszy młyn z dwunastoma. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
 Cegłę chciał wypalać także chłop. W czerwcu 1863 roku landrat ogłosił, że Carl Mix zamierza postawić piec na swoim gruncie. Miał 233 morgi, zapisane w księdze hipotecznej pod numerami 10 i 11. Piec miał stanąć 428 prętów od zagrody, czyli około 1,6 kilometra. Kto był przeciw, mógł to zgłosić w ciągu 14 dni landratowi albo w dworze. Czy piec powstał i czy to jego dotyczy wpis Jacobsona o cegielni, nie wiemy. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
 ![Chłop Mix chce wypalać cegłę](assets/mix63.webp)
@@ -230,9 +232,11 @@ Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/
 
 W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym wymienionym nauczycielem był Albert Steinhaus. Urodzony 6 kwietnia 1860 roku, ukończył w 1880 roku seminarium nauczycielskie w Debrznie, ówczesnym Preußisch Friedland. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
+W 1911 roku gdański almanach szkolny umieścił Krummensee wśród szkół z dwiema siłami nauczycielskimi. Nazwisk nie podał. Nie wiemy, kiedy przybył drugi nauczyciel ani kiedy go zabrakło. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
 W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
-Czterdzieści lat po wykazie z 1887 roku szkoła nadal miała jedną klasę, ale dzieci było już mniej niż połowa. 1 maja 1927 roku naliczono ich 45, 23 chłopców i 22 dziewczynki. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+Czterdzieści lat po wykazie z 1887 roku szkoła miała jedną klasę, a dzieci było już mniej niż połowa. 1 maja 1927 roku naliczono ich 45, 23 chłopców i 22 dziewczynki. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ![Nauczyciel, pastor i patron](assets/pom91.jpg)
 
@@ -264,6 +268,8 @@ Opis sporządzony dla programu na lata 2015–2018 pozwala umiejscowić podwórz
 
 Stendella znamy już z remontu kościoła i z opieki nad niewidomym powroźnikiem. W październiku 1896 roku, jako najstarszy członek sejmiku powiatowego, obchodził osiemdziesiąte urodziny. Cesarz przyznał mu Order Korony trzeciej klasy. Sejmik ufundował srebrną ozdobę stołu, którą 16 października wręczył landrat Kersten. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77338043/page/n1/mode/1up)
 
+Książka adresowa z 1885 roku zapisała przy dobrach Stendella gorzelnię i cegielnię. [145](https://archive.org/details/17524144128888bsb-11654085)
+
 Zmarł 16 czerwca 1897 roku o szóstej po południu. W 1891 roku jego dobra liczyły według wykazu 1022 hektary. W 1906 roku jako właścicielkę zapisano Emmę Stendell. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 ![Zawiadomienie o śmierci Wilhelma Stendella](assets/nekrolog97.jpg)
@@ -277,6 +283,16 @@ Oba majątki opisuje książka adresowa z 1903 roku. Krummensee, zapisane po pr
 ![Amalienruh staje się osobnym obszarem](assets/amal98.jpg)
 
 Punkt pierwszy ogłoszenia dotyczy dzisiejszego Malinowa. [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up)
+
+### Dwie gospody i dziewięciu rzemieślników
+
+Kto poza dworem prowadził tu interes? Książka adresowa z 1906 roku podaje nazwiska. Gospody mieli Freundlich i Schwanz. Kowalami byli Bierbraun i Hoppe, krawcami F. Otto i K. Panknin, szewcami L. Battige i L. Meissner, kołodziejami H. Kleyer i Meisher, a stolarzem August Buchholz. Wieś z majątkiem miała około 600 mieszkańców, pocztę i telegraf. Do stacji Domslaff było dziewięć kilometrów. Czy karczmarz Freundlich to kupiec B. Freundlich z książki telefonicznej z 1914 roku, nie wiemy. [146](https://archive.org/details/Posen) [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
+
+![Krummensee w książce adresowej z 1906 roku](assets/adres06.webp)
+
+Hasło ze strony 289. Znaki przed nazwą Domslaff oznaczają kolej, pocztę i telegraf. [146](https://archive.org/details/Posen)
+
+Ta sama książka wymienia w wykazie rolników Emmę Stendell w dobrach Krummensee i Joh. Stendella w Amalienruh. [146](https://archive.org/details/Posen)
 
 ## 1900–1945 · Od szkolnego wykazu do księgi pamięci
 
@@ -778,9 +794,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1900** — Budowa szkoły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
+**1906** — Dwie gospody i dziewięciu rzemieślników w książce adresowej. [146](https://archive.org/details/Posen)
+
 **1 XII 1910** — W spisie 261 osób w gminie, 153 na obszarze dworskim i 113 w Amalienruh. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **1911** — Dofinansowanie przedłużenia szosy. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+
+**1911** — Szkoła ma dwie siły nauczycielskie. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 **XII 1912** — Dobra przejmuje Büttner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
 
@@ -902,6 +922,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jan Kleist** — Płatnik podatku w 1570 roku
 
 **Łukasz i Gerhard Manteufflowie** — Sześć groszy w rejestrze z 1570 roku
+
+**Freundlich i Schwanz** — Gospody w 1906 roku
+
+**Bierbraun i Hoppe** — Kowale w 1906 roku
+
+**Otto, Panknin, Battige, Meissner, Kleyer, Meisher, Buchholz** — Rzemieślnicy w 1906 roku
 
 **Egidiusz Kleist i Marunda** — Opłata za uwolnienie z poddaństwa
 
@@ -1145,7 +1171,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wikimedia Commons, 8 III 2016. CC BY-SA 4.0. Zmniejszono i zapisano jako WebP. — Fotografia · XII 2026
 
 34. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) · DE  
-   Gdańsk 1868, powiat Schlochau, nr 171–172. Zestawienie Krummensee i cegielni na sąsiednich stronach PDF 220–221. — Odczyt obu stron · XII 2026
+   Gdańsk 1868, powiat Schlochau, nr 171–172 (s. 136–137), 5 (Amalienruh, s. 126–127), 125 (Heinriettenthal, s. 134–135), 282 i 284 (Adl. Schönwerder i młyn, s. 144–145). Zestawienie Krummensee i cegielni na sąsiednich stronach PDF 220–221. — Odczyt obu stron · XII 2026
 
 35. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
    Spis 1 XII 1885, Kreis Schlochau, s. 160–163. Gmina nr 46 i obszar dworski nr 113. Pomorska Biblioteka Cyfrowa. — Odczyt czterech stron · XII 2026
@@ -1473,6 +1499,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) · PL  
    Źródła dziejowe, t. XXIII, Warszawa 1911, s. 233, strona 253 pliku. Rejestr poborowy województwa pomorskiego z 1570 r., tekst łaciński. Hasło Krommesehe, w przypisie wydawcy Krumsee. Jagiellońska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
+
+144. [P. Gehrke, Danziger Schulalmanach für Westpreussen, 1911](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) · DE  
+   Rocznik VII, s. 91, obraz 89. Powiat Schlochau, szkoły według liczby nauczycieli, bez nazwisk. Krummensee w grupie szkół z dwiema siłami nauczycielskimi. Pomorska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
+
+145. [C. Leuchs, Adressbuch aller Länder der Erde, t. 11: Westpreussen, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
+   S. 121 (obraz 187), właściciele dóbr w powiecie Schlochau. „Krummensee (Landeck): Stendell”, ze znakami gorzelni i cegielni. — Sprawdzono na obrazie strony · XII 2026
+
+146. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 289 (obraz 372), hasło Krummensee. S. 614 (obraz 699), wykaz rolników: Emma Stendell i Joh. Stendell w Amalienruh. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
