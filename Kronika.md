@@ -196,6 +196,8 @@ W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzbe
 
 Hertzberg szukał dzierżawcy już trzy lata wcześniej, w 1820 roku. Pisał wtedy o łąkach zalewanych przez dziewięć śluz, o cegielni wypalającej trzy duże piece rocznie i o browarze urządzonym na nowo rok wcześniej. W 1829 roku na dobrach był już major von Dorpowski. Stany powiatu człuchowskiego wybrały go wtedy na deputowanego powiatowego. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
 
+Dorpowski miał też gorzelnię. W marcu 1829 roku szukał dla niej dzierżawcy, gorzelnika z dobrymi świadectwami, i obiecywał bardzo korzystne warunki. [210](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=196)
+
 W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano około 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
 W czerwcu 1834 roku majątek miał już dzierżawcę. Był nim Hackbart, który wyprzedawał w Crummensee woły, krowy, świnie i sprzęty. Bydło miało iść pod młotek 19 czerwca, reszta dzień później. Ogłoszenie podpisał sędzia dworski von Hellermann w Szczecinku. Kto był wtedy właścicielem, nie napisał. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
@@ -281,6 +283,8 @@ Wyroby Johanna Senkpiela odebrane przez zakład w Królewcu. [101](https://arch
 ### Poczta i telegraf w jednym roku
 
 1 czerwca 1884 roku otwarto w Crummensee agencję pocztową. W dni powszednie wóz wyjeżdżał z Hammerstein, dzisiejszego Czarnego, o dziewiątej i był na miejscu o 10.35. Wracał o pierwszej. W niedziele listonosz szedł pieszo. Wyruszał o 8.45, docierał o 11.15, a o 12.30 ruszał z powrotem. Drogę oceniono na dwanaście kilometrów. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up)
+
+Agencja przetrwała szesnaście lat. Z końcem kwietnia 1900 roku ją zamknięto. Został punkt pomocniczy poczty z telegrafem. [211](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=175)
 
 ![Rozkład kursów poczty](assets/poczta84.jpg)
 
@@ -1913,6 +1917,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 209. [Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, z. 4, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575735?page=215) · DE  
    Katalog zabytków, nr 8: „Kleine Aschenurnen mit Henkel. Krummensee, Kr. Schlochau”, dar Stendella. — Odczyt ze skanu · XII 2026
+
+210. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1829, dodatek](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=196) · DE  
+   Ogłoszenie v. Dorpowskiego z Krummensee, 1 III 1829 r. — Odczyt ze skanu · XII 2026
+
+211. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 17 z 25 IV 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=175) · DE  
+   S. 155, obwieszczenie poczty z 21 IV 1900 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
