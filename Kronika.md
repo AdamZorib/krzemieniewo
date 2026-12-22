@@ -507,7 +507,7 @@ Radzieckie studium wojskowe z 1960 roku wymienia Krummensee przy natarciu 19. A
 
 ## 1945–1989 · Kromża, Krzemieniewo i sąsiednie Malinowo
 
-W wykazie z 1947 roku Krzemieniewo ma numer 306. Obok nazwy wydrukowano dopełniacz i przymiotnik „krzemieniewski”, dalej powiat człuchowski i dawną nazwę Krummensee. Jeszcze przed ogłoszeniem tej listy mówiono o wsi Kromża. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+W wykazie z 1947 roku Krzemieniewo ma numer 306. Obok nazwy wydrukowano dopełniacz i przymiotnik „krzemieniewski”, dalej powiat człuchowski i dawną nazwę Krummensee. Ale w poprzednim numerze tego samego dziennika, z 28 kwietnia 1947 roku, wieś nazywa się jeszcze Kromża, a przymiotnik brzmi „kromeski”. [152](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Urząd wydrukował więc obie nazwy jedną po drugiej. Amalienruh, późniejsze Malinowo, miało się wtedy nazywać Skrzeszewo. [152](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
 ### Po dawnych sąsiadach
 
@@ -1569,6 +1569,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 151. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26) · DE  
    Lipsk 1911, s. 15, poz. 358 i 359, lista właścicieli z powiatu chojnickiego z lat 1774–1776. [S. 17, poz. 380](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28), baron von Rotenhof. [S. 108, nr 1259](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/119), wypis z księgi hipotecznej. — Odczyt ze skanu · XII 2026
+
+152. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) · PL  
+   28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 251, l.p. 35: „Kromża, -ży, kromeski, Krummensee”. S. 252, przysiółki, l.p. 11: Skrzeszewo, Amalienruh. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
