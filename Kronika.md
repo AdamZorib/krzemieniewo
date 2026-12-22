@@ -156,6 +156,8 @@ Latem 1846 roku wystawiono na przymusową sprzedaż gospodarstwo małżeństwa J
 
 Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
+W czerwcu 1874 roku właścicielem był już Stendell. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
+
 Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
 
 Prowadził ją Patrimonialgericht Crummensee, czyli sąd związany z miejscowym majątkiem. Ogłoszenie datowano w Neustettin, dzisiejszym Szczecinku, zapewne więc tam urzędował sędzia. Powodu sprzedaży ani nazwiska nabywcy nie znamy. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
@@ -849,6 +851,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
 **1873–1875** — Remont wnętrza i pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**VI 1874** — Stendell z Krummensee zaprzysiężony na naczelnika obwodu. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
 **1878** — Niewidomy powroźnik Johann Senkpiel wraca z zakładu w Królewcu. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.32.1541619/page/n7/mode/1up)
 
@@ -1681,6 +1685,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 169. [Program ochrony przyrody Nadleśnictwa Czarne Człuchowskie na lata 2012–2021](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf) · PL  
    S. 29, rezerwat „Dolina Gwdy” w leśnictwach Czarne, Sierpowo i Prądy. S. 43, wykaz pomników przyrody, nr rejestru 194: głaz w obrębie Sokole, oddział 105a. — Odczyt dokumentu · XII 2026
+
+170. [Danziger Zeitung, nr 8576 z 24 VI 1874 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up) · DE  
+   Korespondencja z Człuchowa z 22 czerwca, lista naczelników obwodów („Amtsvorsteher”) powiatu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
