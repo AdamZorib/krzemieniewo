@@ -172,7 +172,7 @@ Sprzedaż prowadził sąd patrymonialny w Crummensee. [117](https://archive.org
 
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Crummensee* to w nim szlachecka wieś z dwoma folwarkami i luterańskim kościołem. Ma 30 dymów, czyli domów z paleniskiem. Kościół był filią parafii w Breitenfelde, dzisiejszym Sierpowie. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
 
-6 kwietnia 1829 roku rejencja w Kwidzynie wydała osobny dekret parafialny dla kościoła filialnego w Krummensee. Ukazał się w dzienniku urzędowym nr 19, na stronie 186. Znamy go na razie ze skorowidza. Taki dekret powinien wymieniać miejscowości należące do kościoła. [160](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+6 kwietnia 1829 roku rejencja w Kwidzynie uporządkowała parafię w Lędyczku. Krzemieniewo miało w niej kościół filialny, tak jak Sierpowo i Ostrza. Osobny dekret przypisał do Krzemieniewa jako gości wieś Schönwerder, tamtejszy młyn i królewską leśniczówkę. Wcześniej nie należały do żadnej parafii. Ustalono też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub z zapowiedziami 2 talary. Dekret mówi nawet o poczęstunku. Gdy pastor przyjeżdżał na pierwsze nabożeństwo, jego konie dostawały miarkę owsa, a parobek śniadanie. Gdy przyjeżdżał na drugie, jadł obiad we dworze, parobka karmiono, a dla koni były dwie miarki. Do budów kościelnych w Lędyczku właściciel Krzemieniewa dokładał 5 procent kosztów. [160](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
 
 Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Kleist to najpewniej jeden z braci z części B, Wilhelm Franz albo Karl Friedrich. Który, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
 
@@ -868,7 +868,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
-**6 IV 1829** — Dekret parafialny dla kościoła filialnego w Krummensee. [160](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+**6 IV 1829** — Dekret parafialny dla kościoła filialnego w Krummensee. [160](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
 
 **I 1830** — Major von Dorpowski, właściciel dóbr, szuka dzierżawcy. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
@@ -1702,8 +1702,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 159. [Thorner Ostdeutsche Zeitung, nr 128 z 5 VI 1891 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up) · DE  
    Wiadomość z Hammerstein z 2 czerwca. W druku „Krammensee”, najpewniej błąd zamiast Krummensee. — Odczyt ze skanu · XII 2026
 
-160. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up) · DE  
-   Chojnice 1838, s. 33, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
+160. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1829, nr 19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) · DE  
+   S. 183–184 i 186–187 (obrazy 349–350 i 352–353). Dekrety nr I i II z 6 kwietnia 1829 r. Hasło w skorowidzu: J. E. Laube, Haupt-Register, Chojnice 1838, s. 33. — Odczyt ze skanu · XII 2026
 
 161. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
    „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Krummensee w dekanacie czarneńskim w 1617 roku, wśród kościołów protestanckich w 1653 roku i wśród wsi szlacheckich w 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
