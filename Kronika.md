@@ -160,6 +160,8 @@ Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. K
 
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
+Dwie następne książki pokazują większą wieś. Leksykon Huhna, w tomie z 1846 roku, podaje majątek z cegielnią, 45 domów i 280 mieszkańców. Książka adresowa Prus Zachodnich z 1858 roku liczy dobra, wieś i cegielnię razem: 463 osoby. Właściciel nazywa się w niej Stendel. To najpewniej późniejszy patron kościoła, Wilhelm Stendell, albo ktoś z jego rodziny. Ewangelicy należeli do parafii w Lędyczku, katolicy do Uniechowa. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+
 ![Crummensee u Goldbecka](assets/gold31.webp)
 
 Wykaz z 1789 roku, s. 31. Nagłówek tabeli i wiersz wsi. W ostatniej kolumnie Dorpowski i Kleist. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
@@ -306,7 +308,7 @@ Podpisał je w imieniu rodziny Johannes Stendell. [106](https://archive.org/det
 
 Rok po jego śmierci zmienił się też podział administracyjny. Dekretem z 4 maja 1898 roku majątek Amalienruh, dzisiejsze Malinowo, wyłączono z obszaru dworskiego Crummensee. Odtąd był osobnym obszarem dworskim. [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up) W spisie z 1885 roku obszar dworski Krummensee miał 1011 hektarów, w 1910 roku już tylko 525,5. Różnica to właśnie Amalienruh. W 1910 roku miało 485,6 hektara, siedem zamieszkanych domów i 113 osób. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Oba majątki opisuje książka adresowa z 1903 roku. Krummensee, zapisane po prostu pod nazwiskiem Stendell, miało 521 hektarów i gorzelnię parową. Trzymano tam 52 konie, 169 sztuk bydła, 126 świń i 1130 owiec. Właścicielem Amalienruh, liczącego 491 hektarów, był Johannes Stendell. Zapewne to on podpisał w 1897 roku zawiadomienie o śmierci Wilhelma. [121](https://archive.org/details/WestPrussia-AddressBooks) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up)
+Oba majątki opisuje książka adresowa z 1903 roku. Krummensee, zapisane po prostu pod nazwiskiem Stendell, miało 521 hektarów i gorzelnię parową. Trzymano tam 52 konie, 169 sztuk bydła, 126 świń i 1130 owiec. Właścicielem Amalienruh, liczącego 491 hektarów, był Johannes Stendell. Zapewne to on podpisał w 1897 roku zawiadomienie o śmierci Wilhelma. [121](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up)
 
 ![Amalienruh staje się osobnym obszarem](assets/amal98.jpg)
 
@@ -800,6 +802,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 IV 1845** — Świerzb owiec. Zakaz handlu trwa do września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
 
+**1846** — Leksykon Huhna: 45 domów i 280 mieszkańców. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up)
+
+**1858** — Książka adresowa: 463 mieszkańców, właściciel Stendel. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+
 **VII 1863** — Chłop Carl Mix chce postawić piec do wypalania cegły. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up)
 
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
@@ -941,6 +947,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1822 | 209 | Rok wydania. Majątek główny 204, cegielnia 5. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) Atlas podaje te 204 osoby pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
+| 1846 | 280 | Rok wydania leksykonu Huhna. Majątek z cegielnią, 45 domów. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) |
+| 1858 | 463 | Rok wydania książki adresowej. Dobra, wieś i cegielnia razem. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 489 | Rok wydania. Wieś z majątkiem 414, cegielnia 3, Amalienruh 72. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) |
 | 1885 | 541 | Gmina 279, obszar dworski 262. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 531 | Gmina 262, obszar dworski 269. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
@@ -1477,7 +1485,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 120. [Der Gesellige (Graudenzer Zeitung), 8 XII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_288_246048/page/n2/mode/1up) · DE  
    Nr 288. Korespondencja z Hammerstein z 6 XII. — Odczyt ze skanu · XII 2026
 
-121. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+121. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) · DE  
    S. 140–141 Amalienruh, s. 144–145 Krummensee. W zbiorze plik „Westpreussisches Gueter-Adressbuch- 1903”, strony pliku 176–181. — Odczyt ze skanu · XII 2026
 
 122. [Arthur Seligo, Die Fischerei in Westpreußen. Das Küddowgebiet](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131/mode/1up) · DE  
@@ -1572,6 +1580,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 152. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) · PL  
    28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 251, l.p. 35: „Kromża, -ży, kromeski, Krummensee”. S. 252, przysiółki, l.p. 11: Skrzeszewo, Amalienruh. — Odczyt ze skanu · XII 2026
+
+153. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 3](https://archive.org/details/11121974bsb/page/n899/mode/1up) · DE  
+   Hildburghausen 1846, s. 860. „Krummensee”, powiat Schlochau, majątek główny z cegielnią, 45 domów i 280 mieszkańców. Na tej samej stronie cztery inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+
+154. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
+   S. 197. „Crummensee, Ritterg., Df. u. Ziegel., 463 E., Besitzer Stendel”. Parafia ewangelicka Landeck, katolicka Heinrichswalde, poczta Peterswalde, sąd w Preussisch Friedland. S. 196 i 199: Amalienruh, Heinriettenthal i Jegewitz należą do Crummensee. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
