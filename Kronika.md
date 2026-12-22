@@ -146,6 +146,8 @@ Gazeta z Poznania podaje dzień i miejsce urodzenia oraz przebieg służby. [9
 
 Latem 1846 roku wystawiono na przymusową sprzedaż gospodarstwo małżeństwa Johanna Jacoba Weinkego, zapisane pod numerem 1 w księdze hipotecznej wsi. Wyceniono je na 1431 talarów. Licytację wyznaczono na 24 września o dziesiątej rano w Crummensee. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
 
+Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
+
 Prowadził ją Patrimonialgericht Crummensee, czyli sąd związany z miejscowym majątkiem. Ogłoszenie datowano w Neustettin, dzisiejszym Szczecinku, zapewne więc tam urzędował sędzia. Powodu sprzedaży ani nazwiska nabywcy nie znamy. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
 
 ![Gospodarstwo nr 1 na licytacji](assets/licytacja46.jpg)
@@ -157,6 +159,8 @@ Sprzedaż prowadził sąd patrymonialny w Crummensee. [117](https://archive.org
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Crummensee* to w nim szlachecka wieś z dwoma folwarkami i luterańskim kościołem. Ma 30 dymów, czyli domów z paleniskiem. Kościół był filią parafii w Breitenfelde, dzisiejszym Sierpowie. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
 
 Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Kleist to najpewniej jeden z braci z części B, Wilhelm Franz albo Karl Friedrich. Który, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
+
+Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy niej lata 1773 i 1810. To daty, pod którymi autor znalazł rodzinę w źródłach, a nie początek i koniec jej rządów. Potem Dorpowscy występują już tylko w Dolgen koło Szczecinka, w 1836 i 1854 roku. Kto miał Krzemieniewo między nimi a Stendelem, nie wiemy. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up)
 
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -794,6 +798,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1804 i 1811** — Narodziny Karla i Adolfa von Dorpowskich. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
 
+**1810** — Dorpowscy w Krzemieniewie po raz ostatni w herbarzu Ledebura. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up)
+
 **1809** — Początek zakresu dat najstarszej zachowanej teczki szkolnej w Pile. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **1822** — Krummensee w słowniku Mützella: 204 mieszkańców i pięć osób w cegielni. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up)
@@ -982,6 +988,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Egidiusz Kleist i Marunda** — Opłata za uwolnienie z poddaństwa
 
 **Dionizy Dorpowski** — Poczmistrz i właściciel części A
+
+**Zweigert** — Sędzia dworski ze Szczecinka · 1845
 
 **Anna Rosina von Dorpowska z domu von Jagwitz** — Żona Dionizego
 
@@ -1586,6 +1594,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 154. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
    S. 197. „Crummensee, Ritterg., Df. u. Ziegel., 463 E., Besitzer Stendel”. Parafia ewangelicka Landeck, katolicka Heinrichswalde, poczta Peterswalde, sąd w Preussisch Friedland. S. 196 i 199: Amalienruh, Heinriettenthal i Jegewitz należą do Crummensee. — Odczyt ze skanu · XII 2026
+
+155. [Leopold von Ledebur, Adelslexikon der preussischen Monarchie, t. 1](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up) · DE  
+   S. 177, hasło Dorpowski. „Krummensee (Schlochau) 1773 1810”, „Dolgen (Neu-Stettin) 1836 1854”. — Odczyt ze skanu · XII 2026
+
+156. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) · DE  
+   S. 67, wykaz sędziów patrymonialnych z 14 lutego 1845 r., poz. 20: Zweigert, Crummensee. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
