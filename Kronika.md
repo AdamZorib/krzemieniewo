@@ -737,6 +737,10 @@ Między tymi datami wieś była większa. Plan odnowy z czerwca 2009 roku podaje
 
 Plan pokazuje też, jak zmieniała się praca. Na koniec 2005 roku zarejestrowanych było 88 bezrobotnych z Krzemieniewa, trzy lata później 47. Do szkoły chodziło 89 dzieci. Świetlica była za mała, w bardzo złym stanie i bez toalet. Przy boisku nie było ławek ani szatni. Autobus PKS jechał dwa razy dziennie z Człuchowa do Czarnego i raz z powrotem. [173](https://bip.czarne.pl/dokumenty/1610)
 
+Strategia gminy z 2005 roku zapisała świetlicę w Krzemieniewie do kapitalnego remontu. Później centrum kultury zrealizowało tu projekt „Klub Animacji Społecznej”. Kosztował 872 500 zł, z czego 409 836 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia go razem z budową i rozbudową świetlic w innych wsiach. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
+
+W 2005 roku Krzemieniewo miało własną oczyszczalnię ścieków. Przyjmowała sto metrów sześciennych na dobę i pracowała na pełnej wydajności. W wykazie z 2016 roku już jej nie ma. Kiedy przestała działać, nie wiemy. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
+
 ![Od 452 do 448](assets/gmina14.jpg)
 
 Liczba zameldowanych w ciągu roku zmalała o cztery. Malinowo ujęto osobno. [73](https://bip.czarne.pl/pobierz/13669#page=14)
@@ -997,6 +1001,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2004** — Festiwal na 650-lecie. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16)
 
 **XII 2004** — Oddanie sali gimnastycznej przy szkole. [173](https://bip.czarne.pl/dokumenty/1610)
+
+**2005** — W Krzemieniewie działa oczyszczalnia ścieków. [176](https://bip.czarne.pl/dokumenty/2096)
 
 **21 XI 2007** — Statut sołectwa wymienia sześć miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
 
@@ -1731,6 +1737,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 175. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
    Berlin 1857, s. 53, powiat Schlochau, nr 7: „Crummensee. Frau Werth.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
+
+176. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Oczyszczalnie w pkt 4.6, stan świetlic w pkt 9.4. — Tekst cyfrowy · XII 2026
+
+177. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. Klub Animacji Społecznej na s. 15, oczyszczalnie na s. 33. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
