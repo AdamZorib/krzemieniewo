@@ -272,7 +272,7 @@ Budynek szkolny datuje się na rok 1900. O samej szkole można opowiedzieć zna
 
 ### Gmina i majątek w 1910 roku
 
-1 grudnia spisano 261 osób w gminie i 153 na obszarze dworskim. Razem 414. Osobno policzono 113 mieszkańców Amalienruh. Z nimi było 527 osób. Choć ta sama liczba wystąpiła w książce z 1868 roku, granice i sposób wydzielania przysiółków wymagają każdorazowego sprawdzenia. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+1 grudnia spisano 261 osób w gminie i 153 na obszarze dworskim. Razem 414. Osobno policzono 113 mieszkańców Amalienruh. Z nimi było 527 osób. Liczba 414 wystąpiła też w książce z 1868 roku, ale granice i sposób wydzielania przysiółków wymagają każdorazowego sprawdzenia. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
 ![Numer 47. Gmina](assets/l64a.jpg)
 
@@ -336,7 +336,11 @@ W maju 1919 roku zakład prowadził już Otto Schulz. Szukał silnego ucznia, e
 
 Ogłoszenie z 5 lutego 1920 r. Ostatni wiersz kończy się słowami „deutschbl. Gegend”. [129](https://archive.org/details/molkereizeitung341unse/page/n103/mode/1up)
 
-Schulz odpowiadał w gazecie na pytania innych mleczarzy. W listopadzie 1919 roku polecał silnik elektryczny, bo brakowało węgla. Starą maszynę parową radził zostawić na wypadek zwarcia. Dodał, że miał takie urządzenie w poprzednim zakładzie i właśnie zamierza ustawić silnik ponownie. Na planie sieci z 1907 roku przy Krummensee nie ma jeszcze transformatora. W 1919 roku prąd najpewniej już tu docierał albo miał zaraz dotrzeć. W lipcu 1920 roku Schulz radził, jak uniknąć wadliwego sera. Naczynia do serów słodkich i kwaśnych trzeba trzymać osobno, a kocioł latem dokładnie czyścić. [128](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up) [136](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) [130](https://archive.org/details/molkereizeitung342unse/page/n10/mode/1up)
+Schulz odpowiadał w gazecie na pytania innych mleczarzy. W listopadzie 1919 roku polecał silnik elektryczny, bo brakowało węgla. Starą maszynę parową radził zostawić na wypadek zwarcia. Dodał, że miał takie urządzenie w poprzednim zakładzie i właśnie zamierza ustawić silnik ponownie. [128](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up)
+
+Plan sieci elektrowni nad Gwdą, wydrukowany w 1907 roku, pokazuje stan z lipca 1906 roku. Przy Krummensee nie ma na nim transformatora. To nie dowodzi, że prądu nie było tu później. W 1919 roku najpewniej już docierał albo miał zaraz dotrzeć, skoro Schulz planował silnik. [136](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) [128](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up)
+
+W lipcu 1920 roku Schulz radził, jak uniknąć wadliwego sera. Naczynia do serów słodkich i kwaśnych trzeba trzymać osobno, a kocioł latem dokładnie czyścić. [130](https://archive.org/details/molkereizeitung342unse/page/n10/mode/1up)
 
 W styczniu 1921 roku ojciec szukał posady dla syna. Chłopak miał siedemnaście i pół roku i fachu uczył się w domu. Rok później Schulz rozglądał się za inną mleczarnią, która zimą dostaje co najmniej 300 litrów mleka dziennie. Ogłoszenie z kwietnia 1922 roku podpisał już Aug. Bentler. [131](https://archive.org/details/molkereizeitung351unse/page/n100/mode/1up) [132](https://archive.org/details/molkereizeitung361unse/page/n69/mode/1up) [133](https://archive.org/details/molkereizeitung361unse/page/n619/mode/1up)
 
@@ -348,7 +352,7 @@ Ogłoszenie z 12 stycznia 1923 r. Nazwę wsi wydrukowano jako Krummsee, ale pod
 
 ### Krummensee na listach strat
 
-Od 1914 do 1919 roku w Niemczech drukowano listy rannych, zaginionych i poległych żołnierzy. W ich indeksie znaleźliśmy 111 wpisów z nazwą Krummensee, które mogły dotyczyć naszej wsi. Trzy pominęliśmy. Przy dwóch podano Neustettin, przy jednym Konitz, więc mogą dotyczyć innej wsi. Przy nazwisku drukowano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy. Od grudnia 1916 do końca 1918 roku nie podawano oddziałów. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+Od 1914 do 1919 roku w Niemczech drukowano listy rannych, zaginionych i poległych żołnierzy. W ich indeksie znaleźliśmy 111 wpisów z nazwą Krummensee, które mogły dotyczyć naszej wsi. Trzy pominęliśmy. Przy dwóch podano Neustettin, przy jednym Konitz, więc mogą dotyczyć innej wsi. Przy nazwisku drukowano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy. Od grudnia 1916 do listopada 1918 roku nie podawano oddziałów. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Zostaje 108 wpisów: 56 o rannych, 24 o zaginionych i 28 o śmierci. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy, a nazwisko bywało zapisane różnie. Różnych zapisów imienia i nazwiska jest 90. Najczęściej wracają Panknin, Fehrmann, Krause i Schulz. W sześciu wpisach zamiast powiatu człuchowskiego stoi Marienwerder. Te są mniej pewne. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -385,7 +389,7 @@ Zostaje 108 wpisów: 56 o rannych, 24 o zaginionych i 28 o śmierci. To nie 
 | Franz Bleck | 30 VIII 1918 | Zmarł z choroby. |
 | Gustav Janke | 1 XI 1918 | Zmarł z ran. |
 
-August Fehrmann był najpierw na liście zaginionych, wydanej 27 października 1914 roku. Niecałe dwa tygodnie później to sprostowano. Zmarł 21 września w rezerwowym lazarecie polowym w Noyon we Francji i tam został pochowany. Otto Riebe był w październiku 1916 roku na liście lekko rannych, a w czerwcu 1917 roku na liście poległych. To najpewniej ten sam człowiek, choć łączą te wpisy tylko imię, nazwisko i wieś. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+August Fehrmann był najpierw na liście zaginionych, wydanej 27 października 1914 roku. Niecałe dwa tygodnie później to sprostowano. W sprostowaniu napisano, że wcześniej podano go jako rannego. Takiego wpisu w indeksie nie znaleźliśmy. Zmarł 21 września w rezerwowym lazarecie polowym w Noyon we Francji i tam został pochowany. Otto Riebe był w październiku 1916 roku na liście lekko rannych, a w czerwcu 1917 roku na liście poległych. To najpewniej ten sam człowiek, choć łączą te wpisy tylko imię, nazwisko i wieś. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 ![August Fehrmann, pochowany w Noyon](assets/strata14.webp)
 
@@ -734,9 +738,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1873–1875** — Remont wnętrza i pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
-**III 1881** — Wolna posada kantora, który umie grać na organach. [118](https://archive.org/details/pbc.gda.pl.Nr_10_75280/page/n7/mode/1up)
-
 **1878** — Niewidomy powroźnik Johann Senkpiel wraca z zakładu w Królewcu. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.32.1541619/page/n7/mode/1up)
+
+**III 1881** — Wolna posada kantora, który umie grać na organach. [118](https://archive.org/details/pbc.gda.pl.Nr_10_75280/page/n7/mode/1up)
 
 **XI 1883** — Nauczyciel Steinhaus zostaje urzędnikiem stanu cywilnego. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
 
@@ -1425,7 +1429,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Fritz Schneider, pomocnik mleczarski z Krummensee, szuka posady. — Odczyt ze skanu · XII 2026
 
 136. [Elektrotechnische Zeitschrift, z. 43, 24 X 1907, s. 1028](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) · DE  
-   E. W. Lehmann-Richter, plan linii elektrowni Vangerow-Breitenfelde. — Odczyt ze skanu · XII 2026
+   E. W. Lehmann-Richter, plan linii elektrowni Vangerow-Breitenfelde. Stan z 1 VII 1906 r. według [A. Ludina, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n400/mode/1up), Berlin 1913, s. 364 i 368. — Odczyt ze skanu · XII 2026
 
 137. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracyja, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
    Rozdział 4, s. 116. Radziecki opis operacji, po rosyjsku. Zapis „Круммензее”. — Odczyt tekstu cyfrowego · XII 2026
