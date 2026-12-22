@@ -156,6 +156,8 @@ Latem 1846 roku wystawiono na przymusową sprzedaż gospodarstwo małżeństwa J
 
 Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
+Kilka lat później dobra miała już kobieta. Wykaz dóbr rycerskich Prus, wydany w 1857 roku, podaje przy Crummensee „Frau Werth”. Imienia nie ma. Autor zaznaczył, że nazwiska zebrał według stanu z początku 1856 roku, a tylko część później uzupełnił. Pani Werth była więc właścicielką między von Rohrem a Stendelem, którego książka adresowa zapisała w 1858 roku. Czy kupiła dobra, czy je odziedziczyła, wykaz nie mówi. [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 W czerwcu 1874 roku właścicielem był już Stendell. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
 Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
@@ -861,6 +863,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1846** — Leksykon Huhna: 45 domów i 280 mieszkańców. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up)
 
 **1848** — Von Rohr z Krummensee podpisuje protest przeciw trasie kolei. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
+
+**ok. 1856** — Wykaz dóbr rycerskich podaje panią Werth jako właścicielkę. [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **1858** — Książka adresowa: 463 mieszkańców, właściciel Stendel. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
@@ -1724,6 +1728,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 174. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
    Arkusz GUS, stan na 31 III 2011 r. Krzemieniewo, symbol 0742523: 565 osób, w tym 285 mężczyzn i 280 kobiet. — Odczyt danych · XII 2026
+
+175. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
+   Berlin 1857, s. 53, powiat Schlochau, nr 7: „Crummensee. Frau Werth.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
