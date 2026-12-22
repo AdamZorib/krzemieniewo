@@ -697,7 +697,7 @@ Na początku 2000 roku Jan Zieniuk wymieniał wśród potrzeb gminy dwie sale gi
 
 W kwietniu następnego roku „Głos Pomorza” opisał spór na sesji. Według przedstawionych tam założeń sala w Krzemieniewie miała mieć 24 na 12 metrów. Koszt szacowano na milion złotych. Na pierwszy rok przewidziano 244 tysiące. Włodzimierz Foryszewski chciał przed podjęciem decyzji poznać przewidywaną liczbę urodzeń. Odpowiadał mu Wojciech Gorgol. Ireneusz Witkowski obawiał się, że przy dwóch rozpoczętych budowach może zabraknąć środków na ukończenie obu. [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14)
 
-Większość radnych opowiedziała się za budową. We wrześniu gazeta informowała o przygotowaniu dokumentacji i planowanym na październik rozstrzygnięciu przetargu. W tej samej notatce padła data zakończenia robót przy drugiej sali, w Czarnem. Sala powstała. Zarządzenie burmistrza z lipca 2026 roku wymienia halę gimnastyczną przy szkole. Daty jej otwarcia nie ustalono, pomogłaby fotografia z pierwszych zawodów. [93](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3) [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14) [78](https://bip.czarne.pl/dokumenty/8824)
+Większość radnych opowiedziała się za budową. We wrześniu gazeta informowała o przygotowaniu dokumentacji i planowanym na październik rozstrzygnięciu przetargu. W tej samej notatce padła data zakończenia robót przy drugiej sali, w Czarnem. Sala powstała. Zarządzenie burmistrza z lipca 2026 roku wymienia halę gimnastyczną przy szkole. Według planu odnowy wsi oddano ją do użytku w grudniu 2004 roku. [173](https://bip.czarne.pl/dokumenty/1610) Dokładnego dnia nie znamy. [93](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3) [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14) [78](https://bip.czarne.pl/dokumenty/8824)
 
 ### Czterdzieści osób na zebraniu
 
@@ -730,6 +730,10 @@ Załącznik nr 5 do uchwały z 21 listopada 2007 r. Początek statutu w prawej
 ### Powrót liczby 448
 
 W 2025 roku centrum kultury ogłosiło zapytanie o prace przy świetlicy. W grudniu tego roku w Krzemieniewie było zameldowanych 448 osób. Tyle samo mieszkańców podano dla 1970 roku. Jedna liczba dotyczy meldunków, przy drugiej gmina nie podaje sposobu liczenia. [74](https://cckczarne.pl/zapytanie-ofertowe-modernizacja-terenu-utwardzonego-przy-swietlicy-wiejskiej-w-krzemieniewie%2C758%2Cpl) [73](https://bip.czarne.pl/pobierz/13669#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+Między tymi datami wieś była większa. Plan odnowy z czerwca 2009 roku podaje 574 mieszkańców na koniec 2008 roku. Spis powszechny z marca 2011 roku wykazał 565. [173](https://bip.czarne.pl/dokumenty/1610) [174](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+Plan pokazuje też, jak zmieniała się praca. Na koniec 2005 roku zarejestrowanych było 88 bezrobotnych z Krzemieniewa, trzy lata później 47. Do szkoły chodziło 89 dzieci. Świetlica była za mała, w bardzo złym stanie i bez toalet. Przy boisku nie było ławek ani szatni. Autobus PKS jechał dwa razy dziennie z Człuchowa do Czarnego i raz z powrotem. [173](https://bip.czarne.pl/dokumenty/1610)
 
 ![Od 452 do 448](assets/gmina14.jpg)
 
@@ -988,7 +992,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2004** — Festiwal na 650-lecie. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16)
 
+**XII 2004** — Oddanie sali gimnastycznej przy szkole. [173](https://bip.czarne.pl/dokumenty/1610)
+
 **21 XI 2007** — Statut sołectwa wymienia sześć miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
+
+**31 XII 2008** — 574 mieszkańców i 47 bezrobotnych. [173](https://bip.czarne.pl/dokumenty/1610)
+
+**31 III 2011** — Spis powszechny: 565 mieszkańców. [174](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 **30 IX 2021** — W ośmiu klasach 68 dzieci. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
 
@@ -1708,6 +1718,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 172. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
+
+173. [Plan Odnowy Miejscowości Krzemieniewo na lata 2007–2013](https://bip.czarne.pl/dokumenty/1610) · PL  
+   Uchwała nr XXX/202/09 Rady Miejskiej w Czarnem z 9 VI 2009 r. Mieszkańcy na s. 10, szkoła i sala na s. 14, bezrobotni na s. 15, świetlica na s. 17, boisko i autobusy na s. 18. — Odczyt ze skanu · XII 2026
+
+174. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Krzemieniewo, symbol 0742523: 565 osób, w tym 285 mężczyzn i 280 kobiet. — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
