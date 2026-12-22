@@ -314,9 +314,9 @@ Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/
 
 W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym wymienionym nauczycielem był Albert Steinhaus. Urodzony 6 kwietnia 1860 roku, ukończył w 1880 roku seminarium nauczycielskie w Debrznie, ówczesnym Preußisch Friedland. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
-W 1911 roku gdański almanach szkolny umieścił Krummensee wśród szkół z dwiema siłami nauczycielskimi. Nazwisk nie podał. Nie wiemy, kiedy przybył drugi nauczyciel ani kiedy go zabrakło. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
-
 W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+W 1911 roku gdański almanach szkolny umieścił Krummensee wśród szkół z dwiema siłami nauczycielskimi. Nazwisk nie podał. Nie wiemy, kiedy przybył drugi nauczyciel ani kiedy go zabrakło. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 Czterdzieści lat po wykazie z 1887 roku szkoła miała jedną klasę, a dzieci było już mniej niż połowa. 1 maja 1927 roku naliczono ich 45, 23 chłopców i 22 dziewczynki. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
@@ -637,13 +637,15 @@ Latem 1954 roku ogłoszono nowe granice obwodów łowieckich. Jedna z nich bieg
 
 Dz.U. z 1953 r., s. 312. Punkt 4 wymienia trzy obręby. Zdanie kończy się dopiero pod wyliczeniem. [83](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
-### Spółdzielnia „Wolność”
+### Młyn, szkoła rolnicza i odważniki
 
 W marcu 1947 roku ogłoszono listę zakładów przechodzących na własność państwa. Jest na niej młyn elektryczny we wsi zapisanej jako „Krzemjenowo, gm. Człuchów”. Jako właściciela podano Hermanna Kemmera. Najpewniej chodzi o Krzemieniewo, choć należało ono do gminy Cierznie. Innej wsi o tej nazwie w powiecie nie znamy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n60/mode/1up)
 
 Na początku 1949 roku w wykazie trzyletnich szkół przysposobienia rolniczego pojawia się Krumża z pocztą w Cierzniach. To najpewniej Krzemieniewo pod dawniejszą nazwą. Ilu uczniów miała szkoła i jak długo działała, nie wiemy. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
 W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [196](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
+### Spółdzielnia „Wolność”
 
 W marcu 1953 roku tygodnik „Wieś” opisywał spółdzielnie produkcyjne w powiecie człuchowskim. Krzemieniewo posłużyło za przykład kłopotów. Rok wcześniej dwa razy wprowadzano tu normy pracy, lecz „mało kto ich przestrzegał”. Ludzie obawiali się, że przez normy wyrobią mniej dniówek. Autor uznał, że nie zrozumieli celu. Był to tekst propagandowy, a głosu samych spółdzielców w nim nie ma. [111](https://archive.org/details/pbc.gda.pl.Nr_012_106400/page/n6/mode/1up)
 
