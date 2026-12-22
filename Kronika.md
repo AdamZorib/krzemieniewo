@@ -66,6 +66,8 @@ Pozycje 54 i 64 w druku z 1913 r. Nazwę wsi zapisano jako Crummenseh. [147](htt
 
 W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
+W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Krummensee do katolickiego dekanatu w Czarnem. W 1653 roku wizytator nie zostawił o nim osobnego opisu. Wpisał go tylko na wspólną listę kościołów protestanckich, razem z Raciniewem, Olszanowem i Gockowem. W rejestrze podatkowym z 1682 roku Krummensee jest wsią szlachecką. Zestawił to w 1938 roku Ernst Bahr. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
 ### Jak stary jest kościół w kratę?
 
 ![Kościół Chrystusa Króla Wszechświata](assets/foto7.webp)
@@ -794,7 +796,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 IV 1589** — Ordynacja Johanna Bornego dla tych samych kościołów. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
+**1617** — Kościół zaliczony do dekanatu w Czarnem. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
 **1653** — Wizytacja wymienia zbór luterański. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**1682** — Krummensee wśród wsi szlacheckich w rejestrze podatkowym. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 **1767** — Dionizy Dorpowski kupuje część A majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -1628,6 +1634,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 160. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up) · DE  
    Chojnice 1838, s. 33, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
+
+161. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Krummensee w dekanacie czarneńskim w 1617 roku, wśród kościołów protestanckich w 1653 roku i wśród wsi szlacheckich w 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
