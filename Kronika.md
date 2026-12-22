@@ -178,6 +178,8 @@ Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. K
 
 Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy niej lata 1773 i 1810. To daty, pod którymi autor znalazł rodzinę w źródłach, a nie początek i koniec jej rządów. Potem Dorpowscy występują już tylko w Dolgen koło Szczecinka, w 1836 i 1854 roku. Z lat między nimi a Stendelem znamy tylko dwoje właścicieli: von Rohra z 1848 roku i panią Werth sprzed 1858 roku. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up) [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski, nie wiemy. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
+
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 Dwie następne książki pokazują większą wieś. Leksykon Huhna, w tomie z 1846 roku, podaje majątek z cegielnią, 45 domów i 280 mieszkańców. Książka adresowa Prus Zachodnich z 1858 roku liczy dobra, wieś i cegielnię razem: 463 osoby. Właściciel nazywa się w niej Stendel. To najpewniej późniejszy patron kościoła, Wilhelm Stendell, albo ktoś z jego rodziny. Ewangelicy należeli do parafii w Lędyczku, katolicy do Uniechowa. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
@@ -857,6 +859,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [172](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1822** — Krummensee w słowniku Mützella: 204 mieszkańców i pięć osób w cegielni. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up)
+
+**25 X 1823** — Hrabia von Hertzberg szuka dzierżawcy majątku. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
 
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
@@ -1743,6 +1747,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 177. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. Klub Animacji Społecznej na s. 15, oczyszczalnie na s. 33. — Odczyt ze skanu · XII 2026
+
+178. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696) · DE  
+   S. 4–5 dodatku do nr 45, obrazy 696–697. „Das Gut Krummensee in Westpreußen im Schlochauschen Kreise”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
