@@ -80,6 +80,16 @@ Poziome rygle i ukośne zastrzały najlepiej widać od tej strony. Zdjęcie MOs
 
 W drugiej połowie XVI wieku J. Kleist posiadał tu 40 włók. Późniejszy właściciel z tej rodziny, Egidiusz, uwolnił z poddaństwa miejscowego chłopa Marundę za 55 talarów. Tyle podaje Wiktor Zybajło. W jego opisie dzierżawca płacił 20 talarów czynszu rocznie oraz oddawał drób. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
+W rejestrze poborowym z 1570 roku wieś nazywa się Krommesehe. Szlachcic Jan Kleist, po łacinie Joannes, zapłacił podatek od 38 osiadłych łanów, dwóch zagrodników, jednego rzemieślnika i młyna o jednym kole. Od łanu płacono 20 groszy, od młyńskiego koła 24. Rejestr wymienia też kościół i cztery łany, z których dwa stały puste. Najpewniej były to grunty kościelne. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+
+Był tu również młyn, „w którym tnie się drewno”, czyli tartak. Nikt w nim nie mieszkał, a należało do niego pół łanu. Zaraz po nim zapisano Łukasza i Gerharda Manteufflów, którzy wpłacili 6 groszy. Może płacili właśnie za tartak, ale rejestr nie mówi tego wprost. Cała wieś dała 26 florenów i 20 groszy. Rachunek się zgadza, jeśli liczyć 30 groszy na floren. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+
+Ten Jan jest zapewne J. Kleistem z opracowania Zybajły. Rejestr podaje jednak 38 łanów, a nie 40 włók. Skąd różnica, nie wiemy. Nie wiemy też, gdzie stały młyn i tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+![Krzemieniewo w rejestrze z 1570 roku](assets/pobor70.webp)
+
+Wpis Krommesehe w wydaniu z 1911 r. Obok młyna zbożowego wymieniono tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+
 Inaczej rozliczano pańszczyznę. W tygodniu wypadał dzień pracy konnej i pięć dni ręcznej. W żniwa angażowano również rodzinę. Zybajło pisze o dwóch pomocnikach, gmina o dwóch osobach razem. Zybajło i gmina podają po trzy talary od gospodarza, artykuł w „Kawalierze” dwa. Kwotę warto sprawdzić w inwentarzu. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
 
 ### Dorpowscy i Kleistowie pod jednym adresem
@@ -477,7 +487,7 @@ W opisie z programu na lata 2015–2018 mowa o około 60 mogiłach bez nagrob
 
 ### Krumza, Kromża, Krzemieniewo
 
-W XIX wieku pojawiała się po polsku forma Krumza. Formy Kromża użył w 1925 roku ksiądz Paul Panske, pisząc o dziejach reformacji w tych stronach. Tę samą nazwę gmina podaje jako przejściową po wojnie, a Krzemieniewo wiąże z okólnikiem z 1946 roku. Dwa dokumenty z 1947 roku pozwalają sprawdzić nazwę w urzędowym druku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [1](https://czarne.pl/solestwo-krzemieniewo.html) [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
+W rejestrze z 1570 roku wieś zapisano jako Krommesehe. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) W XIX wieku pojawiała się po polsku forma Krumza. Formy Kromża użył w 1925 roku ksiądz Paul Panske, pisząc o dziejach reformacji w tych stronach. Tę samą nazwę gmina podaje jako przejściową po wojnie, a Krzemieniewo wiąże z okólnikiem z 1946 roku. Dwa dokumenty z 1947 roku pozwalają sprawdzić nazwę w urzędowym druku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [1](https://czarne.pl/solestwo-krzemieniewo.html) [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
 
 ![Numer 306](assets/gm5.jpg)
 
@@ -720,6 +730,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1410** — Kościół w dekanacie chojnickim. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
+**1570** — Rejestr poborowy wymienia 38 osiadłych łanów, młyn i tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+
 **1653** — Wizytacja wymienia zbór luterański. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 **1767** — Dionizy Dorpowski kupuje część A majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
@@ -887,6 +899,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Jakub Kruse** — Posiadacz dodatkowych dziesięciu włók
 
+**Jan Kleist** — Płatnik podatku w 1570 roku
+
+**Łukasz i Gerhard Manteufflowie** — Sześć groszy w rejestrze z 1570 roku
+
 **Egidiusz Kleist i Marunda** — Opłata za uwolnienie z poddaństwa
 
 **Dionizy Dorpowski** — Poczmistrz i właściciel części A
@@ -1010,6 +1026,8 @@ Tuż na południe od drogi widać oznaczenie cmentarza. Dawny cmentarz przy samy
 ## Krummensee im Kreis Schlochau
 
 Das heutige Krzemieniewo gehört zur Gemeinde Czarne. Am 15. November 1354 erhielt Herman Schutsak 64 Hufen zu kulmischem Recht. Am 25. Juli 1378 kamen für Jacob Kruse zehn Hufen Übermaß hinzu, ohne zusätzliche Dienste. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+Im Steuerregister von 1570 heißt der Ort Krommesehe. Joannes Kleist zahlte für 38 besetzte Hufen, zwei Gärtner, einen Handwerker und ein Mühlrad. Auch eine Kirche und eine Schneidemühle werden genannt. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 Im westpreußischen Katasterindex von 1772/73 findet man den Ort als Crummensee. Die Einträge unter Brunmunsie könnten sich ebenfalls auf Krummensee beziehen. Zahlreiche Namen stimmen überein. Bei der Volkszählung von 1885 wurden die Landgemeinde (279 Einwohner) und der Gutsbezirk (262) getrennt erfasst. [13](https://www.odessa3.org/collections/land/wprussia/) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -1452,6 +1470,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Wpisy z miejscowością Krummensee. Na skanach sprawdzono 32 ze 111, w tym wszystkie o śmierci. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Wpis Augusta Fehrmanna z listy z 8 listopada 1914 r.: https://des.genealogy.net/search/show/641674 — Odczyt ze skanu · XII 2026
+
+143. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) · PL  
+   Źródła dziejowe, t. XXIII, Warszawa 1911, s. 233, strona 253 pliku. Rejestr poborowy województwa pomorskiego z 1570 r., tekst łaciński. Hasło Krommesehe, w przypisie wydawcy Krumsee. Jagiellońska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
