@@ -260,6 +260,8 @@ Harnoch powiązał instrument z remontem w 1873 roku. Katalog elbląskiej firm
 
 W marcu 1881 roku szukano nowego kantora i nauczyciela wyznania ewangelickiego. Umiejętność gry na organach była warunkiem. Świadectwa należało posłać do zarządu dworu. [118](https://archive.org/details/pbc.gda.pl.Nr_10_75280/page/n7/mode/1up)
 
+Wiosną 1886 roku pastorem w Lędyczku, Breitenfelde i Crummensee został na stałe Heinrich Louis Paul Müller. Wcześniej tylko zastępował proboszcza. Powołali go patroni kościołów, a zatwierdził konsystorz. [208](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170)
+
 ![Kantor z umiejętnością gry na organach](assets/kantor81.jpg)
 
 Zgłoszenia przyjmował zarząd dworu. [118](https://archive.org/details/pbc.gda.pl.Nr_10_75280/page/n7/mode/1up)
@@ -331,6 +333,12 @@ Kto stawał przy tablicy przed Albertem Steinhausem? W Pile najstarszą teczkę
 Osobną historię mają szkolne budynki. Przebieg prac może dać się odtworzyć z dwóch następujących po sobie teczek budowlanych. Pierwsza, 5603, obejmuje lata 1893–1901, a druga, 5604, zaczyna się w 1901 roku i sięga 1941. Rok 1900 podany w opracowaniu Zybajły wypada w zakresie dat pierwszej z nich. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
 O nauczycielach z XX wieku więcej obiecuje numer 5605. W opisie są zasady nauczania, zatrudnianie i sprawy osobowe. W tytule 5606 pojawiają się dochody nauczyciela oraz uposażenie szkoły. W internetowym inwentarzu przy każdej z tych sygnatur jest zero skanów. Dopiero z akt będzie można wydobyć nazwiska następców Steinhausa. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Najlepsze, co widział tu botanik
+
+15 sierpnia 1887 roku nad jezioro w Krummensee przyjechał Robert Caspary, profesor botaniki z Królewca. Objeżdżał wtedy jeziora powiatu człuchowskiego. Najbardziej spodobały mu się młode zagajniki między jeziorem Barschsee a jeziorem w Krummensee. Zapisał: „Te zagajniki są pod względem botanicznym najlepsze, co tu widziałem!”. Rosły w nich obficie między innymi lilia złotogłów, pięciornik biały, wiązówka bulwkowa i zawciąg. [207](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+W samym jeziorze zanotował grzybienie białe. Tego samego dnia w wąwozie przy młynie w Schönwerder, dzisiejszych Skowarnkach, znalazł mieszańca dwóch gatunków rzepiku. Według sprawozdania była to roślina nowa dla Prus i wschodnich Niemiec. Miesiąc później Caspary już nie żył. Notatki wydał po nim dr Abromeit. [207](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 ### Droga z jarmarku
 
@@ -1894,6 +1902,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 206. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1844 r.](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=60) · DE  
    S. 18, pkt XI: świerzb owiec w Crummensee i Remmen, 28 grudnia 1843 r. S. 213, pkt VII: koniec zakazu dla Crummensee, 18 maja 1844 r. — Odczyt ze skanu · XII 2026
+
+207. [Bericht über die botanische Untersuchung der Gewässer des Kreises Schlochau durch Professor Caspary](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, XXIX, 1888, s. 89, dzień 15 VIII. Notatki opracował dr Abromeit. Zdanie o młodnikach w cudzysłowie, ze słowem „Caspary” w nawiasie. — Odczyt ze skanu · XII 2026
+
+208. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886 r., s. 90](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) · DE  
+   Personal-Chronik, poz. 14: Heinrich Louis Paul Müller, dotąd „Pfarrverweser”, pastorem kościołów w Landeck, Breitenfelde, Crummensee i Wusters. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
