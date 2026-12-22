@@ -142,6 +142,14 @@ Spośród 111 budynków 43 były mieszkalne. W osobnej pozycji cegielni widniej
 
 Osobno, pod numerem 5, Jacobson ujął folwark Amalienruh, dzisiejsze Malinowo. Było tam dziewięć budynków, w tym cztery mieszkalne, i 72 osoby, 71 ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Krzemieniewie. Wieś z majątkiem, cegielnia i folwark dają razem 489 osób. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
+Cegłę chciał wypalać także chłop. W czerwcu 1863 roku landrat ogłosił, że Carl Mix zamierza postawić piec na swoim gruncie. Miał 233 morgi, zapisane w księdze hipotecznej pod numerami 10 i 11. Piec miał stanąć 428 prętów od zagrody, czyli około 1,6 kilometra. Kto był przeciw, mógł to zgłosić w ciągu 14 dni landratowi albo w dworze. Czy piec powstał i czy to jego dotyczy wpis Jacobsona o cegielni, nie wiemy. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
+![Chłop Mix chce wypalać cegłę](assets/mix63.webp)
+
+Ogłoszenie nr 51 w dodatku do dziennika urzędowego, 15 lipca 1863 r. W trzecim wierszu odległość od zagrody, 428 prętów. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up)
+
+Ze zwierząt gospodarskich urząd pisał o owcach. 18 kwietnia 1845 roku z powodu świerzbu zakazano wywozić z Crummensee owce, wełnę, skóry i paszę. Zakaz zniesiono 17 września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
+
 Od cegielni wzięło nazwę jezioro Ziegeleisee. Opis rybactwa z lat 1890–1891 daje mu 4 hektary i 5 metrów głębokości. Brzegi były strome, trzciny mało, dno twarde i nierówne. Żyły tu szczupaki, okonie, liny, płocie i uklejki. [122](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131/mode/1up)
 
 W głównym wierszu było 402 ewangelików i sześcioro katolików. Dla pozostałych sześciu osób ta część tabeli nie daje podstawy do określenia wyznania. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -211,6 +219,8 @@ Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/
 ### Szkoła Alberta Steinhausa
 
 W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym wymienionym nauczycielem był Albert Steinhaus. Urodzony 6 kwietnia 1860 roku, ukończył w 1880 roku seminarium nauczycielskie w Debrznie, ówczesnym Preußisch Friedland. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
 ![Nauczyciel, pastor i patron](assets/pom91.jpg)
 
@@ -336,6 +346,53 @@ W styczniu 1923 roku właściciel „małej mleczarni” szukał jedynego pomoc
 
 Ogłoszenie z 12 stycznia 1923 r. Nazwę wsi wydrukowano jako Krummsee, ale podano Domslaff i powiat. [134](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up)
 
+### Krummensee na listach strat
+
+Od 1914 do 1919 roku w Niemczech drukowano listy rannych, zaginionych i poległych żołnierzy. W ich indeksie znaleźliśmy 111 wpisów z nazwą Krummensee, które mogły dotyczyć naszej wsi. Trzy pominęliśmy. Przy dwóch podano Neustettin, przy jednym Konitz, więc mogą dotyczyć innej wsi. Przy nazwisku drukowano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy. Od grudnia 1916 do końca 1918 roku nie podawano oddziałów. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Zostaje 108 wpisów: 56 o rannych, 24 o zaginionych i 28 o śmierci. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy, a nazwisko bywało zapisane różnie. Różnych zapisów imienia i nazwiska jest 90. Najczęściej wracają Panknin, Fehrmann, Krause i Schulz. W sześciu wpisach zamiast powiatu człuchowskiego stoi Marienwerder. Te są mniej pewne. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+*Polegli i zmarli urodzeni w Krummensee, według list. Kolejność według daty listy.*
+
+| Nazwisko | Data listy | Co wydrukowano |
+|---|---|---|
+| Richard Roeglin | 25 X 1914 | Dobosz, 64. pułk piechoty. Poległ. |
+| Karl Schauland | 5 XI 1914 | 14. pułk piechoty. Poległ. |
+| August Fehrmann | 8 XI 1914 | 31. rezerwowy pułk piechoty. Zmarł z ran 21 IX 1914. |
+| Ernst Bartz | 10 XI 1914 | Podoficer, 4. oddział karabinów maszynowych. Poległ. |
+| Willy Panknin | 26 XI 1914 | 61. pułk piechoty. Poległ. |
+| Reinhold Steinhaus | 31 III 1915 | 5. pułk grenadierów. Poległ. |
+| Richard Stern | 27 IV 1915 | Gefrajter, 54. pułk piechoty. Poległ. |
+| Albert Hörnke | 7 VII 1915 | Zapasowy pułk piechoty 41. dywizji. Śmiertelny wypadek. |
+| Emil Krause | 17 VIII 1915 | Podoficer, 21. pułk piechoty. Poległ. |
+| Albert Werner | 4 X 1915 | Gefrajter, 375. pułk piechoty. Poległ. |
+| Wilhelm Werner | 8 X 1915 | Podoficer, 39. pułk landwery. Poległ. |
+| Richard Röglin | 7 XII 1915 | Podoficer, 216. rezerwowy pułk piechoty. Zmarł z ran. |
+| Otto Fehrmann | 1 IV 1916 | Gefrajter, 57. rezerwowy pułk piechoty. Poległ. |
+| Hermann Pankein | 24 V 1916 | 215. rezerwowy pułk piechoty. Poległ. |
+| Otto Rehfeldt | 12 VIII 1916 | 21. rezerwowy pułk piechoty. Poległ. |
+| Otto Gehrke | 18 X 1916 | Podoficer, 128. pułk piechoty. Poległ. |
+| Emil Panknin | 1 VI 1917 | Urodzony 31 VIII 1881. Poległ. |
+| Otto Riebe | 2 VI 1917 | Urodzony 25 II 1878. Poległ. W druku „Marienwerder”. |
+| Willi Panknin | 2 VII 1917 | Urodzony 21 VII 1895. Poległ. |
+| Georg Becker | 11 IX 1917 | Poległ. |
+| Paul Wenzlaff | 11 IX 1917 | Zmarł z choroby. |
+| Willi Böhlke | 18 IX 1917 | Utonął podczas kąpieli. |
+| Friedrich Schauland | 3 XI 1917 | Poległ. |
+| Emil Stegemann | 14 XI 1917 | Zmarł z choroby. W druku „Marienwerder”. |
+| Franz Panknin | 11 II 1918 | Poległ. |
+| Franz Schulze | 31 VII 1918 | Zmarł z choroby. |
+| Franz Bleck | 30 VIII 1918 | Zmarł z choroby. |
+| Gustav Janke | 1 XI 1918 | Zmarł z ran. |
+
+August Fehrmann był najpierw na liście zaginionych, wydanej 27 października 1914 roku. Niecałe dwa tygodnie później to sprostowano. Zmarł 21 września w rezerwowym lazarecie polowym w Noyon we Francji i tam został pochowany. Otto Riebe był w październiku 1916 roku na liście lekko rannych, a w czerwcu 1917 roku na liście poległych. To najpewniej ten sam człowiek, choć łączą te wpisy tylko imię, nazwisko i wieś. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+![August Fehrmann, pochowany w Noyon](assets/strata14.webp)
+
+Lista z 8 listopada 1914 r. „Wcześniej podany jako ranny, zmarł w rezerwowym lazarecie polowym Noyon 21 IX 1914, tam pochowany”. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Niektóre nazwiska znamy z innych rozdziałów. Reinhold Steinhaus nazywał się jak nauczyciel z 1887 roku. Gefrajter Max Freundlich, ciężko ranny na liście z 7 listopada 1914 roku, nosił nazwisko kupca Freundlicha i Klary. Sama zbieżność nie dowodzi pokrewieństwa. [142](https://des.genealogy.net/eingabe-verlustlisten/search) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up) [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
+
 ### Dzwon ze stali
 
 W czasie pierwszej wojny światowej oddano dzwon z brązu. W 1925 roku odlano na jego miejsce stalowy. Fritz Mertinat zanotował w latach 1941–1942 wagę 460 kilogramów i metr średnicy. Starszy dzwon przetrwał. Narodowy Instytut Dziedzictwa wymienia w 2014 roku dwa, z 1607 i 1925 roku. O pierwszym gmina pisze, że wymaga remontu. Dlaczego Mertinat go pominął, nie wiadomo. Jeśli data jest odczytana poprawnie, dzwon jest starszy od roku 1629, z którym łączy się budowę kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [27](https://zabytek.pl/pl/obiekty/krzemieniewo-kosciol-par-pw-chrystusa-krola) [1](https://czarne.pl/solestwo-krzemieniewo.html)
@@ -402,9 +459,11 @@ Trójka wskazuje liczbę zestawień. Imiona i nazwiska trzeba sprawdzić w sam
 
 W niemieckiej księdze gości powiatu 11 stycznia 2004 roku wnuk Augusta Gutzkego pytał o jego rodzeństwo i żonę. 18 maja inny wnuk szukał wiadomości o dziadkach, Richardzie i Friedzie Balkow. To rodzinne poszukiwania po wielu latach. Nie opisują przebiegu wojny w samej wsi. [53](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
-### Dwa miejsca pochówku
+### Przy kościele, we wsi i nad Gwdą
 
-Kościół otacza cmentarz. Inwentarz z 1887 roku wymienia granitową płytę nagrobną z napisem, którego już wtedy nie dało się odczytać. Atlas nie rozstrzyga, czy leżała w kościele, czy obok. Drugi cmentarz, oddalony o około 350 metrów, służył dawniej ewangelikom, a po wojnie stał się cmentarzem parafialnym. W atlasie oba miejsca mają osobne karty. Gminna ewidencja zabytków mówi o trzech cmentarzach w Krzemieniewie, położenia trzeciego nie ustalono. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [28](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz-2.html) [29](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+Kościół otacza cmentarz. Inwentarz z 1887 roku wymienia granitową płytę nagrobną z napisem, którego już wtedy nie dało się odczytać. Atlas nie rozstrzyga, czy leżała w kościele, czy obok. Drugi cmentarz, oddalony o około 350 metrów, służył dawniej ewangelikom, a po wojnie stał się cmentarzem parafialnym. W atlasie oba miejsca mają osobne karty. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [28](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz-2.html) [29](https://poewangelicku.pl/przewodnik/dziedzictwo/de/krzemieniewo-cmentarz.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+Program opieki nad zabytkami podaje dla Krzemieniewa trzy cmentarze z gminnej ewidencji. W tym samym programie opisano trzy miejsca. Pierwsze to właśnie dawny cmentarz ewangelicki we wsi. Jest czynny, a z dawnych czasów ma około 60 mogił bez nagrobków. Drugie jest w przysiółku Prądy, na terenie dawnej leśniczówki. Pochodzi z połowy XIX wieku, a zostały po nim żeliwne krzyże. Trzecie znajduje się na północ od Łomczewka, tam gdzie strumień wpływa do Gwdy, przy rozebranej osadzie. Autorzy zapisali jedną mogiłę z żeliwnym krzyżem i dwa rozkopane groby. Że są to te same trzy cmentarze, które liczy ewidencja, wnioskujemy z porównania obu list. Cmentarza przy kościele opis pod Krzemieniewem nie wymienia. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ![Co odnotowano na cmentarzu](assets/plan29.jpg)
 
@@ -667,6 +726,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
+**18 IV 1845** — Świerzb owiec. Zakaz handlu trwa do września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
+
+**VII 1863** — Chłop Carl Mix chce postawić piec do wypalania cegły. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up)
+
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
 **1873–1875** — Remont wnętrza i pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
@@ -674,6 +737,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1881** — Wolna posada kantora, który umie grać na organach. [118](https://archive.org/details/pbc.gda.pl.Nr_10_75280/page/n7/mode/1up)
 
 **1878** — Niewidomy powroźnik Johann Senkpiel wraca z zakładu w Królewcu. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.32.1541619/page/n7/mode/1up)
+
+**XI 1883** — Nauczyciel Steinhaus zostaje urzędnikiem stanu cywilnego. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
 
 **1 VI 1884** — Otwarcie agencji pocztowej. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up)
 
@@ -704,6 +769,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1913** — P. Brämer ogłasza sprzedaż twarogu. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
 
 **X 1914** — Cztery numery w centrali Domslaff, w tym kupiec Freundlich. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
+
+**1914–1918** — Na listach strat 28 wpisów o śmierci żołnierzy urodzonych w Krummensee. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **XI 1919** — Otto Schulz chce ustawić w mleczarni silnik elektryczny. [128](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up)
 
@@ -940,6 +1007,8 @@ Im westpreußischen Katasterindex von 1772/73 findet man den Ort als Crummensee.
 
 Seit dem 1. Juni 1884 hatte Crummensee eine Postagentur, seit September auch den Telegraphen. Der Rittergutsbesitzer Wilhelm Stendell starb am 16. Juni 1897. Amalienruh wurde 1898 ein eigener Gutsbezirk, und Ende 1912 übernahm Wilhelm Büttner das Gut Krummensee. Die Dampfmolkerei Crummensee ist durch Anzeigen von 1913 bis 1923 belegt. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up) [134](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up) Im Oktober 1914 hatte der Kaufmann B. Freundlich in Crummensee die Rufnummer 2 im Netz Domslaff. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up) Im Reichstelefonbuch von 1942 stehen Buettner und die Gutsverwaltung Amalienruh unter Domslaff. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up) [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [110](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
+Im Juli 1863 wollte der Bauer Carl Mix auf seinem Land einen Ziegelbrennofen anlegen. Seit November 1883 war der Lehrer Steinhaus Standesbeamter des Bezirks Krummensee. In den deutschen Verlustlisten des Ersten Weltkriegs beziehen sich 108 Einträge auf Krummensee im Kreis Schlochau, 28 davon melden einen Todesfall. Angegeben ist in der Regel der Geburtsort. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up) [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 Die evangelische Schule hatte laut Verzeichnis von 1887 einen Lehrer und 104 Kinder. In der Kirche wurde im 19. Jahrhundert eine Orgel eingebaut. 1947 wurde das Gotteshaus katholisch geweiht. Die heutige Pfarrei entstand 1989. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 Die Lebenswege von Klara und Hella Gerwin sowie Arthur Wohlgemuth führen von hier bis ins Warschauer Ghetto. Das alte Gästebuch des Kreises enthält Suchanfragen zu den Familien Gutzke und Balkow. Für die Familienforschung sind auch die drei Gemeindeseelenlisten im Bestand Ost-Dok 3 von Interesse. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/) [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [53](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [52](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
@@ -954,7 +1023,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Zarys dziejów, pańszczyzna, dwór, tymczasowa nazwa, PGR i wieś w 1970 r. Chronologię początków, własności i świątyni zestawiono z innymi publikacjami. — Rozbieżności w tekście · XII 2026
 
 2. [Program opieki nad zabytkami miasta i gminy Czarne na lata 2015–2018](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) · PL  
-   Dz. Urz. Woj. Pomorskiego 2016, poz. 317. Strony 23, 29, 33–34 i 52. Opis zabudowy, cmentarzy, założeń dworskich i stanowisk archeologicznych. — Odczyt wykazów · XII 2026
+   Dz. Urz. Woj. Pomorskiego 2016, poz. 317. Strony 23, 29, 33–34 i 52–53. Opis zabudowy, cmentarzy, założeń dworskich i stanowisk archeologicznych. — Odczyt wykazów · XII 2026
 
 3. [Paul Panske (wyd.), Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
    Gdańsk 1921, nr 47, s. 62–63 i nr 120, s. 133–134. Wydanie dokumentów z 1354 i 1378 roku. Kopia w Kujawsko-Pomorskiej Bibliotece Cyfrowej. — Odczyt obu nadań · XII 2026
@@ -1363,6 +1432,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Rada Miejska w Czarnem, uchwała nr 0007.57.2025 z 1 sierpnia 2025 r.](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf) · PL  
    Miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne, s. 1. Rozdział 3 dotyczy Krzemieniewa i Malinowa. — Odczyt ze skanu · XII 2026
+
+139. [Oeffentlicher Anzeiger, Marienwerder, nr 28 z 15 lipca 1863](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up) · DE  
+   Dodatek do Amtsblatt, ogłoszenie 51, s. 367–368. Landrat zawiadamia o planowanym piecu do wypalania cegły Carla Mixa z Crummensee. — Odczyt ze skanu · XII 2026
+
+140. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up) · DE  
+   S. 161 i 269. Świerzb owiec w Crummensee, zakaz obrotu od 18 kwietnia i jego zniesienie 17 września 1845 r. Druga strona jest w tym samym skanie pod n634. — Odczyt ze skanu · XII 2026
+
+141. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 46 z 14 listopada 1883](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) · DE  
+   Ogłoszenie 6, s. 303–304. Nowy urzędnik stanu cywilnego okręgu Krummensee i jego zastępca. — Odczyt ze skanu · XII 2026
+
+142. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Wpisy z miejscowością Krummensee. Na skanach sprawdzono 32 ze 111, w tym wszystkie o śmierci. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Wpis Augusta Fehrmanna z listy z 8 listopada 1914 r.: https://des.genealogy.net/search/show/641674 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
