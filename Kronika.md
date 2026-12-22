@@ -705,11 +705,11 @@ W lipcu 1994 roku Zarząd Gminy Czarne zaprosił wykonawców do składania ofer
 
 ### Sześć nazw w jednym statucie
 
+Podczas zebrania wiejskiego mogą spotkać się ludzie, którzy na pytanie o miejsce zamieszkania udzielą sześciu różnych odpowiedzi. W statucie uchwalonym w 2007 roku obok samego Krzemieniewa wyliczono Lędyczek Drugi, Malinowo, Rębno, Prądy oraz Lestnicę. Gdy w zestawieniu liczbowym pojawia się słowo „sołectwo”, warto sprawdzić, czy liczono mieszkańców wszystkich tych miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
+
 Pod koniec 1966 roku do Malinowa prowadziły dwie drogi zakładowe. Jedną utrzymywał PGR Malinowo, drugą PGR Krzemieniewo. Malinowo miało więc wtedy własne gospodarstwo państwowe. W spisie z końca 1971 roku jest już jedna droga przez Malinowo, a zarządza nią PGR Krzemieniewo. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
 Część lasów nad Gwdą i Czernicą jest od końca 1998 roku rezerwatem „Dolina Gwdy”. Ma 428,20 hektara i leży w gminie Czarne. Chroni rzeki z zakolami, wąwozy i bory ze starymi drzewami. Rozporządzenie zakazało wstępu poza wyznaczonymi miejscami oraz zbierania grzybów i owoców. Według nadleśnictwa część rezerwatu należy do leśnictwa Prądy. [168](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf) [169](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf)
-
-Podczas zebrania wiejskiego mogą spotkać się ludzie, którzy na pytanie o miejsce zamieszkania udzielą sześciu różnych odpowiedzi. W statucie uchwalonym w 2007 roku obok samego Krzemieniewa wyliczono Lędyczek Drugi, Malinowo, Rębno, Prądy oraz Lestnicę. Gdy w zestawieniu liczbowym pojawia się słowo „sołectwo”, warto sprawdzić, czy liczono mieszkańców wszystkich tych miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
 
 ![Krzemieniewo i pięciu sąsiadów](assets/krzem07.jpg)
 
