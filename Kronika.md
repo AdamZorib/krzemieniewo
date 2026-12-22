@@ -158,6 +158,8 @@ Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną
 
 Kilka lat później dobra miała już kobieta. Wykaz dóbr rycerskich Prus, wydany w 1857 roku, podaje przy Crummensee „Frau Werth”. Imienia nie ma. Autor zaznaczył, że nazwiska zebrał według stanu z początku 1856 roku, a dla dużej części dóbr uzupełnił późniejsze zmiany właścicieli. Pani Werth była więc właścicielką między von Rohrem a Stendelem, którego książka adresowa zapisała w 1858 roku. Czy kupiła dobra, czy je odziedziczyła, wykaz nie mówi. [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+Jest jeszcze jedno nazwisko. W 1857 roku dziennik urzędowy podał, że właściciel dóbr Grätzel wyprowadził się z Crummensee. Pełnił tu obowiązki oskarżyciela policyjnego dla obszaru dworskiego. Przejął je urzędnik Kossack z Debrzna. Czy Grätzel miał dobra przed panią Werth, czy po niej, nie wiemy. [182](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205)
+
 W czerwcu 1874 roku właścicielem był już Stendell. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
 Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
@@ -885,6 +887,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1848** — Von Rohr z Krummensee podpisuje protest przeciw trasie kolei. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 **ok. 1856** — Wykaz dóbr rycerskich podaje panią Werth jako właścicielkę. [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
+**1857** — Właściciel dóbr Grätzel wyprowadza się z Krummensee. [182](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205)
 
 **1858** — Książka adresowa: 463 mieszkańców, właściciel Stendel. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
@@ -1771,6 +1775,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 181. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1829](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411) · DE  
    S. 225 (obraz 411), kronika personalna. Ogłoszenie Hertzberga z 1820 r.: rocznik 1820, dodatek, s. 271, [skan](https://www.digitale-sammlungen.de/de/view/bsb10014894?page=141). — Odczyt ze skanu · XII 2026
+
+182. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205) · DE  
+   S. 135 (obraz 205), kronika personalna. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
