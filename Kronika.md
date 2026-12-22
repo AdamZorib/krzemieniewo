@@ -637,7 +637,7 @@ W marcu 1947 roku ogłoszono listę zakładów przechodzących na własność pa
 
 Na początku 1949 roku w wykazie trzyletnich szkół przysposobienia rolniczego pojawia się Krumża z pocztą w Cierzniach. To najpewniej Krzemieniewo pod dawniejszą nazwą. Ilu uczniów miała szkoła i jak długo działała, nie wiemy. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
-W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [196](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [196](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 W marcu 1953 roku tygodnik „Wieś” opisywał spółdzielnie produkcyjne w powiecie człuchowskim. Krzemieniewo posłużyło za przykład kłopotów. Rok wcześniej dwa razy wprowadzano tu normy pracy, lecz „mało kto ich przestrzegał”. Ludzie obawiali się, że przez normy wyrobią mniej dniówek. Autor uznał, że nie zrozumieli celu. Był to tekst propagandowy, a głosu samych spółdzielców w nim nie ma. [111](https://archive.org/details/pbc.gda.pl.Nr_012_106400/page/n6/mode/1up)
 
@@ -1187,7 +1187,7 @@ Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po 
 
 W słupskim oddziale Archiwum Państwowego w Koszalinie zespół 27/917/0 obejmuje dwie jednostki z 1939 r. Zajrzyj także do bazy Metryki. Dla lat wojennych sprawdź według rodzaju aktu berliński Standesamt I i Landesarchiv Berlin. Przed zamówieniem odpisu ustal, gdzie jest właściwy rocznik. [48](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/164121) [49](https://metryki.genealodzy.pl/opozespole-id5408) [51](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=304)
 
-Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należało Krzemieniewo, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi były wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [195](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [197](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należało Krzemieniewo, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [195](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [197](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 ### Akta szkolne w Pile
 
