@@ -168,6 +168,8 @@ Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecink
 
 Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano, ale znamy je z zawiadomienia o śmierci. [202](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=688) [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) W maju tego roku berlińska gazeta ogłosiła, że von Rohr z Crummensee zebrał 11 talarów dla żołnierzy ciężko rannych w marcowych walkach w Berlinie. Pięć dał sam, a pięć von Zitzewitz z Bärenwalde. [193](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998)
 
+Pod odezwą z powiatu człuchowskiego z 26 marca 1848 roku jest podpis właściciela dóbr von Rohra, najpewniej tego z Krzemieniewa. Sygnatariusze żądali, żeby nowe prawo wyborcze powstało na wspólnych obradach króla i sejmu. Podpisali się też von Versen i magistrat Czarnego. [213](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17)
+
 Von Rohr miał Krzemieniewo najpewniej już w 1841 roku. Zapisał się wtedy do towarzystwa, które wspierało biednych uczniów gimnazjum w Szczecinku. [201](https://www.digitale-sammlungen.de/de/view/bsb11030302?page=30) Adolph von Rohr zmarł w Krzemieniewie rano 1 lutego 1849 roku na tyfus, w druku „Nervenfieber”. Miał 45 lat. Zostawił żonę Huldę z domu von Owstien i troje dzieci: Annę, Arthura i Hugona. [202](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=688)
 
 Kilka lat później dobra miała już kobieta. Wykaz dóbr rycerskich Prus, wydany w 1857 roku, podaje przy Crummensee „Frau Werth”. Imienia nie ma. Autor zaznaczył, że nazwiska zebrał według stanu z początku 1856 roku, a dla dużej części dóbr uzupełnił późniejsze zmiany właścicieli. Pani Werth była więc właścicielką między von Rohrem a Stendelem, którego książka adresowa zapisała w 1858 roku. Czy kupiła dobra, czy je odziedziczyła, wykaz nie mówi. [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
@@ -1929,6 +1931,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 212. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 468: „Krummensee”, D. v. Dorpowski 16 włók, F. v. Kleist 5 włók, razem 160 mieszkańców. S. 25 i 45: rodziny właścicieli. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+213. [Königlich privilegirte Berlinische Zeitung, 1 IV 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17) · DE  
+   Odezwa z powiatu człuchowskiego z 26 III 1848 r. Wśród podpisów „v. Rohr”, bez nazwy majątku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
