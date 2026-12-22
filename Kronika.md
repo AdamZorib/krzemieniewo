@@ -503,6 +503,8 @@ Arthur Wohlgemuth urodził się tutaj 25 listopada 1920 roku. Franz-Josef Wittst
 
 Rodziców Klary opracowanie nie zna. Tropem może być kupiec B. Freundlich, który w 1914 roku miał we wsi telefon. Nazwisko jest to samo, ale pokrewieństwa nic jeszcze nie potwierdza. Trzeba szukać w aktach urzędu stanu cywilnego Krummensee. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/) [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
 
+W czerwcu 1891 roku gazeta z Torunia wymieniła Beera Freundlicha, handlarza z Krummensee. Na licytacji kupił za 18 850 marek gospodarstwo Murka w Breitenfelder Remmen. Miało 440 mórg, czyli około 110 hektarów. Imię zaczyna się na B, tak jak u kupca z 1914 roku. Czy to ta sama osoba, nie wiemy. [159](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
+
 Podczas pogromu w listopadzie 1938 roku Arthur został zatrzymany i uwięziony w obozie koncentracyjnym Sachsenhausen. Miał siedemnaście lat. Zwolniono go w grudniu pod warunkiem wyjazdu z Niemiec. [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/) [45](https://www.bundesarchiv.de/gedenkbuch/de995430)
 
 Bundesarchiv odnotowuje deportację do getta warszawskiego pod datą 2 kwietnia 1942 roku. Franz-Josef Wittstamm, który zapisuje imię jako Artur, podaje dla transportu grupy z Neuendorfu 3 kwietnia. Różnicę wyjaśnia jego opis kolejnych dni. 2 kwietnia ludzi zatrzymano i ciężarówkami przewieziono do sali gimnastycznej we Frankfurcie nad Odrą, 3 kwietnia wywieziono ich do Warszawy. Wśród deportowanych z Neuendorfu było dziewiętnaście osób z rodzin Bähr, Freundlich i Gerwin. [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/) [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
@@ -841,6 +843,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1889** — W jeziorze koło Skowarnek znaleziono ciało robotnika Bösego. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
 
 **V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
+
+**VI 1891** — Handlarz Beer Freundlich kupuje na licytacji 440 mórg w Breitenfelder Remmen. [159](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
 
 **XII 1892** — Tyfus w domu nauczyciela. Pocztę przeniesiono. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_288_246048/page/n2/mode/1up)
 
@@ -1614,6 +1618,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 158. [Szczeciński Dziennik Wojewódzki, nr 3 z 28 II 1949 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) · PL  
    Wykaz trzyletnich szkół przysposobienia rolniczego w województwie, nr 53–64, powiat człuchowski. — Odczyt ze skanu · XII 2026
+
+159. [Thorner Ostdeutsche Zeitung, nr 128 z 5 VI 1891 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up) · DE  
+   Wiadomość z Hammerstein z 2 czerwca. W druku „Krammensee”, najpewniej błąd zamiast Krummensee. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
