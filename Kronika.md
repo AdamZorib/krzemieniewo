@@ -180,6 +180,8 @@ Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy n
 
 W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski, nie wiemy. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
 
+Hertzberg szukał dzierżawcy już trzy lata wcześniej, we wrześniu 1820 roku. Pisał wtedy o łąkach zalewanych przez dziewięć śluz, o cegielni wypalającej trzy duże piece rocznie i o browarze urządzonym na nowo rok wcześniej. W 1829 roku na dobrach był już major von Dorpowski. Stany powiatu człuchowskiego wybrały go wtedy na deputowanego powiatowego. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
+
 W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano około 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
 W czerwcu 1834 roku majątek miał już dzierżawcę. Był nim Hackbart, który wyprzedawał w Crummensee woły, krowy, świnie i sprzęty. Bydło miało iść pod młotek 19 czerwca, reszta dzień później. Ogłoszenie podpisał sędzia dworski von Hellermann w Szczecinku. Kto był wtedy właścicielem, nie napisał. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
@@ -869,6 +871,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
 **6 IV 1829** — Dekret parafialny dla kościoła filialnego w Krummensee. [160](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
+
+**1829** — Major von Dorpowski z Krummensee zostaje deputowanym powiatowym. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
 
 **I 1830** — Major von Dorpowski, właściciel dóbr, szuka dzierżawcy. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
@@ -1764,6 +1768,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 180. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1834, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256) · DE  
    S. 4 dodatku, obraz 256. Ogłoszenie sądu patrymonialnego Crummensee z 1 czerwca 1834 r. Powiatu nie podaje. Na nasze Krzemieniewo wskazują podpis w Szczecinku i pisownia nazwy, taka sama jak u Dorpowskiego. — Odczyt ze skanu · XII 2026
+
+181. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1829](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411) · DE  
+   S. 225 (obraz 411), kronika personalna. Ogłoszenie Hertzberga z 1820 r.: rocznik 1820, dodatek, s. 271, [skan](https://www.digitale-sammlungen.de/de/view/bsb10014894?page=141). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
