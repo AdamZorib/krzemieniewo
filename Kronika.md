@@ -180,6 +180,8 @@ Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy n
 
 W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski, nie wiemy. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
 
+W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano ponad 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
+
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 Dwie następne książki pokazują większą wieś. Leksykon Huhna, w tomie z 1846 roku, podaje majątek z cegielnią, 45 domów i 280 mieszkańców. Książka adresowa Prus Zachodnich z 1858 roku liczy dobra, wieś i cegielnię razem: 463 osoby. Właściciel nazywa się w niej Stendel. To najpewniej późniejszy patron kościoła, Wilhelm Stendell, albo ktoś z jego rodziny. Ewangelicy należeli do parafii w Lędyczku, katolicy do Uniechowa. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
@@ -865,6 +867,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
 **6 IV 1829** — Dekret parafialny dla kościoła filialnego w Krummensee. [160](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+
+**I 1830** — Major von Dorpowski, właściciel dóbr, szuka dzierżawcy. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
 **18 IV 1845** — Świerzb owiec. Zakaz handlu trwa do września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
 
@@ -1750,6 +1754,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 178. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696) · DE  
    S. 4–5 dodatku do nr 45, obrazy 696–697. „Das Gut Krummensee in Westpreußen im Schlochauschen Kreise”. — Odczyt ze skanu · XII 2026
+
+179. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1830, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58) · DE  
+   S. 2 dodatku, obraz 58. Podpis: „v. Dorpowski, Major u. Gutsbesitzer”. Rok wcześniej, 1 marca 1829 r., v. Dorpowski szukał tu gorzelnika: rocznik 1829, [obraz 153](https://www.digitale-sammlungen.de/de/view/bsb10795740?page=153). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
