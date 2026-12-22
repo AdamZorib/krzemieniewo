@@ -306,13 +306,13 @@ Punkt pierwszy ogłoszenia dotyczy dzisiejszego Malinowa. [107](https://archive.
 
 ### Dwie gospody i dziewięciu rzemieślników
 
-Kto poza dworem prowadził tu interes? Książka adresowa z 1906 roku podaje nazwiska. Gospody mieli Freundlich i Schwanz. Kowalami byli Bierbraun i Hoppe, krawcami F. Otto i K. Panknin, szewcami L. Battige i L. Meissner, kołodziejami H. Kleyer i Meisher, a stolarzem August Buchholz. Wieś z majątkiem miała około 600 mieszkańców, pocztę i telegraf. Do stacji Domslaff było dziewięć kilometrów. Czy karczmarz Freundlich to kupiec B. Freundlich z książki telefonicznej z 1914 roku, nie wiemy. [146](https://archive.org/details/Posen) [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
+Kto poza dworem prowadził tu interes? Książka adresowa z 1906 roku podaje nazwiska. Gospody mieli Freundlich i Schwanz. Kowalami byli Bierbraun i Hoppe, krawcami F. Otto i K. Panknin, szewcami L. Battige i L. Meissner, kołodziejami H. Kleyer i Meisher, a stolarzem August Buchholz. Wieś z majątkiem miała około 600 mieszkańców, pocztę i telegraf. Do stacji Domslaff było dziewięć kilometrów. Czy karczmarz Freundlich to kupiec B. Freundlich z książki telefonicznej z 1914 roku, nie wiemy. [146](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
 
 ![Krummensee w książce adresowej z 1906 roku](assets/adres06.webp)
 
-Hasło ze strony 289. Znaki przed nazwą Domslaff oznaczają kolej, pocztę i telegraf. [146](https://archive.org/details/Posen)
+Hasło ze strony 289. Znaki przed nazwą Domslaff oznaczają kolej, pocztę i telegraf. [146](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
-Ta sama książka wymienia w wykazie rolników Emmę Stendell w dobrach Krummensee i Joh. Stendella w Amalienruh. [146](https://archive.org/details/Posen)
+Ta sama książka wymienia w wykazie rolników Emmę Stendell w dobrach Krummensee i Joh. Stendella w Amalienruh. [146](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 ## 1900–1945 · Od szkolnego wykazu do księgi pamięci
 
@@ -824,7 +824,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1900** — Budowa szkoły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
-**1906** — Dwie gospody i dziewięciu rzemieślników w książce adresowej. [146](https://archive.org/details/Posen)
+**1906** — Dwie gospody i dziewięciu rzemieślników w książce adresowej. [146](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 **1 XII 1910** — W spisie 261 osób w gminie, 153 na obszarze dworskim i 113 w Amalienruh. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -1538,7 +1538,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 145. [C. Leuchs, Adressbuch aller Länder der Erde, t. 11: Westpreussen, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
    S. 121 (obraz 187), właściciele dóbr w powiecie Schlochau. „Krummensee (Landeck): Stendell”, ze znakami gorzelni i cegielni. — Sprawdzono na obrazie strony · XII 2026
 
-146. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+146. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 289 (obraz 372), hasło Krummensee. S. 614 (obraz 699), wykaz rolników: Emma Stendell i Joh. Stendell w Amalienruh. — Sprawdzono na obrazie strony · XII 2026
 
 147. [H. Freytag, Ein Stolper Ordiniertenverzeichnis von 1574–1591](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up) · DE  
