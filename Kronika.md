@@ -160,7 +160,9 @@ Prowadził ją Patrimonialgericht Crummensee, czyli sąd patrymonialny, należą
 
 Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
 
-Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) W maju tego roku berlińska gazeta ogłosiła, że von Rohr z Crummensee zebrał 11 talarów dla żołnierzy ciężko rannych w marcowych walkach w Berlinie. Pięć dał sam, a pięć von Zitzewitz z Bärenwalde. [193](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998)
+Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano, ale znamy je z zawiadomienia o śmierci. [202](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=688) [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) W maju tego roku berlińska gazeta ogłosiła, że von Rohr z Crummensee zebrał 11 talarów dla żołnierzy ciężko rannych w marcowych walkach w Berlinie. Pięć dał sam, a pięć von Zitzewitz z Bärenwalde. [193](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998)
+
+Von Rohr miał Krzemieniewo najpewniej już w 1841 roku. Zapisał się wtedy do towarzystwa, które wspierało biednych uczniów gimnazjum w Szczecinku. [201](https://www.digitale-sammlungen.de/de/view/bsb11030302?page=30) Adolph von Rohr zmarł w Krzemieniewie rano 1 lutego 1849 roku na tyfus, w druku „Nervenfieber”. Miał 45 lat. Zostawił żonę Huldę z domu von Owstien i troje dzieci: Annę, Arthura i Hugona. [202](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=688)
 
 Kilka lat później dobra miała już kobieta. Wykaz dóbr rycerskich Prus, wydany w 1857 roku, podaje przy Crummensee „Frau Werth”. Imienia nie ma. Autor zaznaczył, że nazwiska zebrał według stanu z początku 1856 roku, a dla dużej części dóbr uzupełnił późniejsze zmiany właścicieli. Pani Werth była więc właścicielką między von Rohrem a Stendelem, którego książka adresowa zapisała w 1858 roku. Czy kupiła dobra, czy je odziedziczyła, wykaz nie mówi. [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
@@ -168,7 +170,7 @@ Jest jeszcze jedno nazwisko. W 1857 roku dziennik urzędowy podał, że właśc
 
 Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i Crummensee. Budżety państwa na 1871 i 1872 rok wymieniają ten drenaż wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono, ile przypadło na Krzemieniewo i czy roboty ukończono, nie wiemy. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [187](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
-W czerwcu 1874 roku właścicielem był już Stendell. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
+W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie powiatowej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) Mniej więcej w tym samym czasie zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
 Jesienią tego samego roku ogłoszono podział powiatu na okręgi stanu cywilnego. W nich miano zapisywać urodzenia, śluby i zgony. Okręg numer 8 nazwano Krummensee, ale urzędnikiem został baron von Ledebur z Breitenfelde. Należały do niego też Domslaff, Schönwerder i Eggebrechtsmühle. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -193,6 +195,8 @@ Hertzberg szukał dzierżawcy już trzy lata wcześniej, w 1820 roku. Pisał wte
 W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano około 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
 W czerwcu 1834 roku majątek miał już dzierżawcę. Był nim Hackbart, który wyprzedawał w Crummensee woły, krowy, świnie i sprzęty. Bydło miało iść pod młotek 19 czerwca, reszta dzień później. Ogłoszenie podpisał sędzia dworski von Hellermann w Szczecinku. Kto był wtedy właścicielem, nie napisał. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
+
+Rok wcześniej dzierżawcą był Erdmann. W maju 1833 roku ogłosił, że 24 czerwca zacznie wyprzedawać bydło i sprzęty. Do kupienia był też prawie nowy aparat gorzelniczy. [200](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=305)
 
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -1859,6 +1863,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 197. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
    Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
+
+198. [Königlich Preußischer Staats-Anzeiger, 1870 r.](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) · DE  
+   Ogłoszenie sądu w Człuchowie z 14 kwietnia 1870 r. o spółdzielni „Der Landverband”: w radzie nadzorczej od 1 stycznia 1870 r. Wilhelm Stendell, właściciel dóbr Crummensee. — Odczyt ze skanu · XII 2026
+
+199. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
+   S. 37–57. Poz. 451: W. Stendel, właściciel dóbr rycerskich, Crummensee, 2000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+200. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1833, dodatek, s. 171](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=305) · DE  
+   Ogłoszenie dzierżawcy Erdmanna z 15 maja 1833 r.: „Crummensee zwischen Peterswalde und Hammerstein”. — Odczyt ze skanu · XII 2026
+
+201. [Sprawozdanie gimnazjum w Neustettin za 1841 r., s. 28](https://www.digitale-sammlungen.de/de/view/bsb11030302?page=30) · DE  
+   Nowi członkowie towarzystwa pomocy uczniom, wśród nich „v. Rohr auf Krummensee”. Powiatu nie podano. — Odczyt ze skanu · XII 2026
+
+202. [Königlich privilegirte Berlinische Zeitung z 4 II 1849 r.](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=688) · DE  
+   Zawiadomienie o śmierci Adolpha von Rohra, „Krummensee bei Hammerstein in W.-Pr.”, 1 lutego 1849 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
