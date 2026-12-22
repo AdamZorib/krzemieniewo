@@ -158,6 +158,8 @@ Sprzedaż prowadził sąd patrymonialny w Crummensee. [117](https://archive.org
 
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Crummensee* to w nim szlachecka wieś z dwoma folwarkami i luterańskim kościołem. Ma 30 dymów, czyli domów z paleniskiem. Kościół był filią parafii w Breitenfelde, dzisiejszym Sierpowie. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
 
+6 kwietnia 1829 roku rejencja w Kwidzynie wydała osobny dekret parafialny dla kościoła filialnego w Krummensee. Ukazał się w dzienniku urzędowym nr 19, na stronie 186. Znamy go na razie ze skorowidza. Taki dekret powinien wymieniać miejscowości należące do kościoła. [160](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+
 Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Kleist to najpewniej jeden z braci z części B, Wilhelm Franz albo Karl Friedrich. Który, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
 
 Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy niej lata 1773 i 1810. To daty, pod którymi autor znalazł rodzinę w źródłach, a nie początek i koniec jej rządów. Potem Dorpowscy występują już tylko w Dolgen koło Szczecinka, w 1836 i 1854 roku. Kto miał Krzemieniewo między nimi a Stendelem, nie wiemy. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up)
@@ -811,6 +813,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1822** — Krummensee w słowniku Mützella: 204 mieszkańców i pięć osób w cegielni. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up)
 
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+**6 IV 1829** — Dekret parafialny dla kościoła filialnego w Krummensee. [160](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
 
 **18 IV 1845** — Świerzb owiec. Zakaz handlu trwa do września. [140](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n312/mode/1up)
 
@@ -1621,6 +1625,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 159. [Thorner Ostdeutsche Zeitung, nr 128 z 5 VI 1891 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up) · DE  
    Wiadomość z Hammerstein z 2 czerwca. W druku „Krammensee”, najpewniej błąd zamiast Krummensee. — Odczyt ze skanu · XII 2026
+
+160. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up) · DE  
+   Chojnice 1838, s. 33, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
