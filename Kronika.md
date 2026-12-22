@@ -80,6 +80,8 @@ Ciemne belki wydzielają jasne pola ścian. Po prawej drewniana wieża. Zdjęcie
 
 W rejestrze przy kościele widnieją rok 1629 i przebudowa w drugiej połowie XVIII wieku. Narodowy Instytut Dziedzictwa obejmuje datowaniem XVII i XVIII wiek. Diecezja podaje drugą połowę XVIII wieku. Wpis do rejestru zabytków nosi datę 21 lutego 1959 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [27](https://zabytek.pl/pl/obiekty/krzemieniewo-kosciol-par-pw-chrystusa-krola) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
+Ogłoszenie o wpisie wylicza, co wtedy stało w kościele. Był renesansowy ołtarz połączony z amboną, dwie empory z 1767 roku, dzwon z 1607 roku i dwa mosiężne lichtarze z XVI wieku. Budynek datowano na XVII i XVIII wiek. Kościół należał do parafii w Uniechowie. [165](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up)
+
 ![Dwie daty w wykazie zabytków](assets/plan23.jpg)
 
 Wiersz dotyczący świątyni w Krzemieniewie. Numer rejestru 102, dawniej 68. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
@@ -471,7 +473,7 @@ Niektóre nazwiska znamy z innych rozdziałów. Reinhold Steinhaus nazywał si�
 
 ### Dzwon ze stali
 
-W czasie pierwszej wojny światowej oddano dzwon z brązu. W 1925 roku odlano na jego miejsce stalowy. Fritz Mertinat zanotował w latach 1941–1942 wagę 460 kilogramów i metr średnicy. Starszy dzwon przetrwał. Narodowy Instytut Dziedzictwa wymienia w 2014 roku dwa, z 1607 i 1925 roku. O pierwszym gmina pisze, że wymaga remontu. Dlaczego Mertinat go pominął, nie wiadomo. Jeśli data jest odczytana poprawnie, dzwon jest starszy od roku 1629, z którym łączy się budowę kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [27](https://zabytek.pl/pl/obiekty/krzemieniewo-kosciol-par-pw-chrystusa-krola) [1](https://czarne.pl/solestwo-krzemieniewo.html)
+W czasie pierwszej wojny światowej oddano dzwon z brązu. W 1925 roku odlano na jego miejsce stalowy. Fritz Mertinat zanotował w latach 1941–1942 wagę 460 kilogramów i metr średnicy. Starszy dzwon przetrwał. Narodowy Instytut Dziedzictwa wymienia w 2014 roku dwa, z 1607 i 1925 roku. O pierwszym gmina pisze, że wymaga remontu. Dlaczego Mertinat go pominął, nie wiadomo. Rok 1607 podaje także ogłoszenie z 1959 roku. [165](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) Jeśli data jest odczytana poprawnie, dzwon jest starszy od roku 1629, z którym łączy się budowę kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [27](https://zabytek.pl/pl/obiekty/krzemieniewo-kosciol-par-pw-chrystusa-krola) [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
 ![Wejście pod wieżą](assets/foto3.webp)
 
@@ -703,6 +705,10 @@ W lipcu 1994 roku Zarząd Gminy Czarne zaprosił wykonawców do składania ofer
 
 ### Sześć nazw w jednym statucie
 
+Pod koniec 1966 roku do Malinowa prowadziły dwie drogi zakładowe. Jedną utrzymywał PGR Malinowo, drugą PGR Krzemieniewo. Malinowo miało więc wtedy własne gospodarstwo państwowe. W spisie z końca 1971 roku jest już jedna droga przez Malinowo, a zarządza nią PGR Krzemieniewo. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
+
+Część lasów nad Gwdą i Czernicą jest od końca 1998 roku rezerwatem „Dolina Gwdy”. Ma 428,20 hektara i leży w gminie Czarne. Chroni rzeki z zakolami, wąwozy i bory ze starymi drzewami. Rozporządzenie zakazało wstępu poza wyznaczonymi miejscami oraz zbierania grzybów i owoców. Według nadleśnictwa część rezerwatu należy do leśnictwa Prądy. [168](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf) [169](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf)
+
 Podczas zebrania wiejskiego mogą spotkać się ludzie, którzy na pytanie o miejsce zamieszkania udzielą sześciu różnych odpowiedzi. W statucie uchwalonym w 2007 roku obok samego Krzemieniewa wyliczono Lędyczek Drugi, Malinowo, Rębno, Prądy oraz Lestnicę. Gdy w zestawieniu liczbowym pojawia się słowo „sołectwo”, warto sprawdzić, czy liczono mieszkańców wszystkich tych miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
 
 ![Krzemieniewo i pięciu sąsiadów](assets/krzem07.jpg)
@@ -920,6 +926,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1959** — Wpis kościoła i jego otoczenia do rejestru. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+**31 XII 1966** — PGR Malinowo w spisie dróg zakładowych. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
+
 **1968** — PGR zatrudnia rodziny do pracy przy bydle. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
 
 **1970** — W opisie gminy wieś ma 448 mieszkańców. [1](https://czarne.pl/solestwo-krzemieniewo.html)
@@ -947,6 +955,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **4 IX 1995** — Na rozpoczynający się rok szkolny przewidziano 172 uczniów. [86](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
 **1998** — Protest w świetlicy i reportaż z Malinowa. [66](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10) [67](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6)
+
+**21 XII 1998** — Powstaje rezerwat „Dolina Gwdy”. [168](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf)
 
 **7 I 2000** — Burmistrz wymienia dwie planowane sale gimnastyczne. [91](https://bibliotekacyfrowa.eu/Content/59837/66346.pdf#page=3)
 
@@ -1656,6 +1666,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 164. [Berliner Revolutions-Chronik: Darstellung der Berliner Bewegungen im Jahre 1848](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) · DE  
    Rozdział z 20–26 czerwca, s. 559. „Offener Protest” z powiatu człuchowskiego w sprawie trasy Ostbahn. Podpisy: „v. Rohr auf Brummensee. v. Versen auf Schönwerder. Carl Wien auf Breitenfelde. v. Zitzewitz auf Bärenwalde”. — Odczyt ze skanu · XII 2026
+
+165. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 26 V 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109969/page/n2/mode/1up) · PL  
+   Poz. 19, ogłoszenie wojewódzkiego konserwatora zabytków z 25 IV 1959 r., pkt 10: kościół w Krzemieniewie, orzeczenie nr 172 z 21 II 1959 r. — Odczyt ze skanu · XII 2026
+
+166. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi zakładowe powiatu człuchowskiego, nr 53–59. — Odczyt ze skanu · XII 2026
+
+167. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi zakładowe powiatu człuchowskiego, s. 36–37. — Odczyt ze skanu · XII 2026
+
+168. [Rozporządzenie z 21 XII 1998 r. o rezerwacie „Dolina Gwdy”](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf) · PL  
+   Dziennik Ustaw 1998, nr 161, poz. 1086. Powierzchnia, cel ochrony i zakazy. — Odczyt dokumentu · XII 2026
+
+169. [Program ochrony przyrody Nadleśnictwa Czarne Człuchowskie na lata 2012–2021](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf) · PL  
+   S. 29, rezerwat „Dolina Gwdy” w leśnictwach Czarne, Sierpowo i Prądy. S. 43, wykaz pomników przyrody, nr rejestru 194: głaz w obrębie Sokole, oddział 105a. — Odczyt dokumentu · XII 2026
 
 ## O opracowaniu
 
