@@ -739,7 +739,7 @@ Plan pokazuje też, jak zmieniała się praca. Na koniec 2005 roku zarejestrowan
 
 Strategia gminy z 2005 roku zapisała świetlicę w Krzemieniewie do kapitalnego remontu. Później centrum kultury zrealizowało tu projekt „Klub Animacji Społecznej”. Kosztował 872 500 zł, z czego 409 836 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia go razem z budową i rozbudową świetlic w innych wsiach. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
 
-W 2005 roku Krzemieniewo miało własną oczyszczalnię ścieków. Przyjmowała sto metrów sześciennych na dobę i pracowała na pełnej wydajności. W wykazie z 2016 roku już jej nie ma. Kiedy przestała działać, nie wiemy. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
+W 2005 roku Krzemieniewo miało własną oczyszczalnię ścieków. Przyjmowała sto metrów sześciennych na dobę i pracowała na pełnej wydajności. Plan odnowy wsi z 2009 roku opisuje to inaczej. Wieś była częściowo skanalizowana, a ścieki miały oczyszczać przydomowe zbiorniki. [173](https://bip.czarne.pl/dokumenty/1610) W wykazie oczyszczalni z 2016 roku Krzemieniewa już nie ma. Kiedy zakład przestał działać, nie wiemy. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
 
 ![Od 452 do 448](assets/gmina14.jpg)
 
@@ -1730,7 +1730,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
 
 173. [Plan Odnowy Miejscowości Krzemieniewo na lata 2007–2013](https://bip.czarne.pl/dokumenty/1610) · PL  
-   Uchwała nr XXX/202/09 Rady Miejskiej w Czarnem z 9 VI 2009 r. Mieszkańcy na s. 10, szkoła i sala na s. 14, bezrobotni na s. 15, świetlica na s. 17, boisko i autobusy na s. 18. — Odczyt ze skanu · XII 2026
+   Uchwała nr XXX/202/09 Rady Miejskiej w Czarnem z 9 VI 2009 r. Mieszkańcy na s. 10, szkoła i sala na s. 14, bezrobotni na s. 15, świetlica na s. 17, boisko i autobusy na s. 18, kanalizacja na s. 19. — Odczyt ze skanu · XII 2026
 
 174. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
    Arkusz GUS, stan na 31 III 2011 r. Krzemieniewo, symbol 0742523: 565 osób, w tym 285 mężczyzn i 280 kobiet. — Odczyt danych · XII 2026
