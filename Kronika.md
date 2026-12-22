@@ -40,6 +40,10 @@ Z nadwyżki gruntu, zwanej po niemiecku *Übermaß*, skorzystał Jakub Kruse. K
 
 Mowa o dziesięciu włókach, które przy pomiarze znaleziono ponad miarę. Dawnej liczby 64 dokument nie powtarza. Dalsza nadwyżka przypadłaby posiadaczowi. Ewentualnego niedoboru zakon nie wyrówna. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Krzemieniewo stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [162](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up)
+
+Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Krzemieniewa nie podaje i my ich nie znamy. [163](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
 ![Koniec dokumentu](assets/p152.jpg)
 
 Listę świadków zamykają ludzie związani z administracją zakonu. Wśród nich Sybold Lewe z Lędyczka. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -789,6 +793,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1378** — Dziesięć dodatkowych włók dla Jakuba Krusego. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1410** — Kościół w dekanacie chojnickim. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+**XV wiek** — Crommensee wśród dóbr lennych komturii człuchowskiej. [162](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up)
 
 **1570** — Rejestr poborowy wymienia 38 osiadłych łanów, młyn i tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
@@ -1637,6 +1643,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
    „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Krummensee w dekanacie czarneńskim w 1617 roku, wśród kościołów protestanckich w 1653 roku i wśród wsi szlacheckich w 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+162. [Lotar Weber, Preussen vor 500 Jahren](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up) · DE  
+   Gdańsk 1878. Komturia człuchowska, s. 368–371. Dobra lenne, s. 368, „Crommensee”. O spisie z lat 1437–1438 i jego lukach początek rozdziału 14. — Odczyt ze skanu · XII 2026
+
+163. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
