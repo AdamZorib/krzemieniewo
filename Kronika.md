@@ -184,6 +184,16 @@ Dwie następne książki pokazują większą wieś. Leksykon Huhna, w tomie z 18
 
 Wykaz z 1789 roku, s. 31. Nagłówek tabeli i wiersz wsi. W ostatniej kolumnie Dorpowski i Kleist. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
 
+### Wojsko w okolicy, 1807 i 1813
+
+W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [171](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Krzemieniewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+
+Sześć lat później Prusy powołały obronę krajową, Landwehrę. Krzemieniewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [172](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
+Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Krzemieniewa trafił do Landwehry, nie wiemy. [172](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
 ### Wieś, dwór i cegielnia
 
 W książce Jacobsona z 1868 roku zabudowania trzeba już rozdzielić według funkcji. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
@@ -828,9 +838,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1804 i 1811** — Narodziny Karla i Adolfa von Dorpowskich. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
 
-**1810** — Dorpowscy w Krzemieniewie po raz ostatni w herbarzu Ledebura. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up)
+**II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [171](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
 **1809** — Początek zakresu dat najstarszej zachowanej teczki szkolnej w Pile. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**1810** — Dorpowscy w Krzemieniewie po raz ostatni w herbarzu Ledebura. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up)
+
+**24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [172](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1822** — Krummensee w słowniku Mützella: 204 mieszkańców i pięć osób w cegielni. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up)
 
@@ -1688,6 +1702,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 170. [Danziger Zeitung, nr 8576 z 24 VI 1874 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up) · DE  
    Korespondencja z Człuchowa z 22 czerwca, lista naczelników obwodów („Amtsvorsteher”) powiatu. — Odczyt ze skanu · XII 2026
+
+171. [Theophil von Barsewisch, Geschichte des Großherzoglich Badischen Leib-Grenadier-Regiments](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up) · DE  
+   Karlsruhe 1893. S. 43–44, marsz spod Szczecina do Starogardu Gdańskiego w lutym 1807 roku. — Odczyt ze skanu · XII 2026
+
+172. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
+   Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
