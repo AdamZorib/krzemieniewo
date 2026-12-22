@@ -58,6 +58,12 @@ W 1410 roku dziekan Mikołaj zaliczał tutejszy kościół do dekanatu chojnick
 
 Z drugiej połowy XVI wieku znamy kilku tutejszych duchownych. Atlas wymienia Jerzego Mokera, Jakuba Tulichiusa pod rokiem 1586 i Johanna Bornego pod rokiem 1589. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
+O dwóch z nich mówi zachowany spis ordynacji ze Stolp, dzisiejszego Słupska. 13 lutego 1586 roku wyświęcono tam Jakuba Tulichiusa z Koszalina dla kościołów „Crummenseh et Lesen” w sąsiednich Prusach. 3 kwietnia 1589 roku Johann Borne dostał te same dwa kościoły. Lesen to według wydawcy spisu Łoża. Innych wiadomości o najdawniejszych ewangelickich czasach tych parafii wydawca nie znał. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+
+![Dwaj pastorzy dla Krzemieniewa i Łoży](assets/ordynacje86.webp)
+
+Pozycje 54 i 64 w druku z 1913 r. Nazwę wsi zapisano jako Crummenseh. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+
 W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 ### Jak stary jest kościół w kratę?
@@ -255,6 +261,8 @@ O nauczycielach z XX wieku więcej obiecuje numer 5605. W opisie są zasady n
 22 października 1888 roku mieszkanka Krummensee, w gazecie „Frau H.”, była z dwunastoletnim synem na jarmarku w Hammerstein. Pod wieczór ruszyła do domu sama. Chłopiec miał wrócić z wujem. Niedaleko za miastem została napadnięta i zamordowana. Mąż wyszedł z synem na poszukiwania o jedenastej w nocy. Nad ranem znalazł jej ciało w rowie przy szosie. Nie ustaliliśmy, czy wykryto sprawcę. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690457/page/n2/mode/1up)
 
 Pół roku później w jeziorze koło Schönwerder, dzisiejszych Skowarnek, znaleziono ciało robotnika Bösego z Krummensee. Zimą pracował w lasach bärenwaldzkich i nagle zniknął. Ślady miały wskazywać, że najpierw go zakopano, a potem wrzucono do wody. Także tu nie znamy wyniku śledztwa. Gazeta nie łączyła obu spraw. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
+
+W maju 1890 roku gazeta z Elbląga podała wyrok sądu wojskowego. Muszkieter Ferdinand Heinrich Schmidt, urodzony w Krummensee, służył w 14. pułku piechoty. Za wspólne z innymi najście domu i wojskowy bunt usunięto go z armii i skazano na pięć lat i dziesięć dni ciężkiego więzienia. O samym zajściu gazeta nic nie pisze. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
 
 ### Aleja lipowa i dziedziniec
 
@@ -748,6 +756,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1570** — Rejestr poborowy wymienia 38 osiadłych łanów, młyn i tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
+**13 II 1586** — Ordynacja Jakuba Tulichiusa dla Krzemieniewa i Łoży. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+
+**3 IV 1589** — Ordynacja Johanna Bornego dla tych samych kościołów. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+
 **1653** — Wizytacja wymienia zbór luterański. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 **1767** — Dionizy Dorpowski kupuje część A majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
@@ -785,6 +797,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 X 1888** — Zabójstwo mieszkanki Krummensee na drodze z jarmarku. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690457/page/n2/mode/1up)
 
 **1 V 1889** — W jeziorze koło Skowarnek znaleziono ciało robotnika Bösego. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
+
+**V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
 
 **XII 1892** — Tyfus w domu nauczyciela. Pocztę przeniesiono. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_288_246048/page/n2/mode/1up)
 
@@ -928,6 +942,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Bierbraun i Hoppe** — Kowale w 1906 roku
 
 **Otto, Panknin, Battige, Meissner, Kleyer, Meisher, Buchholz** — Rzemieślnicy w 1906 roku
+
+**Jakub Tulichius i Johann Borne** — Pastorzy ordynowani w Słupsku
 
 **Egidiusz Kleist i Marunda** — Opłata za uwolnienie z poddaństwa
 
@@ -1508,6 +1524,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 146. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 289 (obraz 372), hasło Krummensee. S. 614 (obraz 699), wykaz rolników: Emma Stendell i Joh. Stendell w Amalienruh. — Sprawdzono na obrazie strony · XII 2026
+
+147. [H. Freytag, Ein Stolper Ordiniertenverzeichnis von 1574–1591](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up) · DE  
+   Archiv für Reformationsgeschichte, t. 10, 1912/13, s. 368 i 369, nr 54 i 64, z objaśnieniami wydawcy. Rok 1589 na następnym obrazie, n383. — Odczyt ze skanu · XII 2026
+
+148. [Altpreußische Zeitung, Elbląg, 29 V 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up) · DE  
+   Nr 122. Wyrok na muszkietera Ferd. Heinr. Schmidta „aus Krummensee (Kr. Schlochau)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
