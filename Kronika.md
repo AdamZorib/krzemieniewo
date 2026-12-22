@@ -132,6 +132,8 @@ Przy jednym Petterze Pankeninie dopisano „Sr.”, przy drugim „Jr.”. Obu z
 
 W alfabetycznym indeksie Reubena Drefsa warto wyszukać *Crummensee* w okręgu Hammerstein, powiat Schlochau. Pod tą nazwą znajdują się 34 wpisy z oznaczeniami 18113044, 6041, 30, 5. Dwa identyczne wiersze z nazwiskiem Klutsche mają w miejscu imienia znak zapytania. Nie da się na tej podstawie policzyć rodzin. [13](https://www.odessa3.org/collections/land/wprussia/) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [97](https://www.odessa3.org/collections/land/wprussia/link/kk-x.txt)
 
+Mieszkańców policzył z odpisów tego samego katastru Georg Dabinnus. W całym Krzemieniewie było ich 160. Dorpowski miał 16 włók i mieszkał na miejscu z żoną, dwoma synami i czterema córkami. Do Kleista należało pięć włók. On mieszkał w Schönwerder, dzisiejszych Skowarnkach. [212](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
 Pod nazwą *Brunmunsie*, z tym samym okręgiem i numerem 18113044, występują 32 wpisy. 24 mają odsyłacz 6039, 115, 5, a osiem 6039, 116, 6. W obu seriach znaleźli się m.in. Jacob Kohlmeier, Martin Larrau, Michel Marun i Jacob Schulke. W obu występują także wpisy Auanten, Kopke i Ramel. Najmocniejszy argument kryje się pod literą D. W pierwszej serii jest *Dorposks, Oberst von*, w drugiej *Dorposks, Chrst*. *Oberst* to pułkownik, a taki stopień miał Dionizy Dorpowski, właściciel części Krzemieniewa. Skrót *Chrst* wygląda na źle odczytane *Obrst*, lecz to już nasz domysł. [15](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [7](https://v-kleist.com/FG/urkunden/u0621a.htm) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [19](https://www.odessa3.org/collections/land/wprussia/link/kk-l.txt) [20](https://www.odessa3.org/collections/land/wprussia/link/kk-m.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [14](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt) [18](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) [22](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
 Pozostałe pary warto czytać na głos. Peter Dumcke i Peter Dumske. Johan Hinte i Johan Kinte. Lorentz Semcro i Larentz Simero. Peter Warncke i Peter Warnske. W jednym szeregu widzimy nazwisko Michel z imieniem Andreas, w drugim nazwisko Andreas z imieniem Michel. Na końcu alfabetu Johan Zihm odpowiada Johanowi Zihnowi. [97](https://www.odessa3.org/collections/land/wprussia/link/kk-x.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [24](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt) [25](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [20](https://www.odessa3.org/collections/land/wprussia/link/kk-m.txt) [14](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt)
@@ -1104,6 +1106,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1772 | 160 | Obie części wsi z dworami. Policzone z odpisów katastru. [212](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
 | 1822 | 209 | Rok wydania. Majątek główny 204, cegielnia 5. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) Atlas podaje te 204 osoby pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
 | 1846 | 280 | Rok wydania leksykonu Huhna. Majątek z cegielnią, 45 domów. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) |
 | 1858 | 463 | Rok wydania książki adresowej. Dobra, wieś i cegielnia razem. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
@@ -1923,6 +1926,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 211. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 17 z 25 IV 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=175) · DE  
    S. 155, obwieszczenie poczty z 21 IV 1900 r. — Odczyt ze skanu · XII 2026
+
+212. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, poz. 468: „Krummensee”, D. v. Dorpowski 16 włók, F. v. Kleist 5 włók, razem 160 mieszkańców. S. 25 i 45: rodziny właścicieli. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
