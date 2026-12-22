@@ -180,9 +180,9 @@ Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy n
 
 W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski, nie wiemy. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
 
-W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano ponad 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
+W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano około 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
 
-Dzierżawca się znalazł. W czerwcu 1834 roku Hackbart, dzierżawca majątku, wyprzedawał w Crummensee woły, krowy, świnie i sprzęty. Bydło miało iść pod młotek 19 czerwca, reszta dzień później. Ogłoszenie podpisał sędzia dworski von Hellermann w Szczecinku. Kto był wtedy właścicielem, nie napisał. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
+W czerwcu 1834 roku majątek miał już dzierżawcę. Był nim Hackbart, który wyprzedawał w Crummensee woły, krowy, świnie i sprzęty. Bydło miało iść pod młotek 19 czerwca, reszta dzień później. Ogłoszenie podpisał sędzia dworski von Hellermann w Szczecinku. Kto był wtedy właścicielem, nie napisał. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
 
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -864,7 +864,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1822** — Krummensee w słowniku Mützella: 204 mieszkańców i pięć osób w cegielni. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up)
 
-**25 X 1823** — Hrabia von Hertzberg szuka dzierżawcy majątku. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
+**23 X 1823** — Hrabia von Hertzberg szuka dzierżawcy majątku. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
 
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
@@ -1763,7 +1763,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2 dodatku, obraz 58. Podpis: „v. Dorpowski, Major u. Gutsbesitzer”. Rok wcześniej, 1 marca 1829 r., v. Dorpowski szukał tu gorzelnika: rocznik 1829, [obraz 153](https://www.digitale-sammlungen.de/de/view/bsb10795740?page=153). — Odczyt ze skanu · XII 2026
 
 180. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1834, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256) · DE  
-   S. 4 dodatku, obraz 256. Ogłoszenie sądu patrymonialnego Crummensee z 1 czerwca 1834 r. — Odczyt ze skanu · XII 2026
+   S. 4 dodatku, obraz 256. Ogłoszenie sądu patrymonialnego Crummensee z 1 czerwca 1834 r. Powiatu nie podaje. Na nasze Krzemieniewo wskazują podpis w Szczecinku i pisownia nazwy, taka sama jak u Dorpowskiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
