@@ -144,9 +144,21 @@ Prowadził ją Patrimonialgericht Crummensee, czyli sąd związany z miejscowym
 
 Sprzedaż prowadził sąd patrymonialny w Crummensee. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
 
+### Dwa stare spisy, 1789 i 1822
+
+W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Crummensee* to w nim szlachecka wieś z dwoma folwarkami i luterańskim kościołem. Ma 30 dymów, czyli domów z paleniskiem. Kościół był filią parafii w Breitenfelde, dzisiejszym Sierpowie. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
+
+Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Którego Kleista miał na myśli Goldbeck, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
+
+Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+![Crummensee u Goldbecka](assets/gold31.webp)
+
+Wykaz z 1789 roku, s. 31. Nagłówek tabeli i wiersz wsi. W ostatniej kolumnie Dorpowski i Kleist. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
+
 ### Wieś, dwór i cegielnia
 
-W 1789 roku Goldbeck odnotował tu 30 dymów. W 1818 roku w majątku głównym zapisano 37 dymów i 204 osoby. Dym oznaczał dom z paleniskiem. W książce Jacobsona z 1868 roku zabudowania trzeba już rozdzielić według funkcji. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+W książce Jacobsona z 1868 roku zabudowania trzeba już rozdzielić według funkcji. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
 ![Pola i zabudowania](assets/jacob220.jpg)
 
@@ -766,9 +778,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Pruski kataster. Dwie serie nazwisk do porównania. [13](https://www.odessa3.org/collections/land/wprussia/)
 
+**1789** — Crummensee u Goldbecka: 30 dymów, właściciele Dorpowski i Kleist. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
+
 **1804 i 1811** — Narodziny Karla i Adolfa von Dorpowskich. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
 
 **1809** — Początek zakresu dat najstarszej zachowanej teczki szkolnej w Pile. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**1822** — Krummensee w słowniku Mützella: 204 mieszkańców i pięć osób w cegielni. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up)
 
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
@@ -914,7 +930,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1818 | 204 | Majątek główny. Liczba dymów wynosiła 37. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
+| 1822 | 209 | Rok wydania. Majątek główny 204, cegielnia 5. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) Atlas podaje te 204 osoby pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
 | 1868 | 489 | Rok wydania. Wieś z majątkiem 414, cegielnia 3, Amalienruh 72. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) |
 | 1885 | 541 | Gmina 279, obszar dworski 262. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 531 | Gmina 262, obszar dworski 269. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
@@ -1530,6 +1546,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [Altpreußische Zeitung, Elbląg, 29 V 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up) · DE  
    Nr 122. Wyrok na muszkietera Ferd. Heinr. Schmidta „aus Krummensee (Kr. Schlochau)”. — Odczyt ze skanu · XII 2026
+
+149. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n180/mode/1up) · DE  
+   Marienwerder 1789. Wykaz miejscowości, s. 31, wiersz Crummensee. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 8, kościoły filialne. — Odczyt ze skanu · XII 2026
+
+150. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 3](https://archive.org/details/10000947bsb/page/n28/mode/1up) · DE  
+   Halle 1822, s. 26, poz. 5606 i 5607. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
