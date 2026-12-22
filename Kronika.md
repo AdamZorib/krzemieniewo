@@ -759,7 +759,7 @@ Załącznik nr 5 do uchwały z 21 listopada 2007 r. Początek statutu w prawej
 
 W 2025 roku centrum kultury ogłosiło zapytanie o prace przy świetlicy. W grudniu tego roku w Krzemieniewie było zameldowanych 448 osób. Tyle samo mieszkańców podano dla 1970 roku. Jedna liczba dotyczy meldunków, przy drugiej gmina nie podaje sposobu liczenia. [74](https://cckczarne.pl/zapytanie-ofertowe-modernizacja-terenu-utwardzonego-przy-swietlicy-wiejskiej-w-krzemieniewie%2C758%2Cpl) [73](https://bip.czarne.pl/pobierz/13669#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
-Między tymi datami wieś była większa. Plan odnowy z czerwca 2009 roku podaje 574 mieszkańców na koniec 2008 roku. Spis powszechny z marca 2011 roku wykazał 565. [173](https://bip.czarne.pl/dokumenty/1610) [174](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+Między tymi datami wieś była większa. Plan odnowy z czerwca 2009 roku podaje 574 mieszkańców na koniec 2008 roku. Spis powszechny z marca 2011 roku wykazał 565. [173](https://bip.czarne.pl/dokumenty/1610) [174](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) W spisie z 1988 roku policzono 534 osoby, w 2002 roku 575, a w 2021 roku 482. [194](https://bdl.stat.gov.pl/bdl/start)
 
 Plan pokazuje też, jak zmieniała się praca. Na koniec 2005 roku zarejestrowanych było 88 bezrobotnych z Krzemieniewa, trzy lata później 47. Do szkoły chodziło 89 dzieci. Świetlica była za mała, w bardzo złym stanie i bez toalet. Przy boisku nie było ławek ani szatni. Autobus PKS jechał dwa razy dziennie z Człuchowa do Czarnego i raz z powrotem. [173](https://bip.czarne.pl/dokumenty/1610)
 
@@ -1090,6 +1090,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 427 | Gmina Krummensee według Rademachera. [42](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 428 | Ten sam wykaz gmin. [42](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 448 | Mieszkańcy według gminy Czarne. [1](https://czarne.pl/solestwo-krzemieniewo.html) |
+| 1988 | 534 | Spis powszechny. W banku danych GUS pod rokiem 1998. [194](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 575 | Spis powszechny. [194](https://bdl.stat.gov.pl/bdl/start) |
+| 2011 | 565 | Spis powszechny, stan na 31 marca. [174](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
+| 2021 | 482 | Spis powszechny. [194](https://bdl.stat.gov.pl/bdl/start) |
 | 2024 | 452 | Zameldowani na koniec roku, bez Malinowa. [115](https://bip.czarne.pl/pobierz/12746) |
 | 2025 | 448 | Zameldowani na koniec roku. W osobnym wierszu Malinowo, 15 osób. [73](https://bip.czarne.pl/pobierz/13669#page=14) |
 
@@ -1837,6 +1841,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 193. [Königlich privilegirte Berlinische Zeitung („Vossische Zeitung”), nr 117 z 21 maja 1848 r.](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998) · DE  
    Dodatek (obraz 998), prawa kolumna, poz. 112. Wykaz darów komisji lazaretu wojskowego, datowany 18 maja: „von Rohr auf Crummensee gesammelt”. Obok „von Zitzewitz auf Baerenwalde in Westpreußen”. — Odczyt ze skanu · XII 2026
+
+194. [Główny Urząd Statystyczny, Bank Danych Lokalnych, ludność miejscowości w spisach z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Krzemieniewo, identyfikator 0742523: 534 osoby w 1988 r., 575 w 2002 r. i 482 w 2021 r. Tematy P2883, P2867 i P4182. Bank podaje pierwszą liczbę pod rokiem 1998, ale temat nosi tytuł „Ludność wg faktycznego miejsca zamieszkania i płci (dane NSP - 1988)”. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
