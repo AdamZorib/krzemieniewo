@@ -12,6 +12,8 @@ W listopadzie 1354 roku wielki mistrz krzyżacki nadał w Krzemieniewie 64 wł
 
 Gminny wykaz stanowisk archeologicznych wymienia w obrębie Krzemieniewa ślady osadnictwa pradziejowego, kultury wielbarskiej i wczesnego średniowiecza. Przy numerze 27-28/A13 widnieje wczesnośredniowieczna osada. Sam wykaz nie dowodzi ciągłości zabudowy w miejscu późniejszej wsi. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+O starszych grobach wiedziano tu już w XIX wieku. Właściciel dóbr Stendell podarował towarzystwu historycznemu w Kwidzynie małe popielnice z uszkami, znalezione w Krummensee. Katalog wydrukowano w 1881 roku. Miejsca, daty odkrycia ani wieku naczyń nie podano. [209](https://www.digitale-sammlungen.de/de/view/bsb11575735?page=215)
+
 ![Zanim pojawiła się nazwa](assets/plan52.jpg)
 
 Pozycje od 114. W rubrykach obok miejscowości podano rodzaj i chronologię znaleziska. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
@@ -1908,6 +1910,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 208. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886 r., s. 90](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) · DE  
    Personal-Chronik, poz. 14: Heinrich Louis Paul Müller, dotąd „Pfarrverweser”, pastorem kościołów w Landeck, Breitenfelde, Crummensee i Wusters. — Odczyt ze skanu · XII 2026
+
+209. [Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, z. 4, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575735?page=215) · DE  
+   Katalog zabytków, nr 8: „Kleine Aschenurnen mit Henkel. Krummensee, Kr. Schlochau”, dar Stendella. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
