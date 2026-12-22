@@ -156,17 +156,17 @@ Gazeta z Poznania podaje dzień i miejsce urodzenia oraz przebieg służby. [9
 
 Latem 1846 roku wystawiono na przymusową sprzedaż gospodarstwo małżeństwa Johanna Jacoba Weinkego, zapisane pod numerem 1 w księdze hipotecznej wsi. Wyceniono je na 1431 talarów. Licytację wyznaczono na 24 września o dziesiątej rano w Crummensee. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
 
-Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
-
 Prowadził ją Patrimonialgericht Crummensee, czyli sąd związany z miejscowym majątkiem. Ogłoszenie datowano w Neustettin, dzisiejszym Szczecinku, zapewne więc tam urzędował sędzia. Powodu sprzedaży ani nazwiska nabywcy nie znamy. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n489/mode/1up)
 
-Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
+Ogłoszenie wydał sąd patrymonialny, czyli sąd właściciela dóbr. Sędzią w Crummensee był w 1845 roku asesor Zweigert. Mieszkał w Szczecinku. [156](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
+
+Kto był wtedy właścicielem dóbr? W 1848 roku był nim pan von Rohr. Wiosną lub na początku lata podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. W druku jest „Brummensee”, ale obok stoją Schönwerder, Breitenfelde i Bärenwalde, więc chodzi najpewniej o Krummensee. Imienia von Rohra nie podano. [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) W maju tego roku berlińska gazeta ogłosiła, że von Rohr z Crummensee zebrał 11 talarów dla żołnierzy ciężko rannych w marcowych walkach w Berlinie. Pięć dał sam, a pięć von Zitzewitz z Bärenwalde. [193](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998)
 
 Kilka lat później dobra miała już kobieta. Wykaz dóbr rycerskich Prus, wydany w 1857 roku, podaje przy Crummensee „Frau Werth”. Imienia nie ma. Autor zaznaczył, że nazwiska zebrał według stanu z początku 1856 roku, a dla dużej części dóbr uzupełnił późniejsze zmiany właścicieli. Pani Werth była więc właścicielką między von Rohrem a Stendelem, którego książka adresowa zapisała w 1858 roku. Czy kupiła dobra, czy je odziedziczyła, wykaz nie mówi. [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 Jest jeszcze jedno nazwisko. W 1857 roku dziennik urzędowy podał, że właściciel dóbr Grätzel wyprowadził się z Crummensee. Pełnił tu obowiązki oskarżyciela policyjnego dla obszaru dworskiego. Przejął je urzędnik Kossack z Debrzna. Czy Grätzel miał dobra przed panią Werth, czy po niej, nie wiemy. [182](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=205)
 
-Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i Crummensee. Budżety państwa na 1871 i 1872 rok wymieniają ten drenaż wśród robót w toku. Na oba te lata i na 1873 rok zapisano po 5000 talarów. Ile z tego przypadło na Krzemieniewo i czy roboty ukończono, nie wiemy. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [187](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
+Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i Crummensee. Budżety państwa na 1871 i 1872 rok wymieniają ten drenaż wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono, ile przypadło na Krzemieniewo i czy roboty ukończono, nie wiemy. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [187](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 W czerwcu 1874 roku właścicielem był już Stendell. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
@@ -914,7 +914,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
-**1871–1873** — Państwo daje pieniądze na drenaż dóbr Breitenfelde i Crummensee. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
+**1871–1873** — Drenaż dóbr Breitenfelde i Crummensee w planach budżetu państwa. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 **1873–1875** — Remont wnętrza i pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -1815,13 +1815,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 296 (obraz 338), kronika personalna. — Odczyt ze skanu · XII 2026
 
 186. [Budżet państwa pruskiego na 1871 rok, aneks 3, dodatek D](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) · DE  
-   S. 28, poz. 26: drenaż dóbr Breitenfelde i Crummensee w dziale prac będących w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+   S. 28, poz. 26: drenaż dóbr Breitenfelde i Crummensee w dziale prac będących w wykonaniu. 5000 talarów pożyczki, o którą wystąpiono. — Odczyt ze skanu · XII 2026
 
 187. [Budżet państwa pruskiego na 1872 rok, wykaz melioracji](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) · DE  
-   S. 32, poz. 33: ten sam drenaż w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+   S. 32, poz. 33: ten sam drenaż w wykonaniu. 5000 talarów, o które wystąpiono. — Odczyt ze skanu · XII 2026
 
 188. [Plan wydatków na większe melioracje w 1873 roku](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692) · DE  
-   Dodatek E.2, s. 64: „Drainage der Güter Breitenfelde-Krummensee, Kreis Schlochau”, 5000 talarów. — Odczyt ze skanu · XII 2026
+   Dodatek E.2, s. 64: „Drainage der Güter Breitenfelde-Krummensee, Kreis Schlochau”. 5000 talarów w planie pożyczek i dopłat. — Odczyt ze skanu · XII 2026
 
 189. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1874, dodatek nadzwyczajny](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
    S. 2 (obraz 402), okręg stanu cywilnego nr 8, Krummensee. — Odczyt ze skanu · XII 2026
@@ -1832,8 +1832,11 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 191. [Dziennik Urzędowy WRN w Koszalinie, nr 7 z 14 VII 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up) · PL  
    Poz. 19, s. 37–38. Granice obwodów łowieckich nr 120, 121 i 124. — Odczyt ze skanu · XII 2026
 
-192. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up) · PL  
-   S. 57, sieć Domisław: PGR Krzemieniewo, numer 1, i sołtys, numer 6. — Odczyt ze skanu · XII 2026
+192. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up) · PL  
+   S. 57, sieć Domisław: PGR Krzemieniewo, numer 1, i sołtys, numer 6. — Odczyt ze skanu · XII 2026
+
+193. [Königlich privilegirte Berlinische Zeitung („Vossische Zeitung”), nr 117 z 21 maja 1848 r.](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998) · DE  
+   Dodatek (obraz 998), prawa kolumna, poz. 112. Wykaz darów komisji lazaretu wojskowego, datowany 18 maja: „von Rohr auf Crummensee gesammelt”. Obok „von Zitzewitz auf Baerenwalde in Westpreußen”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
