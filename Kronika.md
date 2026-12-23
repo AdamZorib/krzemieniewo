@@ -118,6 +118,8 @@ W XVIII wieku Krzemieniewo miało naraz dwóch właścicieli, Dorpowskiego i Kle
 
 Kim był Dorpowski? Pruska lista właścicieli z 1774 roku zapisuje go jako Dionysa, lat 41, dawnego polskiego pułkownika. Mieszkał w Krzemieniewie. Rok później miał synów Karla Friedricha, lat 7, i Franza, lat 3. Młodszy to najpewniej późniejszy Franz Sigismund, ojciec dwóch generałów. Brat pułkownika, także Franz, dawny polski major, mieszkał w Dolgen na Pomorzu. Żona Dionizego nazywała się Anna Rosina z domu von Jagwitz. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
 
+Po pierwszym rozbiorze szlachta musiała złożyć hołd królowi pruskiemu. Uroczystość odbyła się 27 września 1772 roku w Malborku. Pułkownik Dionizy Dorpowski nie pojechał. Upoważnił [Franza Ewalda von Manteuffel z Olszanowa](https://adamzorib.github.io/olszanowo/#hold). Tak samo zrobili major Ludwig Heinrich Dorpowski i dwaj kapitanowie von Kleist, Franz i Friedrich. Kleistowie mieli wtedy drugą część Krzemieniewa. Czy to ci sami, lista nie mówi. [231](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
+
 ![Kleist i Dorpowski na liście z 1774 roku](assets/bar359.webp)
 
 Wydanie Maxa Bära, s. 15, poz. 358 i 359. Liczby w nawiasach to wiek, G oznacza dobra, Wg miejsce zamieszkania, S syna, Br brata. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
@@ -335,6 +337,14 @@ Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/
 ![19 domów i 49 gospodarstw](assets/s172.jpg)
 
 125 mężczyzn i 137 kobiet. Wśród nich 259 ewangelików i troje katolików. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Z dworu do buraków
+
+Część mieszkańców powiatu spędzała lato setki kilometrów od domu. Jeździli do Saksonii i okolic, do pracy przy burakach cukrowych. Po niemiecku nazywano to Sachsengängerei, po polsku „na saksy”. W 1888 roku wyjechało tak z powiatu człuchowskiego 2249 osób. Książka Karla Kaergera z 1890 roku podaje liczby dla poszczególnych miejscowości. Z gminy Krzemieniewo, w której mieszkało 279 osób, wyjeżdżała jedna. Z majątku, przy 262 mieszkańcach, aż osiem. [229](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+Wyjazdy zaczynały się 1 kwietnia. Grupa zbierała się na stacji kolejowej. Na wspólnie wynajętych wozach drabiniastych jechały ciężkie drewniane skrzynie i grube pierzyny dziewcząt, a obok nich lżejsze kosze i kufry mężczyzn. Podróżowano wagonami czwartej klasy, przez Berlin. Na miejscu czekał dom noclegowy, który nazywano koszarami. W tym, który Kaerger opisał dokładnie, było żelazne łóżko z siennikiem i wełniany koc. [230](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=52)
+
+Pracowano od piątej rano do siódmej wieczorem, z dwiema godzinami przerw. Przez 34 tygodnie dziewczyna mogła zarobić około 397 marek, a mężczyzna około 541. Do domu przywożono zwykle 150 marek oszczędności. Dziewczęta oszczędzały więcej niż mężczyźni, choć zarabiały mniej. Kto z Krzemieniewa wyjeżdżał, nie wiemy, bo tabela podaje same liczby. [230](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=52)
 
 ### Szkoła Alberta Steinhausa
 
@@ -928,6 +938,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Pruski kataster. Dwie serie nazwisk do porównania. [13](https://www.odessa3.org/collections/land/wprussia/)
 
+**27 IX 1772** — Hołd królowi pruskiemu w Malborku. Dionizego Dorpowskiego zastępuje właściciel Olszanowa. [231](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
+
 **1774** — Na pruskiej liście właścicieli: Dionizy Dorpowski, lat 41, i dzieci zmarłego kapitana von Kleista. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
 
 **1789** — Crummensee u Goldbecka: 30 dymów, właściciele Dorpowski i Kleist. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
@@ -1007,6 +1019,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1889** — W jeziorze koło Skowarnek znaleziono ciało robotnika Bösego. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
 
 **V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
+
+**1890** — Książka o robotnikach sezonowych: z majątku Krzemieniewo osiem osób wyjeżdża „na saksy”, z gminy jedna. [229](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **VI 1891** — Handlarz Beer Freundlich kupuje na licytacji 440 mórg w Breitenfelder Remmen. [159](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
 
@@ -2027,6 +2041,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 228. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167) · DE  
    3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Krummensee to numery 8, 9 i 22 na liście. — Odczyt ze skanu · XII 2026
+
+229. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Gmina Krummensee: 279 mieszkańców, 1 wyjeżdżający. Dobra: 262 mieszkańców, 8 wyjeżdżających. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+230. [Karl Kaerger, Die Sachsengängerei, opis podróży i pracy](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=52) · DE  
+   Berlin (Parey) 1890. W druku: podróż s. 40, godziny pracy s. 41, noclegi s. 51, zarobki i oszczędności s. 59. — Odczyt ze skanu · XII 2026
+
+231. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
+   Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Mocodawcy Franza Ewalda von Manteuffel: „Dorpowski, Ludw. Heinrich, Major”, „Dorpowski, Dionisius, Oberst” oraz kapitanowie Franz i Friedrich von Kleist. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
