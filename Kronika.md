@@ -72,7 +72,7 @@ O dwóch z nich mówi zachowany spis ordynacji ze Stolp, dzisiejszego Słupska. 
 
 Pozycje 54 i 64 w druku z 1913 r. Nazwę wsi zapisano jako Crummenseh. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
-W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Ksiądz Paweł Panske wymienił w 1925 roku Kromżę, czyli Krzemieniewo, wśród zborów założonych „na świeżym korzeniu”, a więc bez starszego kościoła katolickiego. Dowodów dla tej wsi nie podał. [234](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Ksiądz Paweł Panske wymienił w 1925 roku Kromżę, czyli Krzemieniewo, wśród zborów założonych „na świeżym korzeniu”, a więc bez starszego kościoła katolickiego. Dowodów dla tej wsi nie podał, a kłóci się to ze spisem z 1410 roku, w którym kościół już jest. Ksiądz Stanisław Kujot napisał o tym w 1903 roku. [235](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) [234](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 W 1578 roku Krzemieniewo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [222](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Krummensee do katolickiego dekanatu w Czarnem. W 1653 roku wizytator nie zostawił o nim osobnego opisu. Wpisał go tylko na wspólną listę kościołów protestanckich, razem z Raciniewem, Olszanowem i Gockowem. Zbór „w Krumse” uznał za istniejący nieprawnie. [232](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) W rejestrze podatkowym z 1682 roku Krummensee jest wsią szlachecką. Zestawił to w 1938 roku Ernst Bahr. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
@@ -2063,6 +2063,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 234. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
    1925, s. 22–23. Autor nie podaje dowodów dla poszczególnych wsi. — Odczyt ze skanu · XII 2026
+
+235. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
+   1903, s. 297 i 314. Kościół w Krummensee w 1410 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
