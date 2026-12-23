@@ -102,6 +102,8 @@ Osobno chłopi odrabiali pańszczyznę, czyli pracę na polach dworu. W tygodni
 
 W rejestrze poborowym z 1570 roku wieś nazywa się Krommesehe. Szlachcic Jan Kleist, po łacinie Joannes, zapłacił podatek od 38 osiadłych łanów, dwóch zagrodników, czyli chłopów z małym kawałkiem ziemi, jednego rzemieślnika i młyna o jednym kole. Od łanu płacono 20 groszy, od młyńskiego koła 24. Rejestr wymienia też kościół i cztery łany, z których dwa stały puste. Najpewniej były to grunty kościelne. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
+Sześćdziesiąt lat wcześniej, około 1510 roku, wieś płaciła dziesięcinę arcybiskupowi gnieźnieńskiemu. Zapisano ją jako Kromszie. Płaciła od osiemnastu łanów, po sześć groszy od każdego, razem 108 groszy. [264](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) To najstarszy znany nam zapis nazwy w polskim brzmieniu. Później spotkamy jeszcze Krumzę i Kromżę.
+
 Był tu również młyn, „w którym tnie się drewno”, czyli tartak. Nikt w nim nie mieszkał, a należało do niego pół łanu. Zaraz po nim zapisano Łukasza i Gerharda Manteufflów, którzy wpłacili 6 groszy. Może płacili właśnie za tartak, ale rejestr nie mówi tego wprost. Cała wieś dała 26 florenów i 20 groszy. Rachunek się zgadza, jeśli liczyć 30 groszy na floren. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 Ten Jan jest zapewne J. Kleistem z opracowania Zybajły. Rejestr podaje jednak 38 łanów, a nie 40 włók. Skąd różnica, nie wiemy. Nie wiemy też, gdzie stały młyn i tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
@@ -323,6 +325,8 @@ Agencję prowadził nauczyciel. W grudniu 1892 roku donoszono, że w jego rodz
 1 grudnia 1885 roku spisano oddzielnie gminę wiejską i obszar dworski, czyli majątek. W pierwszej jednostce mieszkało 279 osób, w drugiej 262. Razem 541 osób w 106 gospodarstwach domowych. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Pięć lat później proporcje się odwróciły. We wsi były 262 osoby, a przy dworze 269. Katolików zapisano trzydziestu, z tego czternastu przy dworze. W 1885 roku było ich tam troje. We wsi mieszkało jeszcze dziewięcioro Żydów. [233](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+W 1895 roku proporcje odwróciły się jeszcze raz. We wsi spisano 283 osoby, przy dworze 250. Prawie dwie trzecie ludzi z obszaru dworskiego mieszkało poza dworem. Na folwarku Amalienruh było ich 98, na folwarku Grünhoff 66. Żydów we wsi przybyło do trzynastu. [263](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 ![Gmina wiejska, numer 46](assets/spis160.jpg)
 
@@ -990,6 +994,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XV wiek** — Crommensee wśród dóbr lennych komturii człuchowskiej. [162](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up)
 
+**1510–1511** — „Kromszie” płaci arcybiskupowi dziesięcinę od osiemnastu łanów. [264](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 **1570** — Rejestr poborowy wymienia 38 osiadłych łanów, młyn i tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 **13 II 1586** — Ordynacja Jakuba Tulichiusa dla Krzemieniewa i Łoży. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
@@ -1103,6 +1109,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 VIII 1891** — Nauczyciel Steinhaus przemawia na konferencji w Debrznie. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2/mode/2up)
 
 **XII 1892** — Tyfus w domu nauczyciela. Pocztę przeniesiono. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_288_246048/page/n2/mode/1up)
+
+**2 XII 1895** — Spis: 283 osoby we wsi i 250 w obszarze dworskim. [263](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **16 VI 1897** — Umiera Wilhelm Stendell. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up)
 
@@ -1283,6 +1291,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1868 | 489 | Rok wydania. Wieś z majątkiem 414, cegielnia 3, Amalienruh 72. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) |
 | 1885 | 541 | Gmina 279, obszar dworski 262. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 531 | Gmina 262, obszar dworski 269. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
+| 1895 | 533 | Gmina 283, obszar dworski 250. [263](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 403 | Gmina 255, obszar dworski 148. Dane z omówienia leksykonu gmin. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
 | 1910 | 414 | Gmina 261, obszar dworski 153. Bez Amalienruh, gdzie mieszkało 113 osób. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 464 | W przeliczeniu na podział z 1930 r., z Malinowem. [40](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
@@ -2249,6 +2258,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 262. [„Konitzer Tageblatt”, Przegląd ogierów](https://bibliotekacyfrowa.eu/Content/84438/90235.pdf#page=3) · DE  
    22 XI 1887, nr 273, s. 3. Wyniki przeglądu ogierów w powiecie. — Odczyt ze skanu · XII 2026
+
+263. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 46 na s. 158–159, obszar dworski nr 113 na s. 160–161 i przypis. — Odczyt ze skanu · XII 2026
+
+264. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
+   Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Krummsee (Kromszie), 18 łanów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
