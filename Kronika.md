@@ -406,6 +406,8 @@ Ta sama książka wymienia w wykazie rolników Emmę Stendell w dobrach Krumme
 
 Budynek szkolny datuje się na rok 1900. O samej szkole można opowiedzieć znacznie dłuższą historię. W archiwum w Pile zachowało się pięć teczek. Najwcześniejsza zaczyna się w 1809 roku, ostatnia sięga roku 1943. Daty graniczne akt nie wyznaczają początku ani końca nauki we wsi. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Crummensee”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [216](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+
 ### Gmina i majątek w 1910 roku
 
 1 grudnia spisano 261 osób w gminie i 153 na obszarze dworskim. Razem 414. Osobno policzono 113 mieszkańców Amalienruh. Z nimi było 527 osób. Liczba 414 wystąpiła też w książce z 1868 roku, ale granice i sposób wydzielania przysiółków wymagają każdorazowego sprawdzenia. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
@@ -919,6 +921,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1822** — Krummensee w słowniku Mützella: 204 mieszkańców i pięć osób w cegielni. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up)
 
 **23 X 1823** — Hrabia von Hertzberg szuka dzierżawcy majątku. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696)
+
+**1823** — Wiejska szkoła zamawia drukowaną kronikę Prus. [216](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **1828** — Uwłaszczenie według Wiktora Zybajły. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
@@ -1950,6 +1954,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 215. [Königlich preussische Ordensliste, dodatek za rok 1897/98](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171) · DE  
    „Mallonn, emerit. Schullehrer zu Krummensee, Kr. Schlochau”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+216. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII, lista zamawiających: „Die Dorfschule zu Crummensee”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
