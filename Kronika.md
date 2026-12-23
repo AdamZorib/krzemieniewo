@@ -100,7 +100,7 @@ W drugiej połowie XVI wieku J. Kleist posiadał tu 40 włók. Późniejszy wł
 
 Osobno chłopi odrabiali pańszczyznę, czyli pracę na polach dworu. W tygodniu wypadał dzień pracy konnej i pięć dni ręcznej. W żniwa angażowano również rodzinę. Zybajło pisze o dwóch pomocnikach, gmina o dwóch osobach razem. Zybajło i gmina podają po trzy talary od gospodarza, artykuł w „Kawalierze” dwa. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
 
-W rejestrze poborowym z 1570 roku wieś nazywa się Krommesehe. Szlachcic Jan Kleist, po łacinie Joannes, zapłacił podatek od 38 osiadłych łanów, dwóch zagrodników, jednego rzemieślnika i młyna o jednym kole. Od łanu płacono 20 groszy, od młyńskiego koła 24. Rejestr wymienia też kościół i cztery łany, z których dwa stały puste. Najpewniej były to grunty kościelne. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+W rejestrze poborowym z 1570 roku wieś nazywa się Krommesehe. Szlachcic Jan Kleist, po łacinie Joannes, zapłacił podatek od 38 osiadłych łanów, dwóch zagrodników, czyli chłopów z małym kawałkiem ziemi, jednego rzemieślnika i młyna o jednym kole. Od łanu płacono 20 groszy, od młyńskiego koła 24. Rejestr wymienia też kościół i cztery łany, z których dwa stały puste. Najpewniej były to grunty kościelne. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 Był tu również młyn, „w którym tnie się drewno”, czyli tartak. Nikt w nim nie mieszkał, a należało do niego pół łanu. Zaraz po nim zapisano Łukasza i Gerharda Manteufflów, którzy wpłacili 6 groszy. Może płacili właśnie za tartak, ale rejestr nie mówi tego wprost. Cała wieś dała 26 florenów i 20 groszy. Rachunek się zgadza, jeśli liczyć 30 groszy na floren. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
@@ -146,7 +146,7 @@ Zbieżność jest na tyle duża, że najpewniej chodzi o dwa opracowania danych
 
 ### Dwóch braci w pruskich mundurach
 
-Dionizy Dorpowski, dawny polski pułkownik, pełnił później urząd landrata chojnickiego. Zmarł 28 marca 1806 roku w Krzemieniewie. Miejscowe opracowania różnią się w sprawie wprowadzenia czynszu w zamian za pracę. Gmina przypisuje to Dionizemu, Zybajło majorowi Zygmuntowi. Artykuł w „Kawalierze” wskazuje dokładniej na Franciszka Zygmunta. Zybajło odnotował też uwłaszczenie w 1828 roku i dalsze ciężary gospodarzy. [10](https://de.wikipedia.org/wiki/Dionysius_von_Dorpowski) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+Dionizy Dorpowski, dawny polski pułkownik, pełnił później urząd landrata, czyli starosty, w powiecie chojnickim. Zmarł 28 marca 1806 roku w Krzemieniewie. Miejscowe opracowania różnią się w sprawie wprowadzenia czynszu w zamian za pracę. Gmina przypisuje to Dionizemu, Zybajło majorowi Zygmuntowi. Artykuł w „Kawalierze” wskazuje dokładniej na Franciszka Zygmunta. Zybajło odnotował też uwłaszczenie, czyli nadanie chłopom ziemi na własność, w 1828 roku i dalsze ciężary gospodarzy. [10](https://de.wikipedia.org/wiki/Dionysius_von_Dorpowski) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
 Niecałe cztery miesiące przed śmiercią Dionizego, 7 grudnia 1805 roku o pierwszej w nocy, uciekł z Krzemieniewa myśliwy Friedrich Lütcke. Służył tu od wiosny. Pan von Dorpowsky zarzucił mu kradzieże i ogłosił list gończy. Opisał jasne włosy splecione w mały warkocz, nowy zielony surdut z białymi metalowymi guzikami i czarny trójgraniasty kapelusz. Podpisał się jako dziedzic, bez imienia, więc nie wiemy, czy był to Dionizy. [203](https://www.digitale-sammlungen.de/de/view/bsb10688010?page=28)
 
@@ -186,7 +186,7 @@ Jest jeszcze jedno nazwisko. W 1857 roku dziennik urzędowy podał, że właśc
 
 Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i Crummensee. Budżety państwa na 1871 i 1872 rok wymieniają ten drenaż wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono, ile przypadło na Krzemieniewo i czy roboty ukończono, nie wiemy. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [187](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
-W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie powiatowej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) Mniej więcej w tym samym czasie zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. W 1901 roku okręgiem Krummensee kierowali ludzie z sąsiednich wsi. Naczelnikiem mianowano Retzlaffa z Sokola, a zastępcą Klamrotha z Domisławia. [219](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
+W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie nadzorczej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) Mniej więcej w tym samym czasie zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. W 1901 roku okręgiem Krummensee kierowali ludzie z sąsiednich wsi. Naczelnikiem mianowano Retzlaffa z Sokola, a zastępcą Klamrotha z Domisławia. [219](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
 Jesienią 1874 roku ogłoszono podział powiatu na okręgi stanu cywilnego. W nich miano zapisywać urodzenia, śluby i zgony. Okręg numer 8 nazwano Krummensee, ale urzędnikiem został baron von Ledebur z Breitenfelde. Należały do niego też Domslaff, Schönwerder i Eggebrechtsmühle. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -224,7 +224,7 @@ W Krzemieniewie zmarł jeden z oficerów z tamtych lat, Wilhelm Splittgerber.
 
 W 1820 roku dzierżawcy dla Krzemieniewa szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Pisał o łąkach zalewanych przez dziewięć śluz, o cegielni wypalającej trzy duże piece rocznie i o browarze urządzonym na nowo rok wcześniej. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
 
-W październiku 1823 roku Hertzberg znów szukał dzierżawcy. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski? Najpewniej to on był wtedy właścicielem. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696) Dwa spisy szlachty z XIX wieku wymieniają Hertzbergów przy Crummensee, ale żaden nie podaje roku. [204](https://www.digitale-sammlungen.de/de/view/bsb10013950?page=343) [205](https://www.digitale-sammlungen.de/de/view/bsb10428286?page=364)
+W październiku 1823 roku Hertzberg znów szukał dzierżawcy. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy (szefel to dawna miara, około 55 litrów), a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski? Najpewniej to on był wtedy właścicielem. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696) Dwa spisy szlachty z XIX wieku wymieniają Hertzbergów przy Crummensee, ale żaden nie podaje roku. [204](https://www.digitale-sammlungen.de/de/view/bsb10013950?page=343) [205](https://www.digitale-sammlungen.de/de/view/bsb10428286?page=364)
 
 W 1829 roku na dobrach był już major von Dorpowski. Stany powiatu człuchowskiego wybrały go wtedy na deputowanego powiatowego. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
 
@@ -280,7 +280,7 @@ Agathon Harnoch, autor kroniki kościołów ewangelickich z 1890 roku, powiąza�
 
 W marcu 1881 roku szukano nowego kantora i nauczyciela wyznania ewangelickiego. Umiejętność gry na organach była warunkiem. Świadectwa należało posłać do zarządu dworu. [118](https://archive.org/details/pbc.gda.pl.Nr_10_75280/page/n7/mode/1up)
 
-Wiosną 1886 roku pastorem w Lędyczku, Breitenfelde i Crummensee został na stałe Heinrich Louis Paul Müller. Wcześniej tylko zastępował proboszcza. Powołali go patroni kościołów, a zatwierdził konsystorz. [208](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170)
+Wiosną 1886 roku pastorem w Lędyczku, Breitenfelde i Crummensee został na stałe Heinrich Louis Paul Müller. Wcześniej tylko zastępował proboszcza. Powołali go patroni kościołów, a zatwierdził konsystorz, czyli władza kościelna. [208](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170)
 
 ![Kantor z umiejętnością gry na organach](assets/kantor81.jpg)
 
@@ -316,7 +316,7 @@ Agencję prowadził nauczyciel. W grudniu 1892 roku donoszono, że w jego rodz
 
 ### Dwie strony i jeszcze dwie
 
-1 grudnia 1885 roku spisano gminę wiejską i obszar dworski oddzielnie. W pierwszej jednostce mieszkało 279 osób, w drugiej 262. Razem 541 osób w 106 gospodarstwach domowych. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+1 grudnia 1885 roku spisano oddzielnie gminę wiejską i obszar dworski, czyli majątek. W pierwszej jednostce mieszkało 279 osób, w drugiej 262. Razem 541 osób w 106 gospodarstwach domowych. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ![Gmina wiejska, numer 46](assets/spis160.jpg)
 
@@ -338,7 +338,7 @@ Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/
 
 W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym wymienionym nauczycielem był Albert Steinhaus. Urodzony 6 kwietnia 1860 roku, ukończył w 1880 roku seminarium nauczycielskie w Debrznie, ówczesnym Preußisch Friedland. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
-W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) W lipcu 1900 roku urząd przejął nauczyciel Hinz z Breitenfelde, bo Steinhaus się wyprowadził. [221](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
 
 20 października 1897 roku król przyznał order domowy Hohenzollernów Mallonnowi, emerytowanemu nauczycielowi z Krummensee. Na tej samej stronie spisu są sami nauczyciele. Kiedy uczył i jak miał na imię, spis nie podaje. [215](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171)
 
@@ -725,7 +725,7 @@ Wojewódzki wykaz dróg, pozycje 7 i 9. Obok zapisano też dojazd do Lędyczka 
 
 Kościół poświęcono 18 czerwca 1947 roku. W 1974 roku powstała parafia w Krzemieniewie z siedzibą w Bińczu. Od 1980 roku nosiła nazwę Bińcze, a kościół w Krzemieniewie był filialny. W grudniu 1988 roku ustanowiono tutaj samodzielny wikariat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
-Dzisiejszą parafię Chrystusa Króla Wszechświata erygowano 4 sierpnia 1989 roku. Pierwszym proboszczem był ks. Stanisław Niewiński. Parafia obejmuje również kościół w Sierpowie i kaplicę w Domisławiu, poświęconą 25 listopada 1991 roku. [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+Dzisiejszą parafię Chrystusa Króla Wszechświata ustanowiono 4 sierpnia 1989 roku. Pierwszym proboszczem był ks. Stanisław Niewiński. Parafia obejmuje również kościół w Sierpowie i kaplicę w Domisławiu, poświęconą 25 listopada 1991 roku. [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 ### Pierwsze miejsce w Bińczu
 
@@ -1983,6 +1983,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 220. [„Wiosna okazją społecznych inicjatyw”, „Zbliżenia” nr 19 (171) z 12 V 1983 r.](http://bibliotekacyfrowa.eu/Content/1709/Image001.pdf#page=9) · PL  
    S. 9: młodzież z Krzemieniewa doprowadziła wodę do świetlicy. — Odczyt ze skanu · XII 2026
+
+221. [Amtsblatt der Königlichen Regierung zu Marienwerder, lipiec 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301) · DE  
+   S. 281, ogłoszenie z 21 VII 1900 roku. Nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego w miejsce Steinhausa, który się wyprowadził. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
