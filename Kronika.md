@@ -74,7 +74,7 @@ Pozycje 54 i 64 w druku z 1913 r. Nazwę wsi zapisano jako Crummenseh. [147](htt
 
 W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
-W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Krummensee do katolickiego dekanatu w Czarnem. W 1653 roku wizytator nie zostawił o nim osobnego opisu. Wpisał go tylko na wspólną listę kościołów protestanckich, razem z Raciniewem, Olszanowem i Gockowem. W rejestrze podatkowym z 1682 roku Krummensee jest wsią szlachecką. Zestawił to w 1938 roku Ernst Bahr. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+W 1578 roku Krzemieniewo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [222](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Krummensee do katolickiego dekanatu w Czarnem. W 1653 roku wizytator nie zostawił o nim osobnego opisu. Wpisał go tylko na wspólną listę kościołów protestanckich, razem z Raciniewem, Olszanowem i Gockowem. W rejestrze podatkowym z 1682 roku Krummensee jest wsią szlachecką. Zestawił to w 1938 roku Ernst Bahr. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 ### Jak stary jest kościół w kratę?
 
@@ -1986,6 +1986,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 221. [Amtsblatt der Königlichen Regierung zu Marienwerder, lipiec 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301) · DE  
    S. 281, ogłoszenie z 21 VII 1900 roku. Nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego w miejsce Steinhausa, który się wyprowadził. — Odczyt ze skanu · XII 2026
+
+222. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
+   S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
