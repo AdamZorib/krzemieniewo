@@ -807,6 +807,8 @@ Między tymi datami wieś była większa. Plan odnowy z czerwca 2009 roku podaje
 
 Plan pokazuje też, jak zmieniała się praca. Na koniec 2005 roku zarejestrowanych było 88 bezrobotnych z Krzemieniewa, trzy lata później 47. Do szkoły chodziło 89 dzieci. Świetlica była za mała, w bardzo złym stanie i bez toalet. Przy boisku nie było ławek ani szatni. Autobus PKS jechał dwa razy dziennie z Człuchowa do Czarnego i raz z powrotem. [173](https://bip.czarne.pl/dokumenty/1610)
 
+Wiosną 1983 roku młodzież z Krzemieniewa doprowadziła wodę do świetlicy. Pisał o tym tygodnik „Zbliżenia”, wyliczając prace, które w całym województwie organizował Związek Socjalistycznej Młodzieży Polskiej. [220](http://bibliotekacyfrowa.eu/Content/1709/Image001.pdf#page=9)
+
 Strategia gminy z 2005 roku zapisała świetlicę w Krzemieniewie do kapitalnego remontu. Później centrum kultury zrealizowało tu projekt „Klub Animacji Społecznej”. Kosztował 872 500 zł, z czego 409 836 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia go razem z budową i rozbudową świetlic w innych wsiach. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
 
 W 2005 roku Krzemieniewo miało własną oczyszczalnię ścieków. Przyjmowała sto metrów sześciennych na dobę i pracowała na pełnej wydajności. Plan odnowy wsi z 2009 roku opisuje to inaczej. Wieś była częściowo skanalizowana, a ścieki miały oczyszczać przydomowe zbiorniki. [173](https://bip.czarne.pl/dokumenty/1610) W wykazie oczyszczalni z 2016 roku Krzemieniewa już nie ma. Kiedy zakład przestał działać, nie wiemy. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
@@ -1978,6 +1980,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 219. [Amtsblatt für den Regierungsbezirk Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) · DE  
    S. 295: Retzlaff z Falkenwalde naczelnikiem okręgu urzędowego Krummensee, Klamroth z Domslaff zastępcą. — Odczyt ze skanu · XII 2026
+
+220. [„Wiosna okazją społecznych inicjatyw”, „Zbliżenia” nr 19 (171) z 12 V 1983 r.](http://bibliotekacyfrowa.eu/Content/1709/Image001.pdf#page=9) · PL  
+   S. 9: młodzież z Krzemieniewa doprowadziła wodę do świetlicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
