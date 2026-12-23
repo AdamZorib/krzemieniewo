@@ -342,9 +342,11 @@ W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym w
 
 W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) W lipcu 1900 roku urząd przejął nauczyciel Hinz z Breitenfelde, bo Steinhaus się wyprowadził. [221](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
 
+10 sierpnia 1891 roku Steinhaus przemawiał w Debrznie na konferencji nauczycieli z powiatu. Mówił o tym, jak uczyć historii w szkole ludowej, żeby było to zgodne ze wskazówkami cesarza. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2/mode/2up)
+
 Na 22 czerwca 1888 roku zapowiedziano w Krummensee i Breitenfelde wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Sprawozdania z wizyty nie znamy. [224](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
-20 października 1897 roku król przyznał order domowy Hohenzollernów Mallonnowi, emerytowanemu nauczycielowi z Krummensee. Na tej samej stronie spisu są sami nauczyciele. Kiedy uczył i jak miał na imię, spis nie podaje. [215](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171)
+20 października 1897 roku król przyznał order domowy Hohenzollernów Mallonnowi, emerytowanemu nauczycielowi z Krummensee. Na tej samej stronie spisu są sami nauczyciele. Elbląska gazeta dodała, że wcześniej był w Quiram, czyli Chwiramiu pod Wałczem. Najpewniej tam uczył, a w Krzemieniewie zamieszkał na emeryturze. [226](https://archive.org/details/dlibra.bibliotekaelblaska.pl.271.13412045/page/n1/mode/2up) Imienia nie znamy. [215](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171)
 
 W 1911 roku gdański almanach szkolny umieścił Krummensee wśród szkół z dwiema siłami nauczycielskimi. Nazwisk nie podał. Nie wiemy, kiedy przybył drugi nauczyciel ani kiedy go zabrakło. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
@@ -1005,6 +1007,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
 
 **VI 1891** — Handlarz Beer Freundlich kupuje na licytacji 440 mórg w Breitenfelder Remmen. [159](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
+
+**10 VIII 1891** — Nauczyciel Steinhaus przemawia na konferencji w Debrznie. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2/mode/2up)
 
 **XII 1892** — Tyfus w domu nauczyciela. Pocztę przeniesiono. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_288_246048/page/n2/mode/1up)
 
@@ -2010,6 +2014,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 225. [„Die Presse” (Toruń) nr 44, 21 II 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_044_168290/page/n5/mode/2up) · DE  
    „Der Schulamtsanwärter Drawert ist nach Krummensee bei Domslaff berufen”. — Odczyt ze skanu · XII 2026
+
+226. [„Altpreußische Zeitung” (Elbląg) nr 271, 19 XI 1897](https://archive.org/details/dlibra.bibliotekaelblaska.pl.271.13412045/page/n1/mode/2up) · DE  
+   „Dem emeritirten Lehrer Mallonn zu Krummensee im Kreise Schlochau, bisher zu Quiram im Kreise Dt.-Krone”. — Odczyt ze skanu · XII 2026
+
+227. [„Der Gesellige” (Grudziądz) nr 187, 13 VIII 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2/mode/2up) · DE  
+   Korespondencja z Pr. Friedland z 10 VIII o powiatowej konferencji nauczycieli. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
