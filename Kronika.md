@@ -388,6 +388,8 @@ Gmina opisuje parterowy murowany dwór z połowy XIX wieku, do którego wiodła
 
 Opis sporządzony dla programu na lata 2015–2018 pozwala umiejscowić podwórze względem dawnej wsi. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+Aleja była chroniona. 25 kwietnia 1939 roku landrat w Człuchowie ogłosił listę pomników przyrody w powiecie. Pod numerem 9 wpisano aleję lipową, która przedłużała wjazd do dworu na południowy zachód, między główną a boczną drogą wsi. Numer 8 to samotny dąb na polu zwanym „Eichenplan”, czterysta metrów na północny zachód od skrętu do Domisławia. Oba miejsca należały do Wilhelma Buettnera. Numer 22 to plac kościelny ze starymi drzewami i kamiennym murem, po zachodniej stronie wiejskiego stawu. [228](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
+
 ### Osiemdziesiąte urodziny Wilhelma Stendella
 
 Stendella znamy już z remontu kościoła i z opieki nad niewidomym powroźnikiem. W październiku 1896 roku, jako najstarszy członek sejmiku powiatowego, obchodził osiemdziesiąte urodziny. Cesarz przyznał mu Order Korony trzeciej klasy. Sejmik ufundował srebrną ozdobę stołu, którą 16 października wręczył landrat Kersten. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77338043/page/n1/mode/1up)
@@ -1051,6 +1053,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1927** — Szkoła liczy 45 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 **1938–1942** — Uwięzienie Arthura Wohlgemutha i deportacja do Warszawy. [45](https://www.bundesarchiv.de/gedenkbuch/de995430) [46](https://spurenimvest.de/2024/04/30/wohlgemuth-artur/)
+
+**25 IV 1939** — Aleja lipowa, dąb i plac kościelny w Krzemieniewie trafiają na listę pomników przyrody. [228](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
 
 **25 II 1945** — Radziecka 19. Armia dochodzi do linii przez Krummensee. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
@@ -2020,6 +2024,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 227. [„Der Gesellige” (Grudziądz) nr 187, 13 VIII 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2/mode/2up) · DE  
    Korespondencja z Pr. Friedland z 10 VIII o powiatowej konferencji nauczycieli. — Odczyt ze skanu · XII 2026
+
+228. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167) · DE  
+   3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Krummensee to numery 8, 9 i 22 na liście. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
