@@ -44,6 +44,8 @@ Mowa o dziesięciu włókach, które przy pomiarze znaleziono ponad miarę. Daw
 
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Krzemieniewo stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [162](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up)
 
+Jednego z tych ludzi znamy z imienia. W dzień Wszystkich Świętych 1402 roku dwie grzywny z kasy zakonu dostał Johan von Crommenshe z okręgu człuchowskiego. Powodu nie zapisano. [218](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=207)
+
 Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Krzemieniewa nie podaje i my ich nie znamy. [163](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 ![Koniec dokumentu](assets/p152.jpg)
@@ -885,6 +887,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1354** — Herman Schutsak otrzymuje 64 włóki na prawie chełmińskim. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1378** — Dziesięć dodatkowych włók dla Jakuba Krusego. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1 XI 1402** — Johan z Krzemieniewa dostał od zakonu dwie grzywny. [218](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=207)
 
 **1410** — Kościół w dekanacie chojnickim. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -1964,6 +1968,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 217. [N. G. Benwitz, Ein zu Conitz im Jahre 1623 verhandelter Hexen- und Diebsprozeß, „Preußische Provinzial-Blätter” 2 (1829)](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=129) · DE  
    S. 111: Barbara, córka „weiland Hans Blingkrähen, gewesenen Müllers auf der Krummenseeischen Mühle”; s. 112–115 zeznania. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+218. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=207) · DE  
+   S. 191: Johan von Crommenshe, 1 XI 1402 roku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
