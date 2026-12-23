@@ -106,6 +106,8 @@ Ten Jan jest zapewne J. Kleistem z opracowania Zybajły. Rejestr podaje jednak 3
 
 Wpis Krommesehe w wydaniu z 1911 r. Obok młyna zbożowego wymieniono tartak. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
+Młyn wrócił w aktach sądowych z 1623 roku. W Chojnicach sądzono wtedy za czary Barbarę, córkę nieżyjącego już Hansa Blingkrähe, dawnego młynarza „na młynie krummenseeńskim”. Najpewniej chodzi o Krzemieniewo, choć akta nie podają, gdzie młyn stał. Barbara mieszkała wcześniej w Czarnem i w Debrznie, a w Chojnicach była żoną sługi miejskiego Petera Splittstoßera. Obciążył ją parobek, który potem to odwołał, a na torturach znów oskarżał. Ją także torturowano. 13 października 1623 roku skazano ją na śmierć w ogniu i wyrok wykonano. [217](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=129)
+
 Inaczej rozliczano pańszczyznę. W tygodniu wypadał dzień pracy konnej i pięć dni ręcznej. W żniwa angażowano również rodzinę. Zybajło pisze o dwóch pomocnikach, gmina o dwóch osobach razem. Zybajło i gmina podają po trzy talary od gospodarza, artykuł w „Kawalierze” dwa. Kwotę warto sprawdzić w inwentarzu. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
 
 ### Dorpowscy i Kleistowie pod jednym adresem
@@ -895,6 +897,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 IV 1589** — Ordynacja Johanna Bornego dla tych samych kościołów. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
 **1617** — Kościół zaliczony do dekanatu w Czarnem. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
+**13 X 1623** — Córka krzemieniewskiego młynarza skazana w Chojnicach za czary. [217](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=129)
 
 **1653** — Wizytacja wymienia zbór luterański. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -1957,6 +1961,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 216. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII, lista zamawiających: „Die Dorfschule zu Crummensee”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+217. [N. G. Benwitz, Ein zu Conitz im Jahre 1623 verhandelter Hexen- und Diebsprozeß, „Preußische Provinzial-Blätter” 2 (1829)](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=129) · DE  
+   S. 111: Barbara, córka „weiland Hans Blingkrähen, gewesenen Müllers auf der Krummenseeischen Mühle”; s. 112–115 zeznania. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
