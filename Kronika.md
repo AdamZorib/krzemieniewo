@@ -186,7 +186,7 @@ Jest jeszcze jedno nazwisko. W 1857 roku dziennik urzędowy podał, że właśc
 
 Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i Crummensee. Budżety państwa na 1871 i 1872 rok wymieniają ten drenaż wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono, ile przypadło na Krzemieniewo i czy roboty ukończono, nie wiemy. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [187](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
-W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie powiatowej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) Mniej więcej w tym samym czasie zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
+W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie powiatowej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) Mniej więcej w tym samym czasie zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. W 1901 roku okręgiem Krummensee kierowali ludzie z sąsiednich wsi. Naczelnikiem mianowano Retzlaffa z Sokola, a zastępcą Klamrotha z Domisławia. [219](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
 Jesienią tego samego roku ogłoszono podział powiatu na okręgi stanu cywilnego. W nich miano zapisywać urodzenia, śluby i zgony. Okręg numer 8 nazwano Krummensee, ale urzędnikiem został baron von Ledebur z Breitenfelde. Należały do niego też Domslaff, Schönwerder i Eggebrechtsmühle. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -1955,22 +1955,25 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 128, poz. 468: „Krummensee”, D. v. Dorpowski 16 włók, F. v. Kleist 5 włók, razem 160 mieszkańców. S. 25 i 45: rodziny właścicieli. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 213. [Königlich privilegirte Berlinische Zeitung, 1 IV 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17) · DE  
-   Odezwa z powiatu człuchowskiego z 26 III 1848 r. Wśród podpisów „v. Rohr”, bez nazwy majątku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Odezwa z powiatu człuchowskiego z 26 III 1848 r. Wśród podpisów „v. Rohr”, bez nazwy majątku. — Odczyt ze skanu · XII 2026
 
 214. [Die Generale der Chur-Brandenburgischen und Königlich Preußischen Armeen, 1895](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=572) · DE  
-   Nr 1175 (S. 546–547): Karl von Dorpowski. Nr 905: Adolf, obraz 435. Miejsce urodzenia obu: Crummensee. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Nr 1175 (S. 546–547): Karl von Dorpowski. Nr 905: Adolf, obraz 435. Miejsce urodzenia obu: Crummensee. — Odczyt ze skanu · XII 2026
 
 215. [Königlich preussische Ordensliste, dodatek za rok 1897/98](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171) · DE  
-   „Mallonn, emerit. Schullehrer zu Krummensee, Kr. Schlochau”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   „Mallonn, emerit. Schullehrer zu Krummensee, Kr. Schlochau”. — Odczyt ze skanu · XII 2026
 
 216. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
-   S. XXVIII, lista zamawiających: „Die Dorfschule zu Crummensee”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. XXVIII, lista zamawiających: „Die Dorfschule zu Crummensee”. — Odczyt ze skanu · XII 2026
 
 217. [N. G. Benwitz, Ein zu Conitz im Jahre 1623 verhandelter Hexen- und Diebsprozeß, „Preußische Provinzial-Blätter” 2 (1829)](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=129) · DE  
-   S. 111: Barbara, córka „weiland Hans Blingkrähen, gewesenen Müllers auf der Krummenseeischen Mühle”; s. 112–115 zeznania. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 111: Barbara, córka „weiland Hans Blingkrähen, gewesenen Müllers auf der Krummenseeischen Mühle”; s. 112–115 zeznania. — Odczyt ze skanu · XII 2026
 
 218. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=207) · DE  
-   S. 191: Johan von Crommenshe, 1 XI 1402 roku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 191: Johan von Crommenshe, 1 XI 1402 roku. — Odczyt ze skanu · XII 2026
+
+219. [Amtsblatt für den Regierungsbezirk Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) · DE  
+   S. 295: Retzlaff z Falkenwalde naczelnikiem okręgu urzędowego Krummensee, Klamroth z Domslaff zastępcą. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
