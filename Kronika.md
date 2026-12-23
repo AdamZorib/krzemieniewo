@@ -74,7 +74,7 @@ Pozycje 54 i 64 w druku z 1913 r. Nazwę wsi zapisano jako Crummenseh. [147](htt
 
 W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
-W 1578 roku Krzemieniewo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [222](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Krummensee do katolickiego dekanatu w Czarnem. W 1653 roku wizytator nie zostawił o nim osobnego opisu. Wpisał go tylko na wspólną listę kościołów protestanckich, razem z Raciniewem, Olszanowem i Gockowem. W rejestrze podatkowym z 1682 roku Krummensee jest wsią szlachecką. Zestawił to w 1938 roku Ernst Bahr. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+W 1578 roku Krzemieniewo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [222](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Krummensee do katolickiego dekanatu w Czarnem. W 1653 roku wizytator nie zostawił o nim osobnego opisu. Wpisał go tylko na wspólną listę kościołów protestanckich, razem z Raciniewem, Olszanowem i Gockowem. Zbór „w Krumse” uznał za istniejący nieprawnie. [232](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) W rejestrze podatkowym z 1682 roku Krummensee jest wsią szlachecką. Zestawił to w 1938 roku Ernst Bahr. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 ### Jak stary jest kościół w kratę?
 
@@ -2050,6 +2050,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 231. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
    Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Mocodawcy Franza Ewalda von Manteuffel: „Dorpowski, Ludw. Heinrich, Major”, „Dorpowski, Dionisius, Oberst” oraz kapitanowie Franz i Friedrich von Kleist. — Odczyt ze skanu · XII 2026
+
+232. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
+   Pelplin 1880, s. 333–334, „Kościół w Krummensee”. Autor powołuje się na dziekana Mikołaja z 1410 roku, spis z 1617 roku i wizytację Trebnica z 1653 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
