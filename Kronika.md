@@ -354,6 +354,8 @@ W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym w
 
 W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) W lipcu 1900 roku urząd przejął nauczyciel Hinz z Breitenfelde, bo Steinhaus się wyprowadził. [221](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
 
+17 września 1887 roku sejmik w Człuchowie przeznaczył 20 500 marek na nowe studnie ze zdrową wodą, przede wszystkim blisko szkół. Na liście trzech miast i dziewięciu wsi było też Krzemieniewo. Tego samego dnia wybrano ludzi do sądu, który rozstrzygał o odszkodowaniach za wypadki przy pracy w rolnictwie. Jednym z zastępców ławników został owczarz Züpke z Krzemieniewa. [260](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2)
+
 10 sierpnia 1891 roku Steinhaus przemawiał w Debrznie na konferencji nauczycieli z powiatu. Mówił o tym, jak uczyć historii w szkole ludowej, żeby było to zgodne ze wskazówkami cesarza. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2/mode/2up)
 
 Na 22 czerwca 1888 roku zapowiedziano w Krummensee i Breitenfelde wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Sprawozdania z wizyty nie znamy. [224](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
@@ -407,6 +409,10 @@ Aleja była chroniona. 25 kwietnia 1939 roku landrat w Człuchowie ogłosił lis
 Stendella znamy już z remontu kościoła i z opieki nad niewidomym powroźnikiem. W październiku 1896 roku, jako najstarszy członek sejmiku powiatowego, obchodził osiemdziesiąte urodziny. Cesarz przyznał mu Order Korony trzeciej klasy. Sejmik ufundował srebrną ozdobę stołu, którą 16 października wręczył landrat Kersten. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77338043/page/n1/mode/1up)
 
 Książka adresowa z 1885 roku zapisała przy dobrach Stendella gorzelnię i cegielnię. [145](https://archive.org/details/17524144128888bsb-11654085)
+
+W lutym 1889 roku Stendell przez sześć tygodni zastępował landrata. Kersten wyjechał na urlop, a obowiązki przejął gospodarz z Krzemieniewa, wybrany wcześniej na deputowanego powiatu. [261](https://bibliotekacyfrowa.eu/Content/84927/91881.pdf#page=2) Miał wtedy 72 lata.
+
+Konie hodowano też poza dworem. W listopadzie 1887 roku komisja oglądała w powiecie jedenaście prywatnych ogierów, które miały kryć cudze klacze. Ogier Heinricha Dogsa z Krzemieniewa dostał trzecią, najniższą klasę, ale został dopuszczony. Dwa inne odrzucono. [262](https://bibliotekacyfrowa.eu/Content/84438/90235.pdf#page=3)
 
 Zmarł 16 czerwca 1897 roku o szóstej po południu. W 1891 roku jego dobra liczyły według wykazu 1022 hektary. W 1906 roku jako właścicielkę zapisano Emmę Stendell. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -715,13 +721,37 @@ Ogłoszenie nie podaje dat obu uchwał. [112](https://archive.org/details/jbc.bj
 
 W spisie telefonów na 1954 rok Krzemieniewo ma dwa numery w sieci Domisław. Pod jedynką było Państwowe Gospodarstwo Rolne, pod szóstką sołtys. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [192](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
+Latem 1965 roku jedyny sklep Gminnej Spółdzielni w Krzemieniewie był zamknięty od 2 sierpnia do 11 października. Sprzedawczyni była na urlopie, a spółdzielnia nie dała nikogo na jej miejsce. Mieszkańcy i pracownicy PGR chodzili po zakupy pieszo do innych wsi, cztery i dziewięć kilometrów. Sklep otwarto dopiero po interwencji gazety i kontroli z powiatu. [236](https://bibliotekacyfrowa.eu/Content/66087/PDF/72219.pdf#page=3)
+
+W 1966 roku przedszkole PGR w Krzemieniewie dostało nagrodę w wojewódzkim konkursie „O najpiękniejsze przedszkole”. Startowało 27 przedszkoli z gospodarstw państwowych. Oceniano teren wokół budynku, sale, wyposażenie i pracę z dziećmi. Wygrało Łomczewo, a wśród kolejnych nagrodzonych były Krzemieniewo i Bińcze. [237](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2)
+
 W 1968 roku Państwowe Gospodarstwo Rolne Krzemieniewo szukało dwóch rodzin do pracy przy bydle i traktorzysty z uprawnieniami na kombajn oraz ciągnik DT. Od kandydatów do pracy w oborze wymagano przynajmniej dwóch lat praktyki. Zapewniano mieszkanie. Zachętą miały być też ośmioklasowa szkoła, przedszkole, sklep, przystanek PKS oraz gabinet lekarsko-dentystyczny. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
 
+Wiosną 1969 roku w PGR Krzemieniewo budowano magazyny suszarni zielonek, w której suszono skoszoną trawę i lucernę na paszę. Pracowały tam brygady przedsiębiorstwa budowlanego z Człuchowa. W kwietniu gazeta wydrukowała zdjęcie z tej budowy. [238](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
+
 W 1970 roku Krzemieniewo liczyło według gminy 448 mieszkańców. Na początku tej dekady 1028 hektarów gruntów ornych użytkował PGR, 157 hektarów rolnicy indywidualni. We wsi działały sklep GS i klub „Ruch”, po południowej stronie żwirownia. [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+### Najlepszy kombajnista województwa
+
+W żniwa 1969 roku Roman Kułak, kombajnista z miejscowego PGR, skosił 242 hektary zboża. Znalazł się w trzydziestce najlepszych w kraju. Dyplomy i nagrody rozdano w Sopocie. [239](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3)
+
+W następne żniwa Kułak skosił 245 hektarów, licząc według konkursowego przelicznika, i wygrał konkurs dla kombajnistów z całego województwa. W tych gospodarstwach pracowało ponad tysiąc kombajnistów. Ten sam kombajn „Vistula” prowadził już dziewiąty rok i tylko raz oddał go do kapitalnego remontu. Wśród sześciu najlepszych był też Kazimierz Czerwiec z tego samego gospodarstwa. [240](https://bibliotekacyfrowa.eu/Content/71016/PDF/77195.pdf#page=3)
+
+### Dlaczego młodzi wyjeżdżają
+
+W listopadzie 1971 roku Kazimierz Czerwiec, ślusarz i traktorzysta z PGR Krzemieniewo oraz radny gromady, napisał w gazecie, dlaczego młodzi stąd wyjeżdżają. Pracy nie brakowało. W nowych domach mieszkały już 24 rodziny pracowników. Wieczorem nie było jednak dokąd pójść. We wsi nie działała nawet świetlica, a kino objazdowe zaglądało rzadko. Klub otwarty kilka lat wcześniej szybko zamknięto. [241](https://bibliotekacyfrowa.eu/Content/71381/PDF/77434.pdf#page=7)
+
+PGR oddał na dom kultury budynek mieszkalny. Młodzież obiecała pomóc przy remoncie, gospodarstwo dawało maszyny. Rada w Sierpowie nie miała jednak pieniędzy i sprawa stanęła. [241](https://bibliotekacyfrowa.eu/Content/71381/PDF/77434.pdf#page=7)
+
+Latem 1973 roku młodzież z miejscowego koła założyła kwietniki przed budynkiem dyrekcji PGR i postawiła tam ławki. [242](https://bibliotekacyfrowa.eu/Content/72916/PDF/78752.pdf#page=3)
 
 ### Szkoła potrzebuje dziesięciu milionów
 
 W lutym 1986 roku koszt dokończenia rozbudowy szkoły szacowano na dziesięć milionów ówczesnych złotych. Z budżetu przyznano sześć. Resztę miały przynieść dobrowolne wpłaty. W czerwcu następnego roku po kolejnych opóźnieniach naczelnik wskazał nowy termin, październik. Zebrano mieszkańców Krzemieniewa, Domisławia i Sierpowa. Zadeklarowali prace warte około trzech milionów. Do zakończenia robót potrzeba było wówczas ośmiu. [61](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+Przygotowania zaczęły się trzy lata wcześniej. W lutym 1983 roku ogłoszono przetarg na kapitalny remont szkoły i dobudowanie dwóch klas. Całość wyceniano wtedy na pięć milionów złotych. W 1986 roku samo dokończenie robót miało kosztować dwa razy tyle. [243](https://bibliotekacyfrowa.eu/Content/3764/Image001.pdf#page=9)
+
+W maju 1989 roku gazeta pisała, że w całej gminie Czarne tylko szkołę w Krzemieniewie można pokazać bez wstydu. [244](https://bibliotekacyfrowa.eu/Content/3998/Image001.pdf#page=4)
 
 ### Pięć sal i wciąż trwający remont
 
@@ -748,6 +778,18 @@ Wojewódzki wykaz dróg, pozycje 7 i 9. Obok zapisano też dojazd do Lędyczka 
 Kościół poświęcono 18 czerwca 1947 roku. W 1974 roku powstała parafia w Krzemieniewie z siedzibą w Bińczu. Od 1980 roku nosiła nazwę Bińcze, a kościół w Krzemieniewie był filialny. W grudniu 1988 roku ustanowiono tutaj samodzielny wikariat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 Dzisiejszą parafię Chrystusa Króla Wszechświata ustanowiono 4 sierpnia 1989 roku. Pierwszym proboszczem był ks. Stanisław Niewiński. Parafia obejmuje również kościół w Sierpowie i kaplicę w Domisławiu, poświęconą 25 listopada 1991 roku. [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+### Kościół od fundamentów
+
+Pod koniec lat dziewięćdziesiątych ciężar dachu rozpychał ściany kościoła i groziła katastrofa budowlana. W lutym 2002 roku ksiądz Józef Klażyński mówił gazecie, że dach i wieża są już wyremontowane. Zostały ściany, wnętrze, krypta i instalacja elektryczna. Cały kosztorys wynosił 245 tysięcy złotych. Płacili Fundusz Kościelny, biskup, gmina i parafianie. [246](https://bibliotekacyfrowa.eu/Content/67390/PDF/74115.pdf#page=2)
+
+W nocy z 2 na 3 kwietnia 2005 roku, po śmierci Jana Pawła II, tuż po dwudziestej drugiej rozległy się w Krzemieniewie dzwony. Biły dwadzieścia minut. Dzwonił sam proboszcz, po chwili pomógł mu jeden z mieszkańców. Ludzie schodzili się pod kościół i modlili się. [248](https://bibliotekacyfrowa.eu/Content/81777/89164.pdf#page=2)
+
+Ksiądz Klażyński przyszedł do Krzemieniewa w 1997 roku. Plebania też wymagała remontu, więc przez prawie dwa lata mieszkał w leśniczówce, którą udostępnił nadleśniczy. Do sierpnia 2007 roku na kościół wydano około 200 tysięcy złotych. Najwięcej pracy zostało wtedy przy wieży. [254](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=7)
+
+W listopadzie 2007 roku parafia świętowała sześćdziesiąt lat od poświęcenia kościoła. W niedzielę zabrakło w nim wolnych miejsc. Poświęcono obraz Matki Bożej Pocieszenia i Dobroci, który namalowała Stanisława Sierant z Człuchowa. Dzieci ze szkoły przygotowały przedstawienie, a Wiktor Zybajło opowiadał o dziejach wsi. Można było kupić kartki z okolicznościowym stemplem pocztowym. [257](https://bibliotekacyfrowa.eu/Content/82272/89396.pdf#page=10)
+
+Odbudowę zakończono w 2009 roku. Proboszcz mówił, że kościół postawiono „od fundamentów”. W środku pojawiły się nowa droga krzyżowa, oświetlenie i chór z emporą, którą też pomalowała Stanisława Sierant. Na remont czekał jeszcze dzwon z 1607 roku. W parafii było zameldowanych około 1100 osób, ale wielu wyjechało do pracy za granicę. Przed księdzem Klażyńskim proboszczami byli Stanisław Niewiński, od 1991 roku Bolesław Czapor i od 1994 roku Anatol Wołoszyn. [259](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
 ### Pierwsze miejsce w Bińczu
 
@@ -785,6 +827,8 @@ W czerwcu ukazał się reportaż z Malinowa. W niszczejącym pałacu, w któ
 
 W sierpniu 1999 roku mieszkańcy czekali na telefony bezprzewodowe. Maszt już stał, ale między nim a częścią domowych anten rosły drzewa. Mieszkańcy bronili lip, które uważali za zdrowe. Burmistrz twierdził, że dwa drzewa są już uschnięte. Po sprzeciwie komisji rady miejskiej wycinkę wstrzymano. Nie wiadomo, czy chodziło o drzewa z dawnej alei dworskiej. [68](https://bibliotekacyfrowa.eu/Content/13840/8343-0001.pdf#page=10) [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
+Pod koniec 2000 roku telefony działały już od roku, a wieś czekała na budkę telefoniczną. W sołectwie mieszkało 650 osób, więcej było tylko w jednym w gminie. Do szkoły chodziło ponad 120 dzieci. Miały salę komputerową, pielęgniarkę i stomatologa. Mieszkańcy oczyścili staw, uporządkowali park i cmentarz, wybudowali dom pogrzebowy. Świetlica była malutka, a stary pałacyk stał pusty. Najbardziej brakowało pracy. [245](https://bibliotekacyfrowa.eu/Content/59942/66545.pdf#page=7)
+
 ### Dwadzieścia cztery metry na dwanaście
 
 Na początku 2000 roku Jan Zieniuk wymieniał wśród potrzeb gminy dwie sale gimnastyczne. Jedną w Czarnem, drugą w Krzemieniewie. Burmistrz mówił o zamiarze emisji obligacji o łącznej wartości czterech milionów złotych w ciągu trzech lat. Był to pomysł na sfinansowanie kilku inwestycji gminnych. [91](https://bibliotekacyfrowa.eu/Content/59837/66346.pdf#page=3)
@@ -793,9 +837,23 @@ W kwietniu następnego roku „Głos Pomorza” opisał spór na sesji. Według
 
 Większość radnych opowiedziała się za budową. We wrześniu gazeta informowała o przygotowaniu dokumentacji i planowanym na październik rozstrzygnięciu przetargu. W tej samej notatce padła data zakończenia robót przy drugiej sali, w Czarnem. Sala powstała. Zarządzenie burmistrza z lipca 2026 roku wymienia halę gimnastyczną przy szkole. Według planu odnowy wsi oddano ją do użytku w grudniu 2004 roku. [173](https://bip.czarne.pl/dokumenty/1610) Dokładnego dnia nie znamy. [93](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3) [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14) [78](https://bip.czarne.pl/dokumenty/8824)
 
+### Szkoła miała przejść do stowarzyszenia
+
+Miesiąc po otwarciu nowej sali trzeba było się martwić o szkołę. W styczniu 2005 roku gmina chciała oddać szkoły w Krzemieniewie i Wyczechach stowarzyszeniu, tak jak wcześniej w Bińczu. Do utrzymania szkół dokładała prawie dwa miliony złotych rocznie. W Krzemieniewie uczyło się blisko 90 dzieci. Burmistrz zapewniał, że z nowej sali będą mogli korzystać wszyscy mieszkańcy. Kurator oświaty wydał negatywną opinię, bo z rodzicami wcześniej nie rozmawiano. [247](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=3)
+
+Protestowali nauczyciele i rodzice z obu wsi. Burmistrz musiał z tego pomysłu zrezygnować i szkołę nadal prowadziła gmina. [249](https://bibliotekacyfrowa.eu/Content/81972/89207.pdf#page=4)
+
 ### Czterdzieści osób na zebraniu
 
 W marcu 2002 roku na dole strony „Dziennika Człuchowskiego” znalazła się krótka wiadomość o zebraniu założycielskim koła Związku Młodzieży Wiejskiej. Przyszło czterdzieści osób. Przewodniczącym wybrano Krzysztofa Pomorczaka z Krzemieniewa. Było to wówczas drugie koło w gminie. Organizatorzy chcieli przygotowywać dla młodzieży imprezy kulturalne i rozrywkowe. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
+
+W grudniu 2006 roku młodzież ze Związku Młodzieży Wiejskiej urządziła w szkole Mikołajkową Spartakiadę. W całym kraju było około trzydziestu takich zawodów, w województwie pomorskim tylko te. Czterdzieścioro dzieci startowało w jedenastu konkurencjach. Skakały w workach i układały litery z szarf, a nawet z samych siebie. Ministerstwo sportu dało na to dwanaście tysięcy złotych. [253](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12)
+
+### Kury ze słomy i zabawy gospodyń
+
+W 2005 roku powstało na nowo Koło Gospodyń Wiejskich. Zaczęło się od spotkania w Czarnem, na które panie zaprosili dwaj radni. Rok później do koła należało jedenaście kobiet, a przewodniczyła mu Halina Adamczyk. Na zabawy zapraszały się nawzajem koła z Krzemieniewa, Wyczech i Nadziejewa. Ta w lutym 2006 roku trwała w Krzemieniewie prawie do północy. Świetlicy od lat nie remontowano. Panie starały się o unijne pieniądze i chciały urządzić w niej kawiarenkę internetową, ale projekt odrzucono. [250](https://bibliotekacyfrowa.eu/Content/81572/89217.pdf#page=6)
+
+Przed Wielkanocą 2006 roku gospodynie sprzedawały w świetlicy własne ozdoby. Zaczęło się od jednej kartki, którą któraś z pań przyniosła na marcowe spotkanie. Potem były kury ze słomy, gniazdka z gałęzi brzozowych i pisanki. Na pierwszym niedzielnym kiermaszu zabrakło towaru. [251](https://bibliotekacyfrowa.eu/Content/81576/89221.pdf#page=5)
 
 ### Zawody na wodzie i na lądzie
 
@@ -803,11 +861,21 @@ W 2000 roku Krzemieniewo wygrało turniej wsi, dlatego rok później było jego 
 
 650 lat od nadania ziemi świętowano w 2004 roku. Podczas jarmarku i festiwalu wystąpiło 213 wykonawców w 15 zespołach. Pierwszą nagrodę zdobyły „Pomorzanki” z Czarnego. Dopiero w styczniu 2006 roku prasa informowała o formalnej zmianie rodzaju miejscowości z osady na wieś. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16) [71](https://bibliotekacyfrowa.eu/Content/78243/85388.pdf#page=9) [72](https://bibliotekacyfrowa.eu/Content/30991/34682-0001.pdf#page=8)
 
+We wrześniu 2006 roku w Krzemieniewie odbyły się gminne dożynki. Rok był suchy i w całej gminie sto trzydzieści gospodarstw poniosło duże straty. Bożena Trzebiatowska z Krzemieniewa i Jan Radzikowski z Domisławia, starostowie dożynek, dzielili chleb. Wieniec z Krzemieniewa zajął drugie miejsce, za Sokolem. [252](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13)
+
+W czerwcu 2009 roku nad stawem obchodzono Noc Świętojańską. Rzeki we wsi nie ma, więc wianki popłynęły po stawie. Były też konkursy, ognisko i orkiestra. [258](https://bibliotekacyfrowa.eu/Content/82360/89574.pdf#page=9)
+
 Staw pozostał wspólną sprawą. W 2020 roku odmulono go z funduszu sołeckiego za blisko 25 tysięcy złotych, a w 2024 roku na teren wokół wydano ponad 33 tysiące. W 2024 roku wykonano też ogrodzenie i dojście do kościoła za 196 822,50 zł. [116](https://bip.czarne.pl/pobierz/9125) [115](https://bip.czarne.pl/pobierz/12746)
 
 ### Kto miał oczyścić zbiornik
 
 W lipcu 1994 roku Zarząd Gminy Czarne zaprosił wykonawców do składania ofert na odnowienie zbiornika wodnego w Krzemieniewie. Dokumentację można było przeczytać w pokoju numer 9 przy ul. Moniuszki. Termin otwarcia ofert wyznaczono na 2 sierpnia o dziesiątej. Ogłoszenie nie podaje, kto podjął się pracy. Od tego zaproszenia do zawodów wędkarskich z 2001 roku upłynęło siedem lat. [90](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+
+### Woda koloru herbaty
+
+Latem 2007 roku z kranów w Krzemieniewie leciała woda koloru herbaty. Miała smak żelaza. Proboszcz mówił gazecie, że trwa to od roku. Żelaza było dwa razy więcej, niż dopuszczała norma, ale sanepid uznał, że zdrowiu to nie zagraża. Wodociąg miał ponad trzydzieści lat. Prowadziła go spółdzielnia mieszkaniowa „Nowość” z Kijna. Burmistrz proponował, żeby przejęła go gmina. [255](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
+
+Dwa tygodnie później odpowiedziała spółdzielnia. Jej przedstawicielka, Halina Wnuk, mówiła, że sieć płucze się w każdy poniedziałek, a skarg nie było. Przypuszczała, że zażelaziony jest tylko odcinek prowadzący do plebanii. [256](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3)
 
 ### Sześć nazw w jednym statucie
 
@@ -1014,11 +1082,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — W szkolnym wykazie 104 uczniów i jeden nauczyciel. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
+**17 IX 1887** — Sejmik daje pieniądze na nową studnię, najpewniej przy szkole. [260](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2)
+
 **22 X 1888** — Zabójstwo mieszkanki Krummensee na drodze z jarmarku. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690457/page/n2/mode/1up)
 
 **22 VI 1888** — Zapowiedziana wizytacja kościoła i szkoły. [224](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 **1 V 1889** — W jeziorze koło Skowarnek znaleziono ciało robotnika Bösego. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
+
+**14 II 1889** — Stendell na sześć tygodni zastępuje landrata w Człuchowie. [261](https://bibliotekacyfrowa.eu/Content/84927/91881.pdf#page=2)
 
 **V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
 
@@ -1098,15 +1170,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [195](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
+**2 VIII–11 X 1965** — Sklep zamknięty przez ponad dwa miesiące. Po zakupy chodzi się cztery i dziewięć kilometrów. [236](https://bibliotekacyfrowa.eu/Content/66087/PDF/72219.pdf#page=3)
+
 **31 XII 1966** — PGR Malinowo w spisie dróg zakładowych. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
+
+**XII 1966** — Przedszkole PGR nagrodzone w wojewódzkim konkursie. [237](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2)
 
 **1968** — PGR zatrudnia rodziny do pracy przy bydle. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
 
 **1970** — W opisie gminy wieś ma 448 mieszkańców. [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
+**IV 1971** — Roman Kułak z miejscowego PGR zostaje najlepszym kombajnistą województwa. [240](https://bibliotekacyfrowa.eu/Content/71016/PDF/77195.pdf#page=3)
+
+**13 XI 1971** — Radny z Krzemieniewa pisze w gazecie, że młodzi wyjeżdżają, bo we wsi nie ma nawet świetlicy. [241](https://bibliotekacyfrowa.eu/Content/71381/PDF/77434.pdf#page=7)
+
 **1972** — Uchwała o utworzeniu gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 **1974** — Parafia w Krzemieniewie z siedzibą w Bińczu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+**II 1983** — Przetarg na remont szkoły i budowę dwóch klas. [243](https://bibliotekacyfrowa.eu/Content/3764/Image001.pdf#page=9)
 
 **1986–1987** — Zbiórka i prace przy szkole. [61](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
@@ -1132,6 +1214,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 I 2000** — Burmistrz wymienia dwie planowane sale gimnastyczne. [91](https://bibliotekacyfrowa.eu/Content/59837/66346.pdf#page=3)
 
+**XII 2000** — Telefony działają od roku. Mieszkańcy oczyścili staw i wybudowali dom pogrzebowy. [245](https://bibliotekacyfrowa.eu/Content/59942/66545.pdf#page=7)
+
 **2001** — Krzemieniewo gospodarzem turnieju wsi. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
 
 **5 IV 2001** — Prasa relacjonuje spór o koszt i termin inwestycji. [92](https://bibliotekacyfrowa.eu/Content/15309/PDF/9324-0001.pdf#page=14)
@@ -1140,15 +1224,33 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 III 2002** — Informacja o utworzeniu koła ZMW. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
 
+**II 2002** — Koniec remontu dachu kościoła. Wcześniej jego ciężar rozpychał ściany. [246](https://bibliotekacyfrowa.eu/Content/67390/PDF/74115.pdf#page=2)
+
 **2004** — Festiwal na 650-lecie. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16)
 
 **XII 2004** — Oddanie sali gimnastycznej przy szkole. [173](https://bip.czarne.pl/dokumenty/1610)
 
 **2005** — W Krzemieniewie działa oczyszczalnia ścieków. [176](https://bip.czarne.pl/dokumenty/2096)
 
+**I 2005** — Gmina chce oddać szkołę stowarzyszeniu. Nauczyciele i rodzice protestują. [247](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=3)
+
+**2 IV 2005** — Dzwony biją przez dwadzieścia minut po śmierci Jana Pawła II. [248](https://bibliotekacyfrowa.eu/Content/81777/89164.pdf#page=2)
+
+**2005** — Na nowo powstaje Koło Gospodyń Wiejskich. [250](https://bibliotekacyfrowa.eu/Content/81572/89217.pdf#page=6)
+
+**IX 2006** — Gminne dożynki w Krzemieniewie po suchym lecie. [252](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13)
+
+**XII 2006** — Mikołajkowa Spartakiada w szkole, jedyna w województwie. [253](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12)
+
 **21 XI 2007** — Statut sołectwa wymienia sześć miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
 
+**VIII 2007** — Z kranów leci woda koloru herbaty. [255](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
+
+**XI 2007** — Sześćdziesiąt lat od poświęcenia kościoła. Nowy obraz i okolicznościowy stempel pocztowy. [257](https://bibliotekacyfrowa.eu/Content/82272/89396.pdf#page=10)
+
 **31 XII 2008** — 574 mieszkańców i 47 bezrobotnych. [173](https://bip.czarne.pl/dokumenty/1610)
+
+**1998–2009** — Odbudowa kościoła. Proboszcz: „od fundamentów”. [259](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
 **31 III 2011** — Spis powszechny: 565 mieszkańców. [174](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -2066,6 +2168,87 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 235. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
    1903, s. 297 i 314. Kościół w Krummensee w 1410 roku. — Odczyt ze skanu · XII 2026
+
+236. [„Głos Słupski”, Józef Kiełb, Jak ziarnka pieprzu](https://bibliotekacyfrowa.eu/Content/66087/PDF/72219.pdf#page=3) · PL  
+   21 XII 1965, nr 304, s. 3. O kłopotach ze sklepami na wsi, w cyklu „Z zielonego notesu”. — Odczyt ze skanu · XII 2026
+
+237. [„Głos Słupski”, Najpiękniejsze przedszkola pegeerowskie](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2) · PL  
+   10–11 XII 1966, nr 295, s. 2. Wyniki wojewódzkiego konkursu „O najpiękniejsze przedszkole”. — Odczyt ze skanu · XII 2026
+
+238. [„Głos Słupski”, zdjęcie z budowy w PGR Krzemieniewo](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5) · PL  
+   17 IV 1969, nr 93, s. 5. Budowlani z Człuchowa stawiają magazyny suszarni. — Odczyt ze skanu · XII 2026
+
+239. [„Głos Słupski”, Kombajniści w czołówce krajowej](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3) · PL  
+   30 VI 1970, nr 180, s. 3. Wyniki krajowego konkursu za żniwa 1969 roku. — Odczyt ze skanu · XII 2026
+
+240. [„Głos Słupski”, Najlepsi spośród tysiąca](https://bibliotekacyfrowa.eu/Content/71016/PDF/77195.pdf#page=3) · PL  
+   30 IV 1971, nr 120, s. 1 i 3. Wyniki konkursu dla kombajnistów z gospodarstw państwowych województwa. — Odczyt ze skanu · XII 2026
+
+241. [„Głos Słupski”, Kazimierz Czerwiec, Dlaczego młodzież ucieka z pegeerów?](https://bibliotekacyfrowa.eu/Content/71381/PDF/77434.pdf#page=7) · PL  
+   13 XI 1971, nr 317, s. 7. Wypowiedź mechanika z PGR Krzemieniewo, radnego gromady Sierpowo. — Odczyt ze skanu · XII 2026
+
+242. [„Głos Słupski”, artykuł o czynach społecznych młodzieży](https://bibliotekacyfrowa.eu/Content/72916/PDF/78752.pdf#page=3) · PL  
+   13 VII 1973, s. 3. Meldunki kół Związku Socjalistycznej Młodzieży Wiejskiej z województwa. — Odczyt ze skanu · XII 2026
+
+243. [„Głos Pomorza”, ogłoszenie Zbiorczej Szkoły Gminnej w Czarnem](https://bibliotekacyfrowa.eu/Content/3764/Image001.pdf#page=9) · PL  
+   23 II 1983, nr 45, s. 9. Przetarg na remont i rozbudowę szkoły w Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+244. [„Głos Pomorza”, relacja z narady o oświacie w województwie słupskim](https://bibliotekacyfrowa.eu/Content/3998/Image001.pdf#page=4) · PL  
+   22 V 1989, nr 119, s. 4. O brakach pieniędzy na szkoły. — Odczyt ze skanu · XII 2026
+
+245. [„Dziennik Człuchowski”, Przeznaczenie kobiety](https://bibliotekacyfrowa.eu/Content/59942/66545.pdf#page=7) · PL  
+   8 XII 2000, nr 49, s. 7. Krzemieniewo w cyklu „Nasze sołectwa”. — Odczyt ze skanu · XII 2026
+
+246. [„Dziennik Człuchowski”, Piotr Furtak, Stary jak nowy](https://bibliotekacyfrowa.eu/Content/67390/PDF/74115.pdf#page=2) · PL  
+   15 II 2002, nr 7, s. 2. Trzy pytania do proboszcza o remont kościoła. — Odczyt ze skanu · XII 2026
+
+247. [„Dziennik Człuchowski”, Piotr Furtak, Trudna lekcja ekonomii](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=3) · PL  
+   28 I 2005, nr 4, s. 3. O planie oddania szkół w Krzemieniewie i Wyczechach stowarzyszeniu. — Odczyt ze skanu · XII 2026
+
+248. [„Dziennik Człuchowski”, Jan Paweł Wielki](https://bibliotekacyfrowa.eu/Content/81777/89164.pdf#page=2) · PL  
+   7 IV 2005, nr 14, s. 2. Krzemieniewo w noc śmierci papieża. — Odczyt ze skanu · XII 2026
+
+249. [„Dziennik Człuchowski”, przegląd wydarzeń 2005 roku](https://bibliotekacyfrowa.eu/Content/81972/89207.pdf#page=4) · PL  
+   30 XII 2005, nr 52, s. 4. Pod styczniem: „Awantura o szkoły”. — Odczyt ze skanu · XII 2026
+
+250. [„Dziennik Człuchowski”, Barbara Kałduńska, Panie się integrują](https://bibliotekacyfrowa.eu/Content/81572/89217.pdf#page=6) · PL  
+   3 III 2006, nr 9, s. 6. O wspólnych zabawach kół gospodyń z gminy Czarne. — Odczyt ze skanu · XII 2026
+
+251. [„Dziennik Człuchowski”, Barbara Kałduńska, Zaczęło się od kartki](https://bibliotekacyfrowa.eu/Content/81576/89221.pdf#page=5) · PL  
+   31 III 2006, nr 13, s. 5. O kiermaszu wielkanocnym w Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+252. [„Dziennik Człuchowski”, Chleba wystarczy](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13) · PL  
+   22 IX 2006, nr 38, s. 13. Relacja z gminnych dożynek w Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+253. [„Dziennik Człuchowski”, Beata Gliwka, Mały także dużo może](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12) · PL  
+   5 I 2007, nr 1, s. 12. O zawodach dla dzieci w szkole w Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+254. [„Dziennik Człuchowski”, Dziesięć lat w parafii, osiem lat na budowie](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=7) · PL  
+   10 VIII 2007, nr 32, s. 7. O remoncie kościoła i jubileuszu proboszcza. — Odczyt ze skanu · XII 2026
+
+255. [„Dziennik Człuchowski”, Piotr Furtak, Nowość trochę wiekowa…](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3) · PL  
+   10 VIII 2007, nr 32, s. 1 i 3. O zażelazionej wodzie w krzemieniewskim wodociągu. — Odczyt ze skanu · XII 2026
+
+256. [„Dziennik Człuchowski”, Czyszczenie to nie nowość](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3) · PL  
+   24 VIII 2007, nr 34, s. 3. Odpowiedź spółdzielni prowadzącej wodociąg. — Odczyt ze skanu · XII 2026
+
+257. [„Dziennik Człuchowski”, Piotr Furtak, Diamentowe gody parafii](https://bibliotekacyfrowa.eu/Content/82272/89396.pdf#page=10) · PL  
+   30 XI 2007, nr 48, s. 10. Relacja z odpustu i sześćdziesięciolecia poświęcenia kościoła. — Odczyt ze skanu · XII 2026
+
+258. [„Dziennik Człuchowski”, Beata Gliwka, Popłynęły wianki z wodą](https://bibliotekacyfrowa.eu/Content/82360/89574.pdf#page=9) · PL  
+   26 VI 2009, nr 26, s. 9. O obchodach Nocy Świętojańskiej w Koczale, Międzyborzu i Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+259. [„Dziennik Człuchowski”, Wojciech Piepiorka, Parafia pw. Chrystusa Króla](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11) · PL  
+   8 I 2010, nr 1, s. 11. Odcinek cyklu „Nasze parafie”, z rozmową z proboszczem. — Odczyt ze skanu · XII 2026
+
+260. [„Konitzer Tageblatt”, Studnia i owczarz w sądzie](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2) · DE  
+   20 IX 1887, nr 219, s. 2. Uchwały sejmiku powiatowego z 17 września. — Odczyt ze skanu · XII 2026
+
+261. [„Konitzer Tageblatt”, Stendell zastępuje landrata](https://bibliotekacyfrowa.eu/Content/84927/91881.pdf#page=2) · DE  
+   16 II 1889, nr 40, s. 2. Wiadomość z Człuchowa. — Odczyt ze skanu · XII 2026
+
+262. [„Konitzer Tageblatt”, Przegląd ogierów](https://bibliotekacyfrowa.eu/Content/84438/90235.pdf#page=3) · DE  
+   22 XI 1887, nr 273, s. 3. Wyniki przeglądu ogierów w powiecie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
