@@ -266,6 +266,8 @@ Ze zwierząt gospodarskich urząd pisał o owcach. 28 grudnia 1843 roku z powod
 
 Od cegielni wzięło nazwę jezioro Ziegeleisee. Opis rybactwa z lat 1890–1891 daje mu 4 hektary i 5 metrów głębokości. Brzegi były strome, trzciny mało, dno twarde i nierówne. Żyły tu szczupaki, okonie, liny, płocie i uklejki. [122](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131/mode/1up)
 
+Pagórki koło wsi zostawił lodowiec. Około 1911 roku opisał je Rudolf Hundt, który badał okolice Debrzna. Widział tu moreny czołowe, czyli wzgórza usypane przed brzegiem lodu. Układały się w łuki podobne do półksiężyca, a w piasku i glinie tkwiło bardzo dużo głazów. W kamieniach z Krummensee znaleziono skamieniałości, między innymi koralowce sprzed ponad 400 milionów lat. Lodowiec przyniósł je tu z północy. [223](https://archive.org/details/schriftende1319111914natu/page/n422/mode/2up)
+
 ### Pierwsze organy
 
 W 1827 roku Krzemieniewo i Sierpowo weszły w skład ewangelickiej parafii w Lędyczku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) 6 kwietnia 1829 roku rejencja, czyli urząd okręgu w Kwidzynie, uporządkowała tę parafię. Krzemieniewo miało w niej kościół filialny, tak jak Sierpowo i Ostrza. Osobny dekret przypisał do Krzemieniewa jako gości wieś Schönwerder, tamtejszy młyn i królewską leśniczówkę. Wcześniej nie należały do żadnej parafii. Ustalono też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub z zapowiedziami 2 talary. Dekret mówi nawet o poczęstunku. Gdy pastor przyjeżdżał na pierwsze nabożeństwo, jego konie dostawały miarkę owsa, a parobek śniadanie. Gdy przyjeżdżał na drugie, jadł obiad we dworze, parobka karmiono, a dla koni były dwie miarki. Do budów kościelnych w Lędyczku właściciel Krzemieniewa dokładał 5 procent kosztów. [160](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
@@ -340,9 +342,13 @@ W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym w
 
 W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91) W lipcu 1900 roku urząd przejął nauczyciel Hinz z Breitenfelde, bo Steinhaus się wyprowadził. [221](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
 
+Na 22 czerwca 1888 roku zapowiedziano w Krummensee i Breitenfelde wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Sprawozdania z wizyty nie znamy. [224](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
+
 20 października 1897 roku król przyznał order domowy Hohenzollernów Mallonnowi, emerytowanemu nauczycielowi z Krummensee. Na tej samej stronie spisu są sami nauczyciele. Kiedy uczył i jak miał na imię, spis nie podaje. [215](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171)
 
 W 1911 roku gdański almanach szkolny umieścił Krummensee wśród szkół z dwiema siłami nauczycielskimi. Nazwisk nie podał. Nie wiemy, kiedy przybył drugi nauczyciel ani kiedy go zabrakło. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
+W lutym 1913 roku do Krummensee powołano początkującego nauczyciela Drawerta. Imienia gazeta nie podała. [225](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_044_168290/page/n5/mode/2up)
 
 Czterdzieści lat po wykazie z 1887 roku szkoła miała jedną klasę, a dzieci było już mniej niż połowa. 1 maja 1927 roku naliczono ich 45, 23 chłopców i 22 dziewczynki. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
@@ -992,6 +998,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 X 1888** — Zabójstwo mieszkanki Krummensee na drodze z jarmarku. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690457/page/n2/mode/1up)
 
+**22 VI 1888** — Zapowiedziana wizytacja kościoła i szkoły. [224](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
+
 **1 V 1889** — W jeziorze koło Skowarnek znaleziono ciało robotnika Bösego. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
 
 **V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
@@ -1016,9 +1024,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1911** — Szkoła ma dwie siły nauczycielskie. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
+**ok. 1911** — Rudolf Hundt opisuje wzgórza i skamieniałości koło wsi. [223](https://archive.org/details/schriftende1319111914natu/page/n422/mode/2up)
+
 **XII 1912** — Dobra przejmuje Büttner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
 
 **VIII 1913** — P. Brämer ogłasza sprzedaż twarogu. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
+
+**II 1913** — Do szkoły powołano nauczyciela Drawerta. [225](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_044_168290/page/n5/mode/2up)
 
 **X 1914** — Cztery numery w centrali Domslaff, w tym kupiec Freundlich. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
 
@@ -1989,6 +2001,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 222. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
    S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+223. [Rudolf Hundt, Geologische Beobachtungen aus der Umgegend von Preußisch Friedland, „Schriften der Naturforschenden Gesellschaft in Danzig”, t. 13](https://archive.org/details/schriftende1319111914natu/page/n422/mode/2up) · DE  
+   S. 147: moreny czołowe koło Krummensee. S. 149–151: lista skamieniałości z miejscami znalezienia. — Odczyt ze skanu · XII 2026
+
+224. [„Danziger Zeitung” nr 17043, 28 IV 1888, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up) · DE  
+   Zapowiedź generalnej wizytacji kościołów i szkół w diecezji chojnickiej, 12–25 VI: „22. in Krummensee und Breitenfelde”. — Odczyt ze skanu · XII 2026
+
+225. [„Die Presse” (Toruń) nr 44, 21 II 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_044_168290/page/n5/mode/2up) · DE  
+   „Der Schulamtsanwärter Drawert ist nach Krummensee bei Domslaff berufen”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
