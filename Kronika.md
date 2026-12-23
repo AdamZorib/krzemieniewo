@@ -72,7 +72,7 @@ O dwóch z nich mówi zachowany spis ordynacji ze Stolp, dzisiejszego Słupska. 
 
 Pozycje 54 i 64 w druku z 1913 r. Nazwę wsi zapisano jako Crummenseh. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
-W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+W Krzemieniewie od drugiej połowy XVI wieku działał zbór protestancki. W 1653 roku podczas wizytacji odnotowano już tylko luteran. Czy pierwsza świątynia ewangelicka stała w miejscu wcześniejszej katolickiej? Badacze nie są zgodni. Ksiądz Paweł Panske wymienił w 1925 roku Kromżę, czyli Krzemieniewo, wśród zborów założonych „na świeżym korzeniu”, a więc bez starszego kościoła katolickiego. Dowodów dla tej wsi nie podał. [234](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Dzisiejsze ściany pochodzą z późniejszych faz budowy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 W 1578 roku Krzemieniewo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [222](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Krummensee do katolickiego dekanatu w Czarnem. W 1653 roku wizytator nie zostawił o nim osobnego opisu. Wpisał go tylko na wspólną listę kościołów protestanckich, razem z Raciniewem, Olszanowem i Gockowem. Zbór „w Krumse” uznał za istniejący nieprawnie. [232](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) W rejestrze podatkowym z 1682 roku Krummensee jest wsią szlachecką. Zestawił to w 1938 roku Ernst Bahr. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
@@ -321,6 +321,8 @@ Agencję prowadził nauczyciel. W grudniu 1892 roku donoszono, że w jego rodz
 ### Dwie strony i jeszcze dwie
 
 1 grudnia 1885 roku spisano oddzielnie gminę wiejską i obszar dworski, czyli majątek. W pierwszej jednostce mieszkało 279 osób, w drugiej 262. Razem 541 osób w 106 gospodarstwach domowych. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Pięć lat później proporcje się odwróciły. We wsi były 262 osoby, a przy dworze 269. Katolików zapisano trzydziestu, z tego czternastu przy dworze. W 1885 roku było ich tam troje. We wsi mieszkało jeszcze dziewięcioro Żydów. [233](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ![Gmina wiejska, numer 46](assets/spis160.jpg)
 
@@ -1021,6 +1023,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
 
 **1890** — Książka o robotnikach sezonowych: z majątku Krzemieniewo osiem osób wyjeżdża „na saksy”, z gminy jedna. [229](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+**1 XII 1890** — Spis: 262 osoby we wsi i 269 przy dworze. [233](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 **VI 1891** — Handlarz Beer Freundlich kupuje na licytacji 440 mórg w Breitenfelder Remmen. [159](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
 
@@ -2053,6 +2057,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 232. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
    Pelplin 1880, s. 333–334, „Kościół w Krummensee”. Autor powołuje się na dziekana Mikołaja z 1410 roku, spis z 1617 roku i wizytację Trebnica z 1653 roku. — Odczyt ze skanu · XII 2026
+
+233. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 181. Krummensee, wieś i obwód dworski. Liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+234. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   1925, s. 22–23. Autor nie podaje dowodów dla poszczególnych wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
