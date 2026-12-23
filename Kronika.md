@@ -46,7 +46,7 @@ W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu
 
 Jednego z tych ludzi znamy z imienia. W dzień Wszystkich Świętych 1402 roku dwie grzywny z kasy zakonu dostał Johan von Crommenshe z okręgu człuchowskiego. Powodu nie zapisano. [218](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=207)
 
-Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Krzemieniewa nie podaje i my ich nie znamy. [163](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Krzemieniewa nie podaje i my ich nie znamy. [163](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 ![Koniec dokumentu](assets/p152.jpg)
 
@@ -98,6 +98,8 @@ Poziome rygle i ukośne zastrzały najlepiej widać od tej strony. Zdjęcie MOs
 
 W drugiej połowie XVI wieku J. Kleist posiadał tu 40 włók. Późniejszy właściciel z tej rodziny, Egidiusz, uwolnił z poddaństwa miejscowego chłopa Marundę za 55 talarów. Tyle podaje Wiktor Zybajło. W jego opisie dzierżawca płacił 20 talarów czynszu rocznie oraz oddawał drób. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
+Osobno chłopi odrabiali pańszczyznę, czyli pracę na polach dworu. W tygodniu wypadał dzień pracy konnej i pięć dni ręcznej. W żniwa angażowano również rodzinę. Zybajło pisze o dwóch pomocnikach, gmina o dwóch osobach razem. Zybajło i gmina podają po trzy talary od gospodarza, artykuł w „Kawalierze” dwa. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
+
 W rejestrze poborowym z 1570 roku wieś nazywa się Krommesehe. Szlachcic Jan Kleist, po łacinie Joannes, zapłacił podatek od 38 osiadłych łanów, dwóch zagrodników, jednego rzemieślnika i młyna o jednym kole. Od łanu płacono 20 groszy, od młyńskiego koła 24. Rejestr wymienia też kościół i cztery łany, z których dwa stały puste. Najpewniej były to grunty kościelne. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 Był tu również młyn, „w którym tnie się drewno”, czyli tartak. Nikt w nim nie mieszkał, a należało do niego pół łanu. Zaraz po nim zapisano Łukasza i Gerharda Manteufflów, którzy wpłacili 6 groszy. Może płacili właśnie za tartak, ale rejestr nie mówi tego wprost. Cała wieś dała 26 florenów i 20 groszy. Rachunek się zgadza, jeśli liczyć 30 groszy na floren. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
@@ -110,13 +112,11 @@ Wpis Krommesehe w wydaniu z 1911 r. Obok młyna zbożowego wymieniono tartak. [1
 
 Młyn wrócił w aktach sądowych z 1623 roku. W Chojnicach sądzono wtedy za czary Barbarę, córkę nieżyjącego już Hansa Blingkrähe, dawnego młynarza „na młynie krummenseeńskim”. Najpewniej chodzi o Krzemieniewo, choć akta nie podają, gdzie młyn stał. Barbara mieszkała wcześniej w Czarnem i w Debrznie, a w Chojnicach była żoną sługi miejskiego Petera Splittstoßera. Obciążył ją parobek, który potem to odwołał, a na torturach znów oskarżał. Ją także torturowano. 13 października 1623 roku skazano ją na śmierć w ogniu i wyrok wykonano. [217](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=129)
 
-Inaczej rozliczano pańszczyznę. W tygodniu wypadał dzień pracy konnej i pięć dni ręcznej. W żniwa angażowano również rodzinę. Zybajło pisze o dwóch pomocnikach, gmina o dwóch osobach razem. Zybajło i gmina podają po trzy talary od gospodarza, artykuł w „Kawalierze” dwa. Kwotę warto sprawdzić w inwentarzu. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [1](https://czarne.pl/solestwo-krzemieniewo.html) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14)
-
 ### Dorpowscy i Kleistowie pod jednym adresem
 
-Klucz do pozornej sprzeczności kryje się w podziale dóbr na części A i B. Dionizy Dorpowski, królewski poczmistrz, kupił w 1767 roku część A. Friedrich Wilhelm von Kleist zachował część B. W 1772 roku przeszła na jego synów Wilhelma Franza i Karla Friedricha. Zabezpieczone na majątku prawa miały także kobiety i dzieci, w tym żona Dorpowskiego z siedmiorgiem dzieci. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
+W XVIII wieku Krzemieniewo miało naraz dwóch właścicieli, Dorpowskiego i Kleista. Dobra były podzielone na części A i B. Dionizy Dorpowski, królewski poczmistrz, kupił w 1767 roku część A. Friedrich Wilhelm von Kleist zachował część B. W 1772 roku przeszła na jego synów Wilhelma Franza i Karla Friedricha. Zabezpieczone na majątku prawa miały także kobiety i dzieci, w tym żona Dorpowskiego z siedmiorgiem dzieci. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
 
-Kim był Dorpowski? Pruska lista właścicieli z 1774 roku zapisuje go jako Dionysa, lat 41, dawnego polskiego pułkownika. Mieszkał w Krzemieniewie. Rok później miał synów Karla Friedricha, lat 7, i Franza, lat 3. Młodszy to najpewniej późniejszy Franz Sigismund, ojciec dwóch generałów. Brat pułkownika, także Franz, dawny polski major, mieszkał w Dolgen na Pomorzu. Żona Dionizego nazywała się Anna Rosina z domu von Jagwitz. Księga hipoteczna wspomina o siedmiorgu ich dzieci. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
+Kim był Dorpowski? Pruska lista właścicieli z 1774 roku zapisuje go jako Dionysa, lat 41, dawnego polskiego pułkownika. Mieszkał w Krzemieniewie. Rok później miał synów Karla Friedricha, lat 7, i Franza, lat 3. Młodszy to najpewniej późniejszy Franz Sigismund, ojciec dwóch generałów. Brat pułkownika, także Franz, dawny polski major, mieszkał w Dolgen na Pomorzu. Żona Dionizego nazywała się Anna Rosina z domu von Jagwitz. [151](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26)
 
 ![Kleist i Dorpowski na liście z 1774 roku](assets/bar359.webp)
 
@@ -134,7 +134,7 @@ Przy jednym Petterze Pankeninie dopisano „Sr.”, przy drugim „Jr.”. Obu z
 
 ### Crummensee i zagadka Brunmunsie
 
-W alfabetycznym indeksie Reubena Drefsa warto wyszukać *Crummensee* w okręgu Hammerstein, powiat Schlochau. Pod tą nazwą znajdują się 34 wpisy z oznaczeniami 18113044, 6041, 30, 5. Dwa identyczne wiersze z nazwiskiem Klutsche mają w miejscu imienia znak zapytania. Nie da się na tej podstawie policzyć rodzin. [13](https://www.odessa3.org/collections/land/wprussia/) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [97](https://www.odessa3.org/collections/land/wprussia/link/kk-x.txt)
+W alfabetycznym indeksie Reubena Drefsa warto wyszukać *Crummensee* w okręgu Hammerstein, powiat Schlochau. Pod tą nazwą znajdują się 34 wpisy. Dwa identyczne wiersze z nazwiskiem Klutsche mają w miejscu imienia znak zapytania. Nie da się na tej podstawie policzyć rodzin. [13](https://www.odessa3.org/collections/land/wprussia/) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [97](https://www.odessa3.org/collections/land/wprussia/link/kk-x.txt)
 
 Mieszkańców policzył z odpisów tego samego katastru Georg Dabinnus. W całym Krzemieniewie było ich 160. Dorpowski miał 16 włók i mieszkał na miejscu z żoną, dwoma synami i czterema córkami. Do Kleista należało pięć włók. On mieszkał w Schönwerder, dzisiejszych Skowarnkach. [212](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
 
@@ -148,7 +148,7 @@ Zbieżność jest na tyle duża, że najpewniej chodzi o dwa opracowania danych
 
 Dionizy Dorpowski, dawny polski pułkownik, pełnił później urząd landrata chojnickiego. Zmarł 28 marca 1806 roku w Krzemieniewie. Miejscowe opracowania różnią się w sprawie wprowadzenia czynszu w zamian za pracę. Gmina przypisuje to Dionizemu, Zybajło majorowi Zygmuntowi. Artykuł w „Kawalierze” wskazuje dokładniej na Franciszka Zygmunta. Zybajło odnotował też uwłaszczenie w 1828 roku i dalsze ciężary gospodarzy. [10](https://de.wikipedia.org/wiki/Dionysius_von_Dorpowski) [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [1](https://czarne.pl/solestwo-krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
-Kilka miesięcy wcześniej, 7 grudnia 1805 roku o pierwszej w nocy, uciekł z Krzemieniewa myśliwy Friedrich Lütcke. Służył tu od wiosny. Pan von Dorpowsky zarzucił mu kradzieże i ogłosił list gończy. Opisał jasne włosy splecione w mały warkocz, nowy zielony surdut z białymi metalowymi guzikami i czarny trójgraniasty kapelusz. Podpisał się jako dziedzic, bez imienia, więc nie wiemy, czy był to Dionizy. [203](https://www.digitale-sammlungen.de/de/view/bsb10688010?page=28)
+Niecałe cztery miesiące przed śmiercią Dionizego, 7 grudnia 1805 roku o pierwszej w nocy, uciekł z Krzemieniewa myśliwy Friedrich Lütcke. Służył tu od wiosny. Pan von Dorpowsky zarzucił mu kradzieże i ogłosił list gończy. Opisał jasne włosy splecione w mały warkocz, nowy zielony surdut z białymi metalowymi guzikami i czarny trójgraniasty kapelusz. Podpisał się jako dziedzic, bez imienia, więc nie wiemy, czy był to Dionizy. [203](https://www.digitale-sammlungen.de/de/view/bsb10688010?page=28)
 
 W rodzinie Franza Sigismunda von Dorpowskiego i Henriette z domu von der Goltz urodzili się tu dwaj późniejsi generałowie pruscy. Karl Albrecht Hermann przyszedł na świat 9 grudnia 1804 roku. Do 21. pułku piechoty trafił w 1821 roku. Zmarł w Poczdamie w roku 1885. [6](https://bibliotekacyfrowa.eu/Content/3385/KAWALIERA%204%202010.pdf#page=14) [11](https://de.wikipedia.org/wiki/Karl_von_Dorpowski)
 
@@ -188,7 +188,7 @@ Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i
 
 W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie powiatowej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) Mniej więcej w tym samym czasie zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. W 1901 roku okręgiem Krummensee kierowali ludzie z sąsiednich wsi. Naczelnikiem mianowano Retzlaffa z Sokola, a zastępcą Klamrotha z Domisławia. [219](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
-Jesienią tego samego roku ogłoszono podział powiatu na okręgi stanu cywilnego. W nich miano zapisywać urodzenia, śluby i zgony. Okręg numer 8 nazwano Krummensee, ale urzędnikiem został baron von Ledebur z Breitenfelde. Należały do niego też Domslaff, Schönwerder i Eggebrechtsmühle. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+Jesienią 1874 roku ogłoszono podział powiatu na okręgi stanu cywilnego. W nich miano zapisywać urodzenia, śluby i zgony. Okręg numer 8 nazwano Krummensee, ale urzędnikiem został baron von Ledebur z Breitenfelde. Należały do niego też Domslaff, Schönwerder i Eggebrechtsmühle. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 ![Gospodarstwo nr 1 na licytacji](assets/licytacja46.jpg)
 
@@ -199,22 +199,6 @@ Sprzedaż prowadził sąd patrymonialny w Crummensee. [117](https://archive.org
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Crummensee* to w nim szlachecka wieś z dwoma folwarkami i luterańskim kościołem. Ma 30 dymów, czyli domów z paleniskiem. Kościół był filią parafii w Breitenfelde, dzisiejszym Sierpowie. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up)
 
 Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Kleist to najpewniej jeden z braci z części B, Wilhelm Franz albo Karl Friedrich. Który, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
-
-6 kwietnia 1829 roku rejencja w Kwidzynie uporządkowała parafię w Lędyczku. Krzemieniewo miało w niej kościół filialny, tak jak Sierpowo i Ostrza. Osobny dekret przypisał do Krzemieniewa jako gości wieś Schönwerder, tamtejszy młyn i królewską leśniczówkę. Wcześniej nie należały do żadnej parafii. Ustalono też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub z zapowiedziami 2 talary. Dekret mówi nawet o poczęstunku. Gdy pastor przyjeżdżał na pierwsze nabożeństwo, jego konie dostawały miarkę owsa, a parobek śniadanie. Gdy przyjeżdżał na drugie, jadł obiad we dworze, parobka karmiono, a dla koni były dwie miarki. Do budów kościelnych w Lędyczku właściciel Krzemieniewa dokładał 5 procent kosztów. [160](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
-
-Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy niej lata 1773 i 1810. To daty, pod którymi autor znalazł rodzinę w źródłach, a nie początek i koniec jej rządów. Potem herbarz zna ich już tylko w Dolgen koło Szczecinka, w 1836 i 1854 roku. Z ogłoszeń w dzienniku urzędowym wiemy jednak, że Krzemieniewo mieli jeszcze w styczniu 1830 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58) Z lat między nimi a Stendelem znamy troje właścicieli: von Rohra z 1848 roku, panią Werth sprzed 1858 roku i Grätzela, który wyjechał najpóźniej w 1857 roku. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up) [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
-
-W październiku 1823 roku dzierżawcy dla Krummensee szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski? Najpewniej to on był wtedy właścicielem. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696) Dwa spisy szlachty z XIX wieku wymieniają Hertzbergów przy Crummensee, ale żaden nie podaje roku. [204](https://www.digitale-sammlungen.de/de/view/bsb10013950?page=343) [205](https://www.digitale-sammlungen.de/de/view/bsb10428286?page=364)
-
-Hertzberg szukał dzierżawcy już trzy lata wcześniej, w 1820 roku. Pisał wtedy o łąkach zalewanych przez dziewięć śluz, o cegielni wypalającej trzy duże piece rocznie i o browarze urządzonym na nowo rok wcześniej. W 1829 roku na dobrach był już major von Dorpowski. Stany powiatu człuchowskiego wybrały go wtedy na deputowanego powiatowego. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
-
-Dorpowski miał też gorzelnię. W marcu 1829 roku szukał dla niej dzierżawcy, gorzelnika z dobrymi świadectwami, i obiecywał bardzo korzystne warunki. [210](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=196)
-
-W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano około 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
-
-W czerwcu 1834 roku majątek miał już dzierżawcę. Był nim Hackbart, który wyprzedawał w Crummensee woły, krowy, świnie i sprzęty. Bydło miało iść pod młotek 19 czerwca, reszta dzień później. Ogłoszenie podpisał sędzia dworski von Hellermann w Szczecinku. Kto był wtedy właścicielem, nie napisał. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
-
-Rok wcześniej dzierżawcą był Erdmann. W maju 1833 roku ogłosił, że 24 czerwca zacznie wyprzedawać bydło i sprzęty. Do kupienia był też prawie nowy aparat gorzelniczy. [200](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=305)
 
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -236,6 +220,24 @@ Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o
 
 W Krzemieniewie zmarł jeden z oficerów z tamtych lat, Wilhelm Splittgerber. Urodził się w Kołobrzegu w 1783 roku. W styczniu 1814 roku awansował ze starszego sierżanta na podporucznika, a w sierpniu 1815 roku odszedł z wojska. Zmarł w Krummensee 9 września 1852 roku. Kiedy tu zamieszkał i czym się zajmował, nie wiemy. [184](https://www.digitale-sammlungen.de/de/view/bsb11534569?page=408)
 
+### Hertzberg, Dorpowski i dzierżawcy, 1820–1834
+
+W 1820 roku dzierżawcy dla Krzemieniewa szukał hrabia von Hertzberg z Trabehn koło Szczecinka. Pisał o łąkach zalewanych przez dziewięć śluz, o cegielni wypalającej trzy duże piece rocznie i o browarze urządzonym na nowo rok wcześniej. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
+
+W październiku 1823 roku Hertzberg znów szukał dzierżawcy. Majątek był wolny od lata 1824 roku. Wysiewano tu około 300 szefli oziminy, a pola dworu były już oddzielone od chłopskich. Łąki nawadniało dziewięć śluz, choć wymagały naprawy. Do dzierżawy dodawano gorzelnię, cegielnię, rybołówstwo, polowanie i dwór z ogrodami. Dlaczego ogłoszenie podpisał Hertzberg, a nie Dorpowski? Najpewniej to on był wtedy właścicielem. [178](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=696) Dwa spisy szlachty z XIX wieku wymieniają Hertzbergów przy Crummensee, ale żaden nie podaje roku. [204](https://www.digitale-sammlungen.de/de/view/bsb10013950?page=343) [205](https://www.digitale-sammlungen.de/de/view/bsb10428286?page=364)
+
+W 1829 roku na dobrach był już major von Dorpowski. Stany powiatu człuchowskiego wybrały go wtedy na deputowanego powiatowego. [181](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=411)
+
+Dorpowski miał też gorzelnię. W marcu 1829 roku szukał dla niej dzierżawcy, gorzelnika z dobrymi świadectwami, i obiecywał bardzo korzystne warunki. [210](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=196)
+
+W styczniu 1830 roku właścicielem był nadal Dorpowski. Podpisał się w Crummensee jako major i właściciel dóbr. To najpewniej Franz Sigismund. Chciał oddać majątek w dzierżawę na 12 albo 15 lat, razem z folwarkiem Amalienruh, dzisiejszym Malinowem. Oba miejsca obsiewano około 500 szeflami oziminy i zbierano 150 fur siana. Cegielnia miała dobrą opinię, była też gorzelnia i rybołówstwo. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58)
+
+W 1833 roku dzierżawcą był Erdmann. W maju ogłosił, że 24 czerwca zacznie wyprzedawać bydło i sprzęty. Do kupienia był też prawie nowy aparat gorzelniczy. [200](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=305)
+
+Rok później majątek dzierżawił Hackbart. W czerwcu 1834 roku wyprzedawał w Crummensee woły, krowy, świnie i sprzęty. Bydło miało iść pod młotek 19 czerwca, reszta dzień później. Ogłoszenie podpisał sędzia dworski von Hellermann w Szczecinku. Kto był wtedy właścicielem, nie napisał. [180](https://www.digitale-sammlungen.de/de/view/bsb10795744?page=256)
+
+Jak długo Dorpowscy trzymali wieś? Herbarz Leopolda von Ledebura podaje przy niej lata 1773 i 1810. To daty, pod którymi autor znalazł rodzinę w źródłach, a nie początek i koniec jej rządów. Potem herbarz zna ich już tylko w Dolgen koło Szczecinka, w 1836 i 1854 roku. Z ogłoszeń w dzienniku urzędowym wiemy jednak, że Krzemieniewo mieli jeszcze w styczniu 1830 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb10795741?page=58) Z lat między nimi a Stendelem znamy troje właścicieli: von Rohra z 1848 roku, panią Werth sprzed 1858 roku i Grätzela, który wyjechał najpóźniej w 1857 roku. [155](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n189/mode/1up) [164](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) [175](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 ### Wieś, dwór i cegielnia
 
 W książce Jacobsona z 1868 roku zabudowania trzeba już rozdzielić według funkcji. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
@@ -247,6 +249,8 @@ Powierzchnię podano w morgach magdeburskich. Dla wsi 1859,57, dla majątku 395
 ![414 osób w głównym wierszu](assets/jacob221.jpg)
 
 Spośród 111 budynków 43 były mieszkalne. W osobnej pozycji cegielni widnieją dwa budynki, w tym jeden mieszkalny, oraz trzy osoby. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+
+We wsi i majątku Jacobson naliczył razem 414 osób, w tym 402 ewangelików i sześcioro katolików. Wyznania pozostałych sześciu osób ta część tabeli nie podaje. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Osobno, pod numerem 5, Jacobson ujął folwark Amalienruh, dzisiejsze Malinowo. Było tam dziewięć budynków, w tym cztery mieszkalne, i 72 osoby, 71 ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Krzemieniewie. Wieś z majątkiem, cegielnia i folwark dają razem 489 osób. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
@@ -262,17 +266,17 @@ Ze zwierząt gospodarskich urząd pisał o owcach. 28 grudnia 1843 roku z powod
 
 Od cegielni wzięło nazwę jezioro Ziegeleisee. Opis rybactwa z lat 1890–1891 daje mu 4 hektary i 5 metrów głębokości. Brzegi były strome, trzciny mało, dno twarde i nierówne. Żyły tu szczupaki, okonie, liny, płocie i uklejki. [122](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131/mode/1up)
 
-W głównym wierszu było 402 ewangelików i sześcioro katolików. Dla pozostałych sześciu osób ta część tabeli nie daje podstawy do określenia wyznania. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
-
 ### Pierwsze organy
 
-W 1827 roku Krzemieniewo i Sierpowo weszły w skład ewangelickiej parafii w Lędyczku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) Jesienią 1866 roku jej pastorem został Gustav Daniel Natango Hartwich, wcześniej rektor w Mewe, dzisiejszym Gniewie. [185](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) W 1871 roku ze zborem w Krzemieniewie związano na stałe również ewangelików ze Skowarnek. Dwa lata później odnowiono wnętrze. Stendell, patron kościoła, dał cały materiał, a Holtz ze Skowarnek 50 talarów. Resztę pokryła gmina kościelna, sięgając także po około 200 talarów z majątku kościoła. Patron i gmina sprawili przy tym za 380 talarów pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+W 1827 roku Krzemieniewo i Sierpowo weszły w skład ewangelickiej parafii w Lędyczku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) 6 kwietnia 1829 roku rejencja, czyli urząd okręgu w Kwidzynie, uporządkowała tę parafię. Krzemieniewo miało w niej kościół filialny, tak jak Sierpowo i Ostrza. Osobny dekret przypisał do Krzemieniewa jako gości wieś Schönwerder, tamtejszy młyn i królewską leśniczówkę. Wcześniej nie należały do żadnej parafii. Ustalono też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub z zapowiedziami 2 talary. Dekret mówi nawet o poczęstunku. Gdy pastor przyjeżdżał na pierwsze nabożeństwo, jego konie dostawały miarkę owsa, a parobek śniadanie. Gdy przyjeżdżał na drugie, jadł obiad we dworze, parobka karmiono, a dla koni były dwie miarki. Do budów kościelnych w Lędyczku właściciel Krzemieniewa dokładał 5 procent kosztów. [160](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
+
+Jesienią 1866 roku pastorem w Lędyczku został Gustav Daniel Natango Hartwich, wcześniej rektor w Mewe, dzisiejszym Gniewie. [185](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) W 1871 roku ze zborem w Krzemieniewie związano na stałe również ewangelików ze Skowarnek. Dwa lata później odnowiono wnętrze. Stendell, patron kościoła, dał cały materiał, a Holtz ze Skowarnek 50 talarów. Resztę pokryła gmina kościelna, sięgając także po około 200 talarów z majątku kościoła. Patron i gmina sprawili przy tym za 380 talarów pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 ![Trzy okna](assets/foto8.webp)
 
 Zbliżenie ściany ryglowej. Zdjęcie MOs810, Wikimedia Commons, CC BY-SA 4.0. [33](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo).JPG)
 
-Harnoch powiązał instrument z remontem w 1873 roku. Katalog elbląskiej firmy Augusta Terletzkiego podaje 1875 rok i osiem głosów. W inwentarzu zabytków z 1887 roku pojawiają się także dwa dzwony i mosiężna misa chrzcielna o średnicy pół metra. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+Agathon Harnoch, autor kroniki kościołów ewangelickich z 1890 roku, powiązał organy z remontem w 1873 roku. Katalog elbląskiej firmy Augusta Terletzkiego podaje 1875 rok i osiem głosów. W inwentarzu zabytków z 1887 roku pojawiają się także dwa dzwony i mosiężna misa chrzcielna o średnicy pół metra. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 W marcu 1881 roku szukano nowego kantora i nauczyciela wyznania ewangelickiego. Umiejętność gry na organach była warunkiem. Świadectwa należało posłać do zarządu dworu. [118](https://archive.org/details/pbc.gda.pl.Nr_10_75280/page/n7/mode/1up)
 
@@ -296,13 +300,13 @@ Wyroby Johanna Senkpiela odebrane przez zakład w Królewcu. [101](https://arch
 
 1 czerwca 1884 roku otwarto w Crummensee agencję pocztową. W dni powszednie wóz wyjeżdżał z Hammerstein, dzisiejszego Czarnego, o dziewiątej i był na miejscu o 10.35. Wracał o pierwszej. W niedziele listonosz szedł pieszo. Wyruszał o 8.45, docierał o 11.15, a o 12.30 ruszał z powrotem. Drogę oceniono na dwanaście kilometrów. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up)
 
+W tym samym 1884 roku, 13 września, przy agencji uruchomiono telegraf. [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up)
+
 Agencja przetrwała szesnaście lat. Z końcem kwietnia 1900 roku ją zamknięto. Został punkt pomocniczy poczty z telegrafem. [211](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=175)
 
 ![Rozkład kursów poczty](assets/poczta84.jpg)
 
 Osobno dni powszednie i niedziele, kiedy listonosz szedł pieszo. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up)
-
-Jeszcze tego samego roku, 13 września, przy agencji uruchomiono telegraf. [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up)
 
 ![Telegraf w Crummensee](assets/tel84.jpg)
 
@@ -773,7 +777,7 @@ W marcu 2002 roku na dole strony „Dziennika Człuchowskiego” znalazła się
 
 ### Zawody na wodzie i na lądzie
 
-Po zwycięstwie w 2000 roku Krzemieniewo gościło następny turniej. W lipcu 2001 roku Rafał Żarnowski wygrał łowienie ryb w stawie, Alicja Gorgol rzut piłką lekarską, a Andrzej Broniewicz podnoszenie ciężarka i pchnięcie kulą. Wygrali zawodnicy Nadziejewa przed Wyczechami i gospodarzami. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+W 2000 roku Krzemieniewo wygrało turniej wsi, dlatego rok później było jego gospodarzem. W lipcu 2001 roku Rafał Żarnowski wygrał łowienie ryb w stawie, Alicja Gorgol rzut piłką lekarską, a Andrzej Broniewicz podnoszenie ciężarka i pchnięcie kulą. Wygrali zawodnicy Nadziejewa przed Wyczechami i gospodarzami. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
 
 650 lat od nadania ziemi świętowano w 2004 roku. Podczas jarmarku i festiwalu wystąpiło 213 wykonawców w 15 zespołach. Pierwszą nagrodę zdobyły „Pomorzanki” z Czarnego. Dopiero w styczniu 2006 roku prasa informowała o formalnej zmianie rodzaju miejscowości z osady na wieś. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16) [71](https://bibliotekacyfrowa.eu/Content/78243/85388.pdf#page=9) [72](https://bibliotekacyfrowa.eu/Content/30991/34682-0001.pdf#page=8)
 
@@ -844,7 +848,7 @@ Strategia gminy, s. 12. Liczby dla Czarnego, Wyczech i Krzemieniewa zapisano ra
 
 ### Ostatni rok szkoły pod numerem 16
 
-We wrześniu 2014 roku do szkoły chodziło 67 uczniów i 11 przedszkolaków. W ostatnim roku szkolnym do klas I–VIII uczęszczało 28 dzieci, a do oddziału przedszkolnego siedmioro. W klasie czwartej było jedno dziecko. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [75](https://prk24.pl/92152372/szkola-podstawowa-w-krzemieniewie-w-gminie-czarne-ma-zostac-zlikwidowana) [77](https://weekendfm.pl/?n=125774&slug=szkoa-podstawowa-w-krzemieniewie-ostatecznie-zlikwidowana-placowka-bedzie-dziaac-tylko-do-konca-roku-szkolnego)
+Jeszcze we wrześniu 2014 roku szkoła miała 67 uczniów i 11 przedszkolaków. W ostatnim roku szkolnym do klas I–VIII uczęszczało 28 dzieci, a do oddziału przedszkolnego siedmioro. W klasie czwartej było jedno dziecko. [76](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf) [75](https://prk24.pl/92152372/szkola-podstawowa-w-krzemieniewie-w-gminie-czarne-ma-zostac-zlikwidowana) [77](https://weekendfm.pl/?n=125774&slug=szkoa-podstawowa-w-krzemieniewie-ostatecznie-zlikwidowana-placowka-bedzie-dziaac-tylko-do-konca-roku-szkolnego)
 
 ![Jak zmieniały się roczniki](assets/uch2.jpg)
 
@@ -870,7 +874,7 @@ W lipcu powołano zespół do opracowania koncepcji wykorzystania budynku i ha
 
 ### Trzy tysiące na ryby
 
-W grudniowym planie funduszu sołeckiego Krzemieniewa zapisano 45 402,62 zł. Na liście są m.in. dokończenie chodnika, ławki, kosze, siatki do piłkochwytów, remont remizy oraz 3000 zł na zarybienie stawu. Dokument podaje plan po zmianach. Faktycznie poniesione koszty pokaże rozliczenie. [81](https://bip.czarne.pl/pobierz/14108#page=7)
+W planie funduszu sołeckiego z grudnia 2026 roku Krzemieniewo miało 45 402,62 zł. Na liście są m.in. dokończenie chodnika, ławki, kosze, siatki do piłkochwytów, remont remizy oraz 3000 zł na zarybienie stawu. Dokument podaje plan po zmianach. Faktycznie poniesione koszty pokaże rozliczenie. [81](https://bip.czarne.pl/pobierz/14108#page=7)
 
 ![Początek wykazu sołectwa](assets/bud7.jpg)
 
