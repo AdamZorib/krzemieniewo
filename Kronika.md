@@ -152,6 +152,10 @@ Adolf Karl Julius, urodzony 11 września 1811 roku, uczył się w korpusach kad
 
 Po jego śmierci „Posener Zeitung” streściła całą służbę. Do 16. pułku piechoty wstąpił w lipcu 1829 roku. W wojnie z Austrią dowodził 56. pułkiem. Podczas bitwy pod Königgrätz, przy szturmie na Problus, został postrzelony w udo. Zmarł w Berlinie 17 września 1895 roku, sześć dni po osiemdziesiątych czwartych urodzinach. [99](https://archive.org/details/jbc.bj.uj.edu.pl.0433_NDIGCZAS040439_106787939/page/n0/mode/1up)
 
+Wojskowy spis generałów pozwala prześledzić obie kariery. Karl był od 1859 roku komendantem Stralsundu nad Bałtykiem. W 1863 roku odszedł na emeryturę jako pułkownik. Wrócił w 1870 roku, gdy Prusy walczyły z Francją, i kierował obozem jeńców. Stopień generała dostał dopiero w 1872 roku. Spis kładzie jego urodziny na październik 1803 roku, a nie na grudzień 1804. Która data jest dobra, nie wiemy. [214](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=572)
+
+Adolf przez trzy lata mierzył grunty do melioracji w Prusach Wschodnich i na Pomorzu. W 1856 roku został dyrektorem szkoły kadetów w Wahlstatt, dziś to Legnickie Pole. Generałem był od 1866 roku. [214](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=572)
+
 ![Generał urodzony w Crummensee](assets/dorp95.jpg)
 
 Gazeta z Poznania podaje dzień i miejsce urodzenia oraz przebieg służby. [99](https://archive.org/details/jbc.bj.uj.edu.pl.0433_NDIGCZAS040439_106787939/page/n0/mode/1up)
@@ -327,6 +331,8 @@ Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/
 W szkolnym roczniku z 1887 roku jedna klasa liczyła aż 104 dzieci. Jedynym wymienionym nauczycielem był Albert Steinhaus. Urodzony 6 kwietnia 1860 roku, ukończył w 1880 roku seminarium nauczycielskie w Debrznie, ówczesnym Preußisch Friedland. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
 W listopadzie 1883 roku nauczyciel Steinhaus z Krummensee został też urzędnikiem stanu cywilnego. Zastąpił właściciela Breitenfelde, dzisiejszego Sierpowa, von Bendę. Jego zastępcą był nauczyciel Hinz z Breitenfelde. Imienia Steinhausa ogłoszenie nie podaje. To najpewniej Albert. [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+20 października 1897 roku król przyznał order domowy Hohenzollernów Mallonnowi, emerytowanemu nauczycielowi z Krummensee. Na tej samej stronie spisu są sami nauczyciele. Kiedy uczył i jak miał na imię, spis nie podaje. [215](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171)
 
 W 1911 roku gdański almanach szkolny umieścił Krummensee wśród szkół z dwiema siłami nauczycielskimi. Nazwisk nie podał. Nie wiemy, kiedy przybył drugi nauczyciel ani kiedy go zabrakło. [144](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
@@ -938,6 +944,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1858** — Książka adresowa: 463 mieszkańców, właściciel Stendel. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
+**1859** — Karl von Dorpowski, urodzony we wsi, zostaje komendantem Stralsundu. [214](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=572)
+
 **VII 1863** — Chłop Carl Mix chce postawić piec do wypalania cegły. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up)
 
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
@@ -975,6 +983,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1892** — Tyfus w domu nauczyciela. Pocztę przeniesiono. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_288_246048/page/n2/mode/1up)
 
 **16 VI 1897** — Umiera Wilhelm Stendell. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up)
+
+**20 X 1897** — Order dla emerytowanego nauczyciela Mallonna. [215](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171)
 
 **4 V 1898** — Amalienruh staje się osobnym obszarem dworskim. [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up)
 
@@ -1934,6 +1944,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 213. [Königlich privilegirte Berlinische Zeitung, 1 IV 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17) · DE  
    Odezwa z powiatu człuchowskiego z 26 III 1848 r. Wśród podpisów „v. Rohr”, bez nazwy majątku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+214. [Die Generale der Chur-Brandenburgischen und Königlich Preußischen Armeen, 1895](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=572) · DE  
+   Nr 1175 (S. 546–547): Karl von Dorpowski. Nr 905: Adolf, obraz 435. Miejsce urodzenia obu: Crummensee. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+215. [Königlich preussische Ordensliste, dodatek za rok 1897/98](https://www.digitale-sammlungen.de/de/view/bsb11853328?page=171) · DE  
+   „Mallonn, emerit. Schullehrer zu Krummensee, Kr. Schlochau”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
