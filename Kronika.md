@@ -603,6 +603,8 @@ Nr 39 i przypis u dołu strony. 98 gospodarstw domowych. Wśród mieszkańców
 
 W 1933 roku gmina liczyła 427 mieszkańców, w 1939 roku 428. Na początku 1945 roku do okręgu urzędowego Krummensee należały też Domisław, Sierpowo i Sokole. Mieszkańcy tych wsi mieli sąd w Czarnem, samo Krzemieniewo w Debrznie. [42](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [44](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
+Gmina miała przed wojną 1498 hektarów i 97 gospodarstw domowych. Dziesięciu gospodarzy uprawiało od dwudziestu do stu hektarów. Osobne nazwy nosiły Amalienruh, Birkenbusch i Lindenhof. Tak opisuje wieś książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. [274](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck)
+
 ![Krummensee na arkuszu Ruthenberg](assets/mapa.webp)
 
 Napis Gut oznacza majątek na północ od stawu. Większy obszar i cztery punkty do obejrzenia w części „Mapa”. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
@@ -2325,6 +2327,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 273. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+274. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck) · DE  
+   Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Krummensee: obszar gminy, większe gospodarstwa, osady. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
