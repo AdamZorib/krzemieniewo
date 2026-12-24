@@ -206,6 +206,8 @@ W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem mi
 
 Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. Kleist”. Pułkownik to najpewniej Dionizy Dorpowski, właściciel części A. Kleist to najpewniej jeden z braci z części B, Wilhelm Franz albo Karl Friedrich. Który, nie wiemy. [149](https://archive.org/details/10000859bsb/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [7](https://v-kleist.com/FG/urkunden/u0621a.htm)
 
+Podzielony majątek widać też na mapie z lat 1796–1802. We wsi są trzy małe kwadraty, najpewniej podwórza dworskie. Dwa folwarki, o których pisze Goldbeck, mają tu nazwy: *Amalienruh*, dzisiejsze Malinowo, i *Henriettenthal*. Tego drugiego nie spotkaliśmy w późniejszych spisach. Nad rzeką stoi litera Z. Tak oznaczano najpewniej cegielnię. [270](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Zobacz mapę nałożoną na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#krzemieniewo).
+
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 Dwie następne książki pokazują większą wieś. Leksykon Huhna, w tomie z 1846 roku, podaje majątek z cegielnią, 45 domów i 280 mieszkańców. Książka adresowa Prus Zachodnich z 1858 roku liczy dobra, wieś i cegielnię razem: 463 osoby. Właściciel nazywa się w niej Stendel. To najpewniej późniejszy patron kościoła, Wilhelm Stendell, albo ktoś z jego rodziny. Ewangelicy należeli do parafii w Lędyczku, katolicy do Uniechowa. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
@@ -2303,6 +2305,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 269. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+270. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
