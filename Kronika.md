@@ -262,9 +262,9 @@ Powierzchnię podano w morgach magdeburskich. Dla wsi 1859,57, dla majątku 395
 
 Spośród 111 budynków 43 były mieszkalne. W osobnej pozycji cegielni widnieją dwa budynki, w tym jeden mieszkalny, oraz trzy osoby. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
-We wsi i majątku Jacobson naliczył razem 414 osób, w tym 402 ewangelików i sześcioro katolików. Wyznania pozostałych sześciu osób ta część tabeli nie podaje. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+We wsi i majątku Jacobson podał razem 414 osób, w tym 402 ewangelików i sześcioro katolików. Wyznania pozostałych sześciu osób ta część tabeli nie podaje. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Osobno, pod numerem 5, Jacobson ujął folwark Amalienruh, dzisiejsze Malinowo. Było tam dziewięć budynków, w tym cztery mieszkalne, i 72 osoby, 71 ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Krzemieniewie. Wieś z majątkiem, cegielnia i folwark dają razem 489 osób. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
+Osobno, pod numerem 5, Jacobson ujął folwark Amalienruh, dzisiejsze Malinowo. Było tam dziewięć budynków, w tym cztery mieszkalne, i 72 osoby, 71 ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Krzemieniewie. Wieś z majątkiem, cegielnia i folwark dają razem 489 osób. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) W grudniu 1867 roku spis naliczył 574 osoby, a cztery lata później 491. Ubyło ludzi na ziemi dworskiej, ale dlaczego, spis nie mówi. [275](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 Jeszcze jeden wiersz, z numerem 125, dotyczy leśniczówki Heinriettenthal. Podlegała policyjnie dobrom Krummensee. Stały tam dwa budynki, w tym jeden dom, i mieszkały trzy osoby. Razem z nimi byłoby 492. Do szkoły w Krzemieniewie przypisano też Skowarnki, czyli Adl. Schönwerder, ze 129 mieszkańcami, i tamtejszy młyn z dwunastoma. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
@@ -1324,7 +1324,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1822 | 209 | Rok wydania. Majątek główny 204, cegielnia 5. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) Atlas podaje te 204 osoby pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
 | 1846 | 280 | Rok wydania leksykonu Huhna. Majątek z cegielnią, 45 domów. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) |
 | 1858 | 463 | Rok wydania książki adresowej. Dobra, wieś i cegielnia razem. [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
-| 1868 | 489 | Rok wydania. Wieś z majątkiem 414, cegielnia 3, Amalienruh 72. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) |
+| przed 1867 | 489 | Wieś z majątkiem 414, cegielnia 3, Amalienruh 72. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) |
+| 1867 | 574 | Gmina 252, obszar dworski 322. [275](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 491 | 51 domów. Gmina 238, obszar dworski 253, w tym 72 osoby w Amalienruh. [275](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 541 | Gmina 279, obszar dworski 262. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 531 | Gmina 262, obszar dworski 269. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) |
 | 1895 | 533 | Gmina 283, obszar dworski 250. [263](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
@@ -2332,6 +2334,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 274. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Krummensee: obszar gminy, większe gospodarstwa, osady. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+275. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 51, i s. 488–489, nr 135 „Krummensee”: gmina 238 osób, obszar dworski 253, razem 51 domów; w 1867 roku 252 i 322 osoby. Obszar dworski stoi na obrazie 502. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
