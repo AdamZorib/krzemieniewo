@@ -208,6 +208,8 @@ Patronat i sąd należały do dwóch osób: „der Obrist v. Dorpowski und v. K
 
 Podzielony majątek widać też na mapie z lat 1796–1802. We wsi są trzy małe kwadraty, najpewniej podwórza dworskie. Dwa folwarki, o których pisze Goldbeck, mają tu nazwy: *Amalienruh*, dzisiejsze Malinowo, i *Henriettenthal*. Tego drugiego nie spotkaliśmy w późniejszych spisach. Nad rzeką stoi litera Z. Tak oznaczano najpewniej cegielnię. [270](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Zobacz mapę nałożoną na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#krzemieniewo).
 
+Domysł potwierdza następna mapa. Na arkuszu sztabowym, do którego teren mierzono w 1874 roku, w tym samym miejscu, przy jeziorku nad Szczyrą, wydrukowano skrót *Zgl.*, od *Ziegelei*, cegielnia. Zgadza się też nazwa jeziora, zapisana pod koniec XIX wieku: Ziegeleisee. Z dwóch dawnych folwarków mapa zna już tylko Amalienruh. [273](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#krzemieniewo).
+
 Słownik Mützella z 1822 roku liczy już ludzi. W majątku głównym było 204 mieszkańców, a w dworskiej cegielni pięciu. Razem to 209. Atlas podaje te same 204 osoby pod rokiem 1818 i dodaje 37 dymów. [150](https://archive.org/details/10000947bsb/page/n28/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 Dwie następne książki pokazują większą wieś. Leksykon Huhna, w tomie z 1846 roku, podaje majątek z cegielnią, 45 domów i 280 mieszkańców. Książka adresowa Prus Zachodnich z 1858 roku liczy dobra, wieś i cegielnię razem: 463 osoby. Właściciel nazywa się w niej Stendel. To najpewniej późniejszy patron kościoła, Wilhelm Stendell, albo ktoś z jego rodziny. Ewangelicy należeli do parafii w Lędyczku, katolicy do Uniechowa. [153](https://archive.org/details/11121974bsb/page/n899/mode/1up) [154](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
@@ -2320,6 +2322,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 272. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Debrzno (0200)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+273. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
