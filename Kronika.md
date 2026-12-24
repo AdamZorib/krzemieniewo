@@ -629,6 +629,8 @@ Bundesarchiv odnotowuje deportację do getta warszawskiego pod datą 2 kwietnia 
 
 Radzieckie studium wojskowe z 1960 roku wymienia Krummensee przy natarciu 19. Armii. Po dwóch dniach walk, pod koniec 25 lutego, jej oddziały doszły do linii prowadzącej spod Człuchowa przez Krummensee do Prützenwalde. Posunęły się o 20–25 kilometrów i zostały daleko za własnym korpusem pancernym. Studium nie opisuje walki o wieś. Nie mówi też nic o mieszkańcach ani o zniszczeniach. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
+Ten sam dzień podał w lutym 1970 roku „Głos Słupski”. W jego kalendarzu zajęcia miejscowości Krzemieniewo stoi pod datą 25 lutego 1945 roku, obok Domisławia i Bińcza. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
 ## 1945–1989 · Kromża, Krzemieniewo i sąsiednie Malinowo
 
 W wykazie z 1947 roku Krzemieniewo ma numer 306. Obok nazwy wydrukowano dopełniacz i przymiotnik „krzemieniewski”, dalej powiat człuchowski i dawną nazwę Krummensee. Ale w poprzednim numerze tego samego dziennika, z 28 kwietnia 1947 roku, wieś nazywa się jeszcze Kromża, a przymiotnik brzmi „kromeski”. [152](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Urząd wydrukował więc obie nazwy jedną po drugiej. Amalienruh, późniejsze Malinowo, miało się wtedy nazywać Skrzeszewo. [152](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [1](https://czarne.pl/solestwo-krzemieniewo.html)
@@ -754,6 +756,12 @@ W listopadzie 1971 roku Kazimierz Czerwiec, ślusarz i traktorzysta z PGR Krzemi
 PGR oddał na dom kultury budynek mieszkalny. Młodzież obiecała pomóc przy remoncie, gospodarstwo dawało maszyny. Rada w Sierpowie nie miała jednak pieniędzy i sprawa stanęła. [241](https://bibliotekacyfrowa.eu/Content/71381/PDF/77434.pdf#page=7)
 
 Latem 1973 roku młodzież z miejscowego koła założyła kwietniki przed budynkiem dyrekcji PGR i postawiła tam ławki. [242](https://bibliotekacyfrowa.eu/Content/72916/PDF/78752.pdf#page=3)
+
+### Kto zatruł jezioro
+
+W ostatnią sobotę maja 1973 roku ktoś zobaczył na brzegu Jeziora Krzemieniewskiego tysiące śniętych ryb. Jezioro leży w lesie i miało pięć hektarów. W poniedziałek przyjechała milicja i sanepid z Człuchowa. Cała powierzchnia była biała od rybich brzuchów, ucierpiały też rośliny. Kanał prowadzi stąd do sąsiedniego, większego jeziora, więc zaczęto pilnować, żeby zatruta woda tam nie spłynęła.
+
+Kilkanaście dni wcześniej jezioro dostali w użytkowanie wędkarze z Czarnego. Kto je zatruł? Śledczy podejrzewali dwie rzeczy. Robotnicy leśni pryskali wtedy w pobliżu drzewa, a samolot opryskiwał rzepak i pilot mógł wylać resztę chemikaliów do wody. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72683) Dalszego ciągu w gazecie nie znaleźliśmy.
 
 ### Szkoła potrzebuje dziesięciu milionów
 
@@ -1162,6 +1170,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 II 1945** — Radziecka 19. Armia dochodzi do linii przez Krummensee. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
+**25 II 1945** — Zajęcie wsi według kalendarza z „Głosu Słupskiego”. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
 **III 1947** — Młyn elektryczny w wykazie zakładów przejmowanych przez państwo. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n60/mode/1up)
 
 **1947** — Krzemieniewo w dwóch urzędowych wykazach. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
@@ -1201,6 +1211,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 XI 1971** — Radny z Krzemieniewa pisze w gazecie, że młodzi wyjeżdżają, bo we wsi nie ma nawet świetlicy. [241](https://bibliotekacyfrowa.eu/Content/71381/PDF/77434.pdf#page=7)
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**26 V 1973** — W Jeziorze Krzemieniewskim giną wszystkie ryby. Podejrzewano opryski lasu albo rzepaku. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72683)
 
 **1974** — Parafia w Krzemieniewie z siedzibą w Bińczu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
@@ -2278,6 +2290,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 266. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 70: zasiewy i zwierzęta w gromadzie Sierpowo. — Odczyt ze skanu · XII 2026
+
+267. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Krzemieniewo pod datą 25 lutego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+268. [„Głos Słupski”, To się nazywa: przestępstwo](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72683) · PL  
+   31 V 1973, nr 151, s. 6. Zatrucie Jeziora Krzemieniewskiego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
