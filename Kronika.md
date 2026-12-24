@@ -1423,6 +1423,8 @@ Zdjęcia sprzed i po rozbudowie szkoły pomogłyby ustalić, które części bu
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#krzemieniewo)
+
 Dotknij punktu na mapie, aby poznać jego związek z historią Krzemieniewa. Możesz przełączać polskie i niemieckie podpisy.
 
 ### Krzemieniewo (Krummensee)
