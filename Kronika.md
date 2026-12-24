@@ -657,6 +657,8 @@ W opisie z programu na lata 2015–2018 mowa o około 60 mogiłach bez nagrob
 
 W rejestrze z 1570 roku wieś zapisano jako Krommesehe. [143](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) W XIX wieku pojawiała się po polsku forma Krumza. Formy Kromża użył w 1925 roku ksiądz Paul Panske, pisząc o dziejach reformacji w tych stronach. Tę samą nazwę gmina podaje jako przejściową po wojnie, a Krzemieniewo wiąże z okólnikiem z 1946 roku. Dwa dokumenty z 1947 roku pozwalają sprawdzić nazwę w urzędowym druku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [1](https://czarne.pl/solestwo-krzemieniewo.html) [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5) [55](https://monitorpolski.gov.pl/M1947111000001.pdf#page=7)
 
+Krumza trafiła nawet na mapę. W 1920 roku wojskowi z Poznania wydali polską mapę Pomorza ze skorowidzem. Przy Krummensee stoi tam Krumza, wydrukowana tłusto, jak wszystkie nazwy z mapy. [265](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+
 ![Numer 306](assets/gm5.jpg)
 
 Szczeciński Dziennik Wojewódzki, s. 261. Sąsiedni wiersz 305 to Krzywa Wieś w powiecie złotowskim, dawniej Krummenfliess. [54](https://jbc.bj.uj.edu.pl/Content/673435/0008_NDIGCZAS038538_106406089.pdf#page=5)
@@ -734,6 +736,10 @@ W 1968 roku Państwowe Gospodarstwo Rolne Krzemieniewo szukało dwóch rodzin d
 Wiosną 1969 roku w PGR Krzemieniewo budowano magazyny suszarni zielonek, w której suszono skoszoną trawę i lucernę na paszę. Pracowały tam brygady przedsiębiorstwa budowlanego z Człuchowa. W kwietniu gazeta wydrukowała zdjęcie z tej budowy. [238](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
 W 1970 roku Krzemieniewo liczyło według gminy 448 mieszkańców. Na początku tej dekady 1028 hektarów gruntów ornych użytkował PGR, 157 hektarów rolnicy indywidualni. We wsi działały sklep GS i klub „Ruch”, po południowej stronie żwirownia. [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+Pola Krzemieniewa należały do lepszych w okolicy. Z 1185 hektarów 340 miało w 1970 roku klasę III, której w pobliskich wsiach bywało bardzo mało. Rolnicy mieli z tego 36 hektarów, resztę gospodarstwo państwowe. [266](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+Co na nich siano? Rocznik podaje to dla całej gromady Sierpowo. W 1966 roku pszenica zajmowała tu 6,8 procent zasiewów, cztery lata później już 17,4 procent. Udział żyta spadł z 24,2 do 19,4 procent. Bydła przybyło z 1566 do 2373 sztuk, a koni ubyło z 272 do 224. [266](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 ### Najlepszy kombajnista województwa
 
@@ -1187,6 +1193,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1968** — PGR zatrudnia rodziny do pracy przy bydle. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
 
 **1970** — W opisie gminy wieś ma 448 mieszkańców. [1](https://czarne.pl/solestwo-krzemieniewo.html)
+
+**1970** — Z 1185 hektarów ziemi ornej 340 ma klasę III. Rolnicy uprawiają 157 hektarów. [266](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **IV 1971** — Roman Kułak z miejscowego PGR zostaje najlepszym kombajnistą województwa. [240](https://bibliotekacyfrowa.eu/Content/71016/PDF/77195.pdf#page=3)
 
@@ -2264,6 +2272,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 264. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
    Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Krummsee (Kromszie), 18 łanów. — Odczyt ze skanu · XII 2026
+
+265. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 133. Krummensee: „Krumza, Krummensee”. — Odczyt ze skanu · XII 2026
+
+266. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 70: zasiewy i zwierzęta w gromadzie Sierpowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
