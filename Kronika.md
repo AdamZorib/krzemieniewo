@@ -741,6 +741,10 @@ W 1968 roku Państwowe Gospodarstwo Rolne Krzemieniewo szukało dwóch rodzin d
 
 Wiosną 1969 roku w PGR Krzemieniewo budowano magazyny suszarni zielonek, w której suszono skoszoną trawę i lucernę na paszę. Pracowały tam brygady przedsiębiorstwa budowlanego z Człuchowa. W kwietniu gazeta wydrukowała zdjęcie z tej budowy. [238](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
+Siedemnaście lat później gospodarstwo miało już osobny zespół obór na północ od wsi. Największa miała kształt litery H. Dalej, przy drodze, mapa z 1986 roku podpisuje mieszalnię pasz. [271](https://www.geoportal.gov.pl/pl/dane/mapy/) [Po oborach został zarośnięty prostokąt](https://adamzorib.github.io/czarne/rok-1986.html#krzemieniewo).
+
+Po wodę trzeba było sięgnąć bardzo głęboko. Pierwszą studnię PGR, na 125 metrów, wywiercono w 1968 roku. Druga, z 1973 roku, ma 129 metrów. Głębszej nie znaleźliśmy w żadnej wsi, która ma swoją kronikę w tej serii. [272](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
+
 W 1970 roku Krzemieniewo liczyło według gminy 448 mieszkańców. Na początku tej dekady 1028 hektarów gruntów ornych użytkował PGR, 157 hektarów rolnicy indywidualni. We wsi działały sklep GS i klub „Ruch”, po południowej stronie żwirownia. [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
 Pola Krzemieniewa należały do lepszych w okolicy. Z 1185 hektarów 340 miało w 1970 roku klasę III, której w pobliskich wsiach bywało bardzo mało. Rolnicy mieli z tego 36 hektarów, resztę gospodarstwo państwowe. [266](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
@@ -1205,6 +1209,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1966** — Przedszkole PGR nagrodzone w wojewódzkim konkursie. [237](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2)
 
 **1968** — PGR zatrudnia rodziny do pracy przy bydle. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
+
+**1968** — Pierwsza studnia PGR, 125 metrów. [272](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
 
 **1970** — W opisie gminy wieś ma 448 mieszkańców. [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
@@ -2308,6 +2314,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 270. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+271. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Krzemieniewo](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+272. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Debrzno (0200)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
