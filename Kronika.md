@@ -20,6 +20,8 @@ Pozycje od 114. W rubrykach obok miejscowości podano rodzaj i chronologię zn
 
 Gmina wywodzi osadę z czasów książąt pomorskich. Wiktor Zybajło uważał, że Krzyżacy założyli wieś od podstaw. Najpewniejsza data dotyczy czynności prawnej. Dokument z 1354 roku pozwala wskazać wystawcę, odbiorcę, obszar i warunki nadania. [1](https://czarne.pl/solestwo-krzemieniewo.html) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+O czasach książęcych wiadomo tyle: do początku XIV wieku okolicą zarządzał najpewniej kasztelan ze Szczytna. Zakon zajął Pomorze w 1309 roku, a w 1312 odkupił prawa do jego okręgu. [269](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) W wydanych dokumentach z tamtych lat nie znaleźliśmy nazwy Krzemieniewa ani żadnej z sąsiednich wsi. Szczegóły są na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ### Człuchów, 15 listopada 1354
 
 Winrich von Kniprode nadał Hermanowi Schutsakowi i jego spadkobiercom ziemię na prawie chełmińskim. Do 64 włók wliczono jeziora. W zamian posiadacz miał stawać do służby wojskowej w zbroi i uczestniczyć w budowie, naprawianiu oraz burzeniu umocnień. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
@@ -2298,6 +2300,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 268. [„Głos Słupski”, To się nazywa: przestępstwo](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72683) · PL  
    31 V 1973, nr 151, s. 6. Zatrucie Jeziora Krzemieniewskiego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+269. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
