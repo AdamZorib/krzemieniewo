@@ -1469,7 +1469,7 @@ Od tej miejscowości pochodzi tytuł arkusza 2368, który obejmuje również Krz
 
 Na zachód od Wyczech. Drużyna Nadziejewa zwyciężyła w turnieju zorganizowanym w Krzemieniewie w 2001 roku. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
 
-**Kroniki okolicy** [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Kijno](https://adamzorib.github.io/kijno/) · [Sokole](https://adamzorib.github.io/sokole/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Kijno](https://adamzorib.github.io/kijno/) · [Sokole](https://adamzorib.github.io/sokole/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Od rozwidlenia do majątku
 
