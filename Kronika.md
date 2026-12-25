@@ -222,7 +222,7 @@ Wykaz z 1789 roku, s. 31. Nagłówek tabeli i wiersz wsi. W ostatniej kolumni
 
 ### Wojsko w okolicy, 1807 i 1813
 
-W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [171](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez [Człuchów](https://adamzorib.github.io/czluchow/) i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [171](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
 Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Krzemieniewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
 
