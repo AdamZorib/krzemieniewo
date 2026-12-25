@@ -1118,13 +1118,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 IX 1887** — Sejmik daje pieniądze na nową studnię, najpewniej przy szkole. [260](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2)
 
-**22 X 1888** — Zabójstwo mieszkanki Krummensee na drodze z jarmarku. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690457/page/n2/mode/1up)
-
 **22 VI 1888** — Zapowiedziana wizytacja kościoła i szkoły. [224](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
-**1 V 1889** — W jeziorze koło Skowarnek znaleziono ciało robotnika Bösego. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
+**22 X 1888** — Zabójstwo mieszkanki Krummensee na drodze z jarmarku. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690457/page/n2/mode/1up)
 
 **14 II 1889** — Stendell na sześć tygodni zastępuje landrata w Człuchowie. [261](https://bibliotekacyfrowa.eu/Content/84927/91881.pdf#page=2)
+
+**1 V 1889** — W jeziorze koło Skowarnek znaleziono ciało robotnika Bösego. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
 
 **V 1890** — Wyrok na muszkietera Schmidta z Krummensee. [148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.122.8971749/page/n1/mode/1up)
 
@@ -1160,9 +1160,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1912** — Dobra przejmuje Büttner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
 
-**VIII 1913** — P. Brämer ogłasza sprzedaż twarogu. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
-
 **II 1913** — Do szkoły powołano nauczyciela Drawerta. [225](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_044_168290/page/n5/mode/2up)
+
+**VIII 1913** — P. Brämer ogłasza sprzedaż twarogu. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
 
 **X 1914** — Cztery numery w centrali Domslaff, w tym kupiec Freundlich. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
 
@@ -1266,9 +1266,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 2001** — Gotowa dokumentacja sali i zapowiedź przetargu. [93](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
 
-**1 III 2002** — Informacja o utworzeniu koła ZMW. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
-
 **II 2002** — Koniec remontu dachu kościoła. Wcześniej jego ciężar rozpychał ściany. [246](https://bibliotekacyfrowa.eu/Content/67390/PDF/74115.pdf#page=2)
+
+**1 III 2002** — Informacja o utworzeniu koła ZMW. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
 
 **2004** — Festiwal na 650-lecie. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16)
 
@@ -1286,9 +1286,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 2006** — Mikołajkowa Spartakiada w szkole, jedyna w województwie. [253](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12)
 
-**21 XI 2007** — Statut sołectwa wymienia sześć miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
-
 **VIII 2007** — Z kranów leci woda koloru herbaty. [255](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
+
+**21 XI 2007** — Statut sołectwa wymienia sześć miejscowości. [95](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=44)
 
 **XI 2007** — Sześćdziesiąt lat od poświęcenia kościoła. Nowy obraz i okolicznościowy stempel pocztowy. [257](https://bibliotekacyfrowa.eu/Content/82272/89396.pdf#page=10)
 
