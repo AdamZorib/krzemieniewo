@@ -550,7 +550,7 @@ Zostaje 108 wpisów: 56 o rannych, 24 o zaginionych i 28 o śmierci. To nie 
 | Karl Schauland | 5 XI 1914 | 14. pułk piechoty. Poległ. |
 | August Fehrmann | 8 XI 1914 | 31. rezerwowy pułk piechoty. Zmarł z ran 21 IX 1914. |
 | Ernst Bartz | 10 XI 1914 | Podoficer, 4. oddział karabinów maszynowych. Poległ. |
-| Willy Panknin | 26 XI 1914 | 61. pułk piechoty. Poległ. |
+| Willy Panknin | 26 XI 1914 | 61. pułk piechoty. Poległ. Najpewniej pomyłka, zob. niżej. |
 | Reinhold Steinhaus | 31 III 1915 | 5. pułk grenadierów. Poległ. |
 | Richard Stern | 27 IV 1915 | Gefrajter, 54. pułk piechoty. Poległ. |
 | Albert Hörnke | 7 VII 1915 | Zapasowy pułk piechoty 41. dywizji. Śmiertelny wypadek. |
@@ -575,7 +575,7 @@ Zostaje 108 wpisów: 56 o rannych, 24 o zaginionych i 28 o śmierci. To nie 
 | Franz Bleck | 30 VIII 1918 | Zmarł z choroby. |
 | Gustav Janke | 1 XI 1918 | Zmarł z ran. |
 
-August Fehrmann był najpierw na liście zaginionych, wydanej 27 października 1914 roku. Niecałe dwa tygodnie później to sprostowano. W sprostowaniu napisano, że wcześniej podano go jako rannego. Takiego wpisu w indeksie nie znaleźliśmy. Zmarł 21 września w rezerwowym lazarecie polowym w Noyon we Francji i tam został pochowany. Otto Riebe był w październiku 1916 roku na liście lekko rannych, a w czerwcu 1917 roku na liście poległych. To najpewniej ten sam człowiek, choć łączą te wpisy tylko imię, nazwisko i wieś. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
+August Fehrmann był najpierw na liście zaginionych, wydanej 27 października 1914 roku. Niecałe dwa tygodnie później to sprostowano. W sprostowaniu napisano, że wcześniej podano go jako rannego. Takiego wpisu w indeksie nie znaleźliśmy. Zmarł 21 września w rezerwowym lazarecie polowym w Noyon we Francji i tam został pochowany. Otto Riebe był w październiku 1916 roku na liście lekko rannych, a w czerwcu 1917 roku na liście poległych. To najpewniej ten sam człowiek, choć łączą te wpisy tylko imię, nazwisko i wieś. Willy Panknin był w listopadzie 1914 roku wśród poległych, ale w lutym 1916 roku podano, że wrócił. Pułk i wieś są te same, więc wtedy najpewniej nie zginął. Willi Panknin z lipca 1917 roku to może ten sam człowiek. Richard Roeglin jest na trzech listach, za każdym razem z innym pułkiem. 25 października 1914 roku był wśród poległych, dziewięć dni później wśród rannych, a w grudniu 1915 roku wśród zmarłych z ran. To pomyłka albo różni ludzie. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 ![August Fehrmann, pochowany w Noyon](assets/strata14.webp)
 
@@ -1937,7 +1937,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Ogłoszenie 6, s. 303–304. Nowy urzędnik stanu cywilnego okręgu Krummensee i jego zastępca. — Odczyt ze skanu · XII 2026
 
 142. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
-   Wpisy z miejscowością Krummensee. Na skanach sprawdzono 32 ze 111, w tym wszystkie o śmierci. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Wpis Augusta Fehrmanna z listy z 8 listopada 1914 r.: https://des.genealogy.net/search/show/641674 — Odczyt ze skanu · XII 2026
+   Wpisy z miejscowością Krummensee. Na skanach sprawdzono 32 ze 111, w tym wszystkie o śmierci. Powrót Willy’ego Panknina i wpis rannego Richarda Roeglina znamy tylko z indeksu. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Wpis Augusta Fehrmanna z listy z 8 listopada 1914 r.: https://des.genealogy.net/search/show/641674 — Odczyt ze skanu · XII 2026
 
 143. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) · PL  
    Źródła dziejowe, t. XXIII, Warszawa 1911, s. 233, strona 253 pliku. Rejestr poborowy województwa pomorskiego z 1570 r., tekst łaciński. Hasło Krommesehe, w przypisie wydawcy Krumsee. Jagiellońska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
@@ -2108,7 +2108,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Ogłoszenie sądu w Człuchowie z 14 kwietnia 1870 r. o spółdzielni „Der Landverband”: w radzie nadzorczej od 1 stycznia 1870 r. Wilhelm Stendell, właściciel dóbr Crummensee. — Odczyt ze skanu · XII 2026
 
 199. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
-   S. 37–57. Poz. 451: W. Stendel, właściciel dóbr rycerskich, Crummensee, 2000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 451: W. Stendel, właściciel dóbr rycerskich, Crummensee, 2000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 200. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1833, dodatek, s. 171](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=305) · DE  
    Ogłoszenie dzierżawcy Erdmanna z 15 maja 1833 r.: „Crummensee zwischen Peterswalde und Hammerstein”. — Odczyt ze skanu · XII 2026
