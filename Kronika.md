@@ -783,7 +783,7 @@ Kilkanaście dni wcześniej jezioro dostali w użytkowanie wędkarze z Czarnego.
 
 W lutym 1986 roku koszt dokończenia rozbudowy szkoły szacowano na dziesięć milionów ówczesnych złotych. Z budżetu przyznano sześć. Resztę miały przynieść dobrowolne wpłaty. W czerwcu następnego roku po kolejnych opóźnieniach naczelnik wskazał nowy termin, październik. Zebrano mieszkańców Krzemieniewa, Domisławia i Sierpowa. Zadeklarowali prace warte około trzech milionów. Do zakończenia robót potrzeba było wówczas ośmiu. [61](https://bibliotekacyfrowa.eu/Content/3565/Image001.pdf#page=11) [62](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
-Przygotowania zaczęły się trzy lata wcześniej. W lutym 1983 roku ogłoszono przetarg na kapitalny remont szkoły i dobudowanie dwóch klas. Całość wyceniano wtedy na pięć milionów złotych. W 1986 roku samo dokończenie robót miało kosztować dwa razy tyle. [243](https://bibliotekacyfrowa.eu/Content/3764/Image001.pdf#page=9)
+Przygotowania zaczęły się jeszcze wcześniej. W lutym 1983 roku ogłoszono przetarg na kapitalny remont szkoły i dobudowanie dwóch klas. Całość wyceniano wtedy na pięć milionów złotych. W 1986 roku samo dokończenie robót miało kosztować dwa razy tyle. [243](https://bibliotekacyfrowa.eu/Content/3764/Image001.pdf#page=9)
 
 W maju 1989 roku gazeta pisała, że w całej gminie Czarne tylko szkołę w Krzemieniewie można pokazać bez wstydu. [244](https://bibliotekacyfrowa.eu/Content/3998/Image001.pdf#page=4)
 
@@ -809,7 +809,7 @@ Wojewódzki wykaz dróg, pozycje 7 i 9. Obok zapisano też dojazd do Lędyczka 
 
 ### Gdzie mieszkał proboszcz
 
-Kościół poświęcono 18 czerwca 1947 roku. W 1974 roku powstała parafia w Krzemieniewie z siedzibą w Bińczu. Od 1980 roku nosiła nazwę Bińcze, a kościół w Krzemieniewie był filialny. W grudniu 1988 roku ustanowiono tutaj samodzielny wikariat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+Kościół poświęcono 18 czerwca 1947 roku. 25 stycznia 1974 roku powstała parafia Krzemieniewo z siedzibą w Bińczu. Parafialny był kościół w Krzemieniewie. 13 września 1980 roku zmieniono jej nazwę na Bińcze. Odtąd parafialny był kościół w Bińczu, a w Krzemieniewie filialny. W grudniu 1988 roku ustanowiono tutaj samodzielny wikariat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 Dzisiejszą parafię Chrystusa Króla Wszechświata ustanowiono 4 sierpnia 1989 roku. Pierwszym proboszczem był ks. Stanisław Niewiński. Parafia obejmuje również kościół w Sierpowie i kaplicę w Domisławiu, poświęconą 25 listopada 1991 roku. [26](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
