@@ -264,7 +264,7 @@ Powierzchnię podano w morgach magdeburskich. Dla wsi 1859,57, dla majątku 395
 
 Spośród 111 budynków 43 były mieszkalne. W osobnej pozycji cegielni widnieją dwa budynki, w tym jeden mieszkalny, oraz trzy osoby. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
-We wsi i majątku Jacobson podał razem 414 osób, w tym 402 ewangelików i sześcioro katolików. Wyznania pozostałych sześciu osób ta część tabeli nie podaje. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+We wsi i majątku Jacobson podał razem 414 osób ze spisu z 3 grudnia 1864 roku, w tym 402 ewangelików i sześcioro katolików. Wyznania pozostałych sześciu osób ta część tabeli nie podaje. W spisie z 1885 roku jest już osobna rubryka dla ludności żydowskiej. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Osobno, pod numerem 5, Jacobson ujął folwark Amalienruh, dzisiejsze Malinowo. Było tam dziewięć budynków, w tym cztery mieszkalne, i 72 osoby, 71 ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Krzemieniewie. Wieś z majątkiem, cegielnia i folwark dają razem 489 osób. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220) W grudniu 1867 roku spis naliczył 574 osoby, a cztery lata później 491. Ubyło ludzi na ziemi dworskiej, ale dlaczego, spis nie mówi. [275](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
@@ -360,7 +360,9 @@ Część mieszkańców powiatu spędzała lato setki kilometrów od domu. Jeźdz
 
 Wyjazdy zaczynały się 1 kwietnia. Grupa zbierała się na stacji kolejowej. Na wspólnie wynajętych wozach drabiniastych jechały ciężkie drewniane skrzynie i grube pierzyny dziewcząt, a obok nich lżejsze kosze i kufry mężczyzn. Podróżowano wagonami czwartej klasy, przez Berlin. Na miejscu czekał dom noclegowy, który nazywano koszarami. W tym, który Kaerger opisał dokładnie, było żelazne łóżko z siennikiem i wełniany koc. [230](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=52)
 
-Pracowano od piątej rano do siódmej wieczorem, z dwiema godzinami przerw. Przez 34 tygodnie dziewczyna mogła zarobić około 397 marek, a mężczyzna około 541. Do domu przywożono zwykle 150 marek oszczędności. Dziewczęta oszczędzały więcej niż mężczyźni, choć zarabiały mniej. Kto z Krzemieniewa wyjeżdżał, nie wiemy, bo tabela podaje same liczby. [230](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=52)
+Pracowano od piątej rano do siódmej wieczorem, z dwiema godzinami przerw. Przez 34 tygodnie dziewczyna mogła zarobić około 397 marek, a mężczyzna około 541. Do domu przywożono zwykle 150 marek oszczędności. Dziewczęta oszczędzały więcej niż mężczyźni, choć zarabiały mniej. Kto z Krzemieniewa wyjeżdżał, nie wiemy, bo tabela podaje same liczby. [230](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=52)
+
+Niektórzy wyjeżdżali na zawsze. Heinrich Adolph Gustav Steffen urodził się w Breitenfelde, dzisiejszym [Sierpowie](https://adamzorib.github.io/sierpowo/), i dzierżawił młyn. Ostatnio mieszkał w Krummensee. W 1871 roku wyjechał do Ameryki. Ostatni pewny ślad po nim był z Rockwell w Teksasie. We wrześniu 1899 roku, na prośbę jego syna Paula, szewca z Jastrowia, sąd w Debrznie wezwał zaginionego, żeby się odezwał. Dał mu czas do 11 lipca 1900 roku. Potem miał uznać go za zmarłego. Czy Steffen się zgłosił, nie wiemy. [298](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9)
 
 ### Szkoła Alberta Steinhausa
 
@@ -391,6 +393,8 @@ Przy pozycji 23 obok Steinhausa figurują pastor Müller z Lędyczka i właśc
 ### Pięć teczek jednej szkoły
 
 Kto stawał przy tablicy przed Albertem Steinhausem? W Pile najstarszą teczkę opisano po prostu *Schule in Krummensee*. Ma numer 5602 i obejmuje lata 1809–1898. Rocznik z nazwiskiem Steinhausa przypada na ostatnie lata tego okresu. To przydatny punkt wyjścia, kiedy na odwrocie klasowego zdjęcia ocalała tylko niemiecka nazwa wsi. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
+
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Crummensee”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [216](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Większość tych szkół leżała w powiecie człuchowskim. Książkę zamówił też Lesse, naczelnik tego powiatu. [297](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33)
 
 Osobną historię mają szkolne budynki. Przebieg prac może dać się odtworzyć z dwóch następujących po sobie teczek budowlanych. Pierwsza, 5603, obejmuje lata 1893–1901, a druga, 5604, zaczyna się w 1901 roku i sięga 1941. Rok 1900 podany w opracowaniu Zybajły wypada w zakresie dat pierwszej z nich. [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
@@ -428,7 +432,9 @@ Książka adresowa z 1885 roku zapisała przy dobrach Stendella gorzelnię i c
 
 W lutym 1889 roku Stendell przez sześć tygodni zastępował landrata. Kersten wyjechał na urlop, a obowiązki przejął gospodarz z Krzemieniewa, wybrany wcześniej na deputowanego powiatu. [261](https://bibliotekacyfrowa.eu/Content/84927/91881.pdf#page=2) Miał wtedy 72 lata.
 
-Konie hodowano też poza dworem. W listopadzie 1887 roku komisja oglądała w powiecie jedenaście prywatnych ogierów, które miały kryć cudze klacze. Ogier Heinricha Dogsa z Krzemieniewa dostał trzecią, najniższą klasę, ale został dopuszczony. Dwa inne odrzucono. [262](https://bibliotekacyfrowa.eu/Content/84438/90235.pdf#page=3)
+Konie hodowano też poza dworem. W listopadzie 1887 roku komisja oglądała w powiecie jedenaście prywatnych ogierów, które miały kryć cudze klacze. Ogier Heinricha Dogsa z Krzemieniewa dostał trzecią, najniższą klasę, ale został dopuszczony. Dwa inne odrzucono. [262](https://bibliotekacyfrowa.eu/Content/84438/90235.pdf#page=3)
+
+Gospodarze z Krummensee mieli też prawo paść zwierzęta w lasach królewskich. W kwietniu 1887 roku urząd ogłosił, że to prawo zostanie wykupione. Kto miał w tej sprawie coś do powiedzenia, musiał się zgłosić do 1 lipca. To samo dotyczyło gospodarzy z Breitenfelde, miasta [Lędyczek](https://adamzorib.github.io/ledyczek/) i dworu albo młyna w Schönwerder, dzisiejszych Skowarnkach. Ile gospodarze dostali, ogłoszenie nie podaje. [299](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 Zmarł 16 czerwca 1897 roku o szóstej po południu. W 1891 roku jego dobra liczyły według wykazu 1022 hektary. W 1906 roku jako właścicielkę zapisano Emmę Stendell. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
@@ -457,8 +463,6 @@ Ta sama książka wymienia w wykazie rolników Emmę Stendell w dobrach Krumme
 ## 1900–1945 · Od szkolnego wykazu do księgi pamięci
 
 Budynek szkolny datuje się na rok 1900. O samej szkole można opowiedzieć znacznie dłuższą historię. W archiwum w Pile zachowało się pięć teczek. Najwcześniejsza zaczyna się w 1809 roku, ostatnia sięga roku 1943. Daty graniczne akt nie wyznaczają początku ani końca nauki we wsi. [5](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [37](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
-
-W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Crummensee”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [216](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 ### Gmina i majątek w 1910 roku
 
@@ -512,7 +516,7 @@ Ogłoszenie z 26 kwietnia 1911 roku. Crummensee to dawna pisownia niemieckiej n
 
 Pod koniec sierpnia 1912 roku berlińska gazeta podała, że rodzina Stendell sprzedała Krummensee razem z folwarkiem Amalienruh. Było to około 3000 mórg za 1 115 000 marek. Nabywcy nie wymieniono. [277](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HHMA5J24MTGIMEXFYYWO6ZT2H72EVPF?issuepage=25) Według książki adresowej z 1903 roku oba majątki miały razem 1012 hektarów, czyli prawie 4000 mórg. [121](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
-W grudniu 1912 roku prasa podała, że Wilhelm Büttner sprzedał w Buchholz czterystumorgowe gospodarstwo za 200 tysięcy marek i przejmuje dobra Krummensee. Nazwisko zostało tu na dłużej. W wykazie z 1922 roku przy majątku liczącym 524 hektary figuruje Wilhelm Buettner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+Już 29 października 1912 roku berlińska gazeta pisała o „Büttnerze z Krummensee”. Sprzedał majątek Buchholz, dzisiejsze [Bukowo](https://adamzorib.github.io/bukowo/). Miał on 500 mórg i od stu lat należał do jego rodziny. [300](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) W grudniu inna gazeta podała mniejsze liczby. Według niej Wilhelm Büttner sprzedał w Buchholz czterystumorgowe gospodarstwo za 200 tysięcy marek i przejmuje dobra Krummensee. Nazwisko zostało tu na dłużej. W wykazie z 1922 roku przy majątku liczącym 524 hektary figuruje Wilhelm Buettner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 ![Zmiana właściciela w grudniu 1912 roku](assets/buettner12.jpg)
 
@@ -1148,6 +1152,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1868** — Ukazuje się informator z osobnym wpisem dla cegielni. [34](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=220)
 
+**1871** — Dzierżawca młyna Steffen wyjeżdża do Ameryki. Po latach szuka go sąd. [298](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9)
+
 **1871–1873** — Drenaż dóbr Breitenfelde i Crummensee w planach budżetu państwa. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 **1873–1875** — Remont wnętrza i pierwsze organy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
@@ -1167,6 +1173,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 IX 1884** — Uruchomienie telegrafu. [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up)
 
 **1885** — 541 osób w gminie i obszarze dworskim. [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+**23 IV 1887** — Urząd zapowiada wykup prawa wypasu w lasach królewskich. [299](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 **1887** — W szkolnym wykazie 104 uczniów i jeden nauczyciel. [36](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=91)
 
@@ -1216,6 +1224,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1912** — Rodzina Stendell sprzedaje Krummensee i Amalienruh. [277](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HHMA5J24MTGIMEXFYYWO6ZT2H72EVPF?issuepage=25)
 
+**29 X 1912** — Gazeta pisze już o „Büttnerze z Krummensee”. [300](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4)
+
 **XII 1912** — Dobra przejmuje Büttner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
 
 **1 II 1913** — Zapowiedziana sprzedaż ziemi Czeczynskiego w gospodzie Freundlicha. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=14)
@@ -1246,9 +1256,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 IV 1939** — Aleja lipowa, dąb i plac kościelny w Krzemieniewie trafiają na listę pomników przyrody. [228](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
 
-**25 II 1945** — Radziecka 19. Armia dochodzi do linii przez Krummensee. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
-
 **3 IV 1942** — Klara Gerwin z córką Hellą oraz Selma i Erna Bähr, wszystkie z Krzemieniewa, wywiezione do getta w Warszawie. [295](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html)
+
+**25 II 1945** — Radziecka 19. Armia dochodzi do linii przez Krummensee. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 **25 II 1945** — Zajęcie wsi według kalendarza z „Głosu Słupskiego”. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -2474,6 +2484,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 296. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
    Poz. 44 i 45: Henny i Edith Bähr, córki sióstr Freundlich. — Odczyt ze skanu · XII 2026
+
+297. [Kronika przypisywana Janowi z Pusilii, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33) · DE  
+   S. XXVII, przy Człuchowie: „Landrath Leße”. S. XXVIII–XXXI: szkoły wiejskie. — Tekst rozpoznany maszynowo · XII 2026
+
+298. [Deutscher Reichsanzeiger, 23 IX 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9) · DE  
+   S. 9, wezwanie sądu w Debrznie z 18 IX 1899 do zaginionego dzierżawcy młyna Heinricha Adolpha Gustava Steffena. — Odczyt ze skanu · XII 2026
+
+299. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
+   S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi gospodarzy z Krummensee i Breitenfelde. — Odczyt ze skanu · XII 2026
+
+300. [Berliner Börsen-Zeitung, 29 X 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) · DE  
+   S. 4: „Büttner aus Krummensee” sprzedaje majątek Buchholz. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
