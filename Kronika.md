@@ -767,7 +767,9 @@ W 1966 roku przedszkole PGR w Krzemieniewie dostało nagrodę w wojewódzkim kon
 
 W 1968 roku Państwowe Gospodarstwo Rolne Krzemieniewo szukało dwóch rodzin do pracy przy bydle i traktorzysty z uprawnieniami na kombajn oraz ciągnik DT. Od kandydatów do pracy w oborze wymagano przynajmniej dwóch lat praktyki. Zapewniano mieszkanie. Zachętą miały być też ośmioklasowa szkoła, przedszkole, sklep, przystanek PKS oraz gabinet lekarsko-dentystyczny. [60](https://bibliotekacyfrowa.eu/Content/68772/73294-0001.pdf#page=4)
 
-Wiosną 1969 roku w PGR Krzemieniewo budowano magazyny suszarni zielonek, w której suszono skoszoną trawę i lucernę na paszę. Pracowały tam brygady przedsiębiorstwa budowlanego z Człuchowa. W kwietniu gazeta wydrukowała zdjęcie z tej budowy. [238](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
+W sierpniu 1968 roku partyjna gazeta wyliczyła, które gospodarstwa państwowe w powiecie człuchowskim miały największy dochód w ostatnim roku gospodarczym. Trzy przekroczyły milion złotych. W Krzemieniewie dochód sięgnął prawie miliona złotych, podobnie jak w [Wyczechach](https://adamzorib.github.io/wyczechy/) i Kiełpinie. Jak go policzono, nie wyjaśniono. [284](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664)
+
+Wiosną 1969 roku w PGR Krzemieniewo budowano magazyny suszarni zielonek, w której suszono skoszoną trawę i lucernę na paszę. Pracowały tam brygady przedsiębiorstwa budowlanego z Człuchowa. W kwietniu gazeta wydrukowała zdjęcie z tej budowy. [238](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
 Siedemnaście lat później gospodarstwo miało już osobny zespół obór na północ od wsi. Największa miała kształt litery H. Dalej, przy drodze, mapa z 1986 roku podpisuje mieszalnię pasz. [271](https://www.geoportal.gov.pl/pl/dane/mapy/) [Po oborach został zarośnięty prostokąt](https://adamzorib.github.io/czarne/rok-1986.html#krzemieniewo).
 
@@ -791,7 +793,9 @@ W listopadzie 1971 roku Kazimierz Czerwiec, ślusarz i traktorzysta z PGR Krzemi
 
 PGR oddał na dom kultury budynek mieszkalny. Młodzież obiecała pomóc przy remoncie, gospodarstwo dawało maszyny. Rada w Sierpowie nie miała jednak pieniędzy i sprawa stanęła. [241](https://bibliotekacyfrowa.eu/Content/71381/PDF/77434.pdf#page=7)
 
-Latem 1973 roku młodzież z miejscowego koła założyła kwietniki przed budynkiem dyrekcji PGR i postawiła tam ławki. [242](https://bibliotekacyfrowa.eu/Content/72916/PDF/78752.pdf#page=3)
+30 stycznia 1972 roku w Szczecinku odbył się wojewódzki finał Olimpiady Wiedzy Rolniczej. Urządził ją Związek Młodzieży Wiejskiej dla młodych pracowników gospodarstw i przedsiębiorstw rolnych. W pierwszej szóstce była uczestniczka z PGR Krzemieniewo. [285](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71462)
+
+Latem 1973 roku młodzież z miejscowego koła założyła kwietniki przed budynkiem dyrekcji PGR i postawiła tam ławki. [242](https://bibliotekacyfrowa.eu/Content/72916/PDF/78752.pdf#page=3)
 
 ### Kto zatruł jezioro
 
@@ -901,13 +905,25 @@ Protestowali nauczyciele i rodzice z obu wsi. Burmistrz musiał z tego pomysłu 
 
 W marcu 2002 roku na dole strony „Dziennika Człuchowskiego” znalazła się krótka wiadomość o zebraniu założycielskim koła Związku Młodzieży Wiejskiej. Przyszło czterdzieści osób. Przewodniczącym wybrano Krzysztofa Pomorczaka z Krzemieniewa. Było to wówczas drugie koło w gminie. Organizatorzy chcieli przygotowywać dla młodzieży imprezy kulturalne i rozrywkowe. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
 
-W grudniu 2006 roku młodzież ze Związku Młodzieży Wiejskiej urządziła w szkole Mikołajkową Spartakiadę. W całym kraju było około trzydziestu takich zawodów, w województwie pomorskim tylko te. Czterdzieścioro dzieci startowało w jedenastu konkurencjach. Skakały w workach i układały litery z szarf, a nawet z samych siebie. Ministerstwo sportu dało na to dwanaście tysięcy złotych. [253](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12)
+Nazwisko przewodniczącego gazeta najpewniej przekręciła. W 2006 roku kołem kierował Krzysztof Popowniak. [286](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81623)
+
+W grudniu 2006 roku młodzież ze Związku Młodzieży Wiejskiej urządziła w szkole Mikołajkową Spartakiadę. W całym kraju było około trzydziestu takich zawodów, w województwie pomorskim tylko te. Czterdzieścioro dzieci startowało w jedenastu konkurencjach. Skakały w workach i układały litery z szarf, a nawet z samych siebie. Ministerstwo sportu dało na to dwanaście tysięcy złotych. [253](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12)
 
 ### Kury ze słomy i zabawy gospodyń
 
 W 2005 roku powstało na nowo Koło Gospodyń Wiejskich. Zaczęło się od spotkania w Czarnem, na które panie zaprosili dwaj radni. Rok później do koła należało jedenaście kobiet, a przewodniczyła mu Halina Adamczyk. Na zabawy zapraszały się nawzajem koła z Krzemieniewa, Wyczech i [Nadziejewa](https://adamzorib.github.io/nadziejewo/). Ta w lutym 2006 roku trwała w Krzemieniewie prawie do północy. Świetlicy od lat nie remontowano. Panie starały się o unijne pieniądze i chciały urządzić w niej kawiarenkę internetową, ale projekt odrzucono. [250](https://bibliotekacyfrowa.eu/Content/81572/89217.pdf#page=6)
 
 Przed Wielkanocą 2006 roku gospodynie sprzedawały w świetlicy własne ozdoby. Zaczęło się od jednej kartki, którą któraś z pań przyniosła na marcowe spotkanie. Potem były kury ze słomy, gniazdka z gałęzi brzozowych i pisanki. Na pierwszym niedzielnym kiermaszu zabrakło towaru. [251](https://bibliotekacyfrowa.eu/Content/81576/89221.pdf#page=5)
+
+### Żonaci przeciwko żonatym
+
+Latem 2006 roku Krzemieniewo otworzyło nowe boisko. Wcześniej wydzierżawiono pod nie dwa hektary. Gmina kupiła nawóz i trawę, bramę dała jednostka wojskowa, a przy robotach pomagała młodzież. Płyta miała 90 na 60 metrów. Dawniej w tym samym miejscu też było boisko. Grała na nim wiejska drużyna z klasy B. Opowiadał o tym radny Krzysztof Popowniak, przewodniczący koła Związku Młodzieży Wiejskiej. [286](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81623)
+
+Na otwarcie urządzono festyn. Żonaci z Krzemieniewa zagrali z żonatymi z [Wyczech](https://adamzorib.github.io/wyczechy/). Było 2:2, więc strzelano rzuty karne. Rozstrzygnął dopiero trzynasty. Krzemieniewo wygrało karne 4:3 i dostało puchar przewodniczącego rady gminy, Wyczechy dostały piłkę. Zabawa trwała do czwartej nad ranem. Dnia festynu gazeta nie podała. [286](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81623)
+
+W marcu 2007 roku wieś znowu miała drużynę w klasie B. Nazywała się ZMW Krzemień Krzemieniewo, od Związku Młodzieży Wiejskiej. Prezesem klubu był Popowniak. Mówił, że poprzednia drużyna grała w latach dziewięćdziesiątych i że chciano ją przywrócić. Grali głównie młodzi ze wsi. Kilku z nich występowało wcześniej w Koralu Dębnica. Pierwszy mecz, w [Bińczu](https://adamzorib.github.io/bincze/) z miejscową Skrą, skończył się wynikiem 2:2. [287](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046)
+
+Dwa lata później Krzemień grał w lidze powiatowej. W kwietniu 2009 roku tracił osiem punktów do prowadzącej drużyny ze Szczytna. [288](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82351) Kiedy przestał grać, nie wiemy.
 
 ### Zawody na wodzie i na lądzie
 
@@ -930,6 +946,16 @@ W lipcu 1994 roku Zarząd Gminy Czarne zaprosił wykonawców do składania ofer
 Latem 2007 roku z kranów w Krzemieniewie leciała woda koloru herbaty. Miała smak żelaza. Proboszcz mówił gazecie, że trwa to od roku. Żelaza było dwa razy więcej, niż dopuszczała norma, ale sanepid uznał, że zdrowiu to nie zagraża. Wodociąg miał ponad trzydzieści lat. Prowadziła go spółdzielnia mieszkaniowa „Nowość” z Kijna. Burmistrz proponował, żeby przejęła go gmina. [255](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
 
 Dwa tygodnie później odpowiedziała spółdzielnia. Jej przedstawicielka, Halina Wnuk, mówiła, że sieć płucze się w każdy poniedziałek, a skarg nie było. Przypuszczała, że zażelaziony jest tylko odcinek prowadzący do plebanii. [256](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3)
+
+### Trzydzieścioro dwoje dzieci na lekcjach
+
+W lutym 2007 roku gazeta opisała dzień sportu w szkole w Krzemieniewie. Przyjechały Paulina Dębska i Marta Plewa, które skakały o tyczce w kadrze Polski. Zaprosił je radny Krzysztof Popowniak. [289](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82038)
+
+W marcu 2009 roku gazeta podała, że dziewczęta z tej szkoły wygrały mistrzostwa powiatu w mini siatkówce. Grało siedem drużyn. W grupie Krzemieniewo przegrało z Rzeczenicą, ale w meczu o pierwsze miejsce ją pokonało. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347)
+
+Jesienią 2009 roku w szkole zabrakło uczniów. W środę 18 listopada na lekcje przyszło tylko 32 z 94 dzieci. W czwartej klasie nie było nikogo. Za zgodą kuratora lekcje na dwa dni odwołano. Gazeta pisała o grypie. Sanepid odpowiadał, że samej grypy zgłoszono niewiele, a dzieci miały głównie choroby do niej podobne. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465)
+
+W poniedziałek przyszło już 70 uczniów, we wtorek 74. Stracone lekcje miały być odrobione w dwie soboty. [292](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 ### Sześć nazw w jednym statucie
 
@@ -954,6 +980,8 @@ Plan pokazuje też, jak zmieniała się praca. Na koniec 2005 roku zarejestrowan
 Wiosną 1983 roku młodzież z Krzemieniewa doprowadziła wodę do świetlicy. Pisał o tym tygodnik „Zbliżenia”, wyliczając prace, które w całym województwie organizował Związek Socjalistycznej Młodzieży Polskiej. [220](http://bibliotekacyfrowa.eu/Content/1709/Image001.pdf#page=9)
 
 Strategia gminy z 2005 roku zapisała świetlicę w Krzemieniewie do kapitalnego remontu. Później centrum kultury zrealizowało tu projekt „Klub Animacji Społecznej”. Kosztował 872 500 zł, z czego 409 836 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia go razem z budową i rozbudową świetlic w innych wsiach. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
+
+W kwietniu 2010 roku budowę klubu dopiero zapowiadano. Miał mieć jedną dużą salę, trzy mniejsze i warsztaty, w których można by lepić z gliny. Starą świetlicę gmina chciała sprzedać. [293](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) W listopadzie tego samego roku nowy klub był już na liście lokali wyborczych. [294](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82661)
 
 W 2005 roku Krzemieniewo miało własną oczyszczalnię ścieków. Przyjmowała sto metrów sześciennych na dobę i pracowała na pełnej wydajności. Plan odnowy wsi z 2009 roku opisuje to inaczej. Wieś była częściowo skanalizowana, a ścieki miały oczyszczać przydomowe zbiorniki. [173](https://bip.czarne.pl/dokumenty/1610) W wykazie oczyszczalni z 2016 roku Krzemieniewa już nie ma. Kiedy zakład przestał działać, nie wiemy. [176](https://bip.czarne.pl/dokumenty/2096) [177](https://bip.czarne.pl/dokumenty/2813)
 
@@ -1314,9 +1342,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2005** — Na nowo powstaje Koło Gospodyń Wiejskich. [250](https://bibliotekacyfrowa.eu/Content/81572/89217.pdf#page=6)
 
+**lato 2006** — Otwarcie nowego boiska i mecz żonatych z Krzemieniewa i Wyczech. [286](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81623)
+
 **IX 2006** — Gminne dożynki w Krzemieniewie po suchym lecie. [252](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13)
 
 **XII 2006** — Mikołajkowa Spartakiada w szkole, jedyna w województwie. [253](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12)
+
+**III 2007** — Drużyna Krzemień Krzemieniewo gra pierwszy mecz w klasie B. [287](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046)
 
 **VIII 2007** — Z kranów leci woda koloru herbaty. [255](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
 
@@ -1327,6 +1359,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 XII 2008** — 574 mieszkańców i 47 bezrobotnych. [173](https://bip.czarne.pl/dokumenty/1610)
 
 **1998–2009** — Odbudowa kościoła. Proboszcz: „od fundamentów”. [259](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
+
+**18 XI 2009** — Do szkoły przychodzi 32 z 94 uczniów. Lekcje zawieszono na dwa dni. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465)
+
+**XI 2010** — Klub Animacji Społecznej w Krzemieniewie jest już lokalem wyborczym. [294](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82661)
 
 **31 III 2011** — Spis powszechny: 565 mieszkańców. [174](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -1451,7 +1487,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Ireneusz Witkowski** — Przewodniczący komisji budżetowej podczas debaty
 
-**Krzysztof Pomorczak** — Przewodniczący koła ZMW w 2002 roku
+**Krzysztof Pomorczak** — Przewodniczący koła ZMW w 2002 roku. Nazwisko najpewniej przekręcone w gazecie
 
 ### Gdzie szukać śladów rodziny?
 
@@ -2393,6 +2429,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 283. [Berliner Abendpost, 14 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RPGSQGMYBDAH7Y6FQJ6LLLCDP3GPSVSX?issuepage=4) · DE  
    S. 4, ogłoszenie nauczyciela Rekowa. W druku „Keumensee, Post Domslaff”. — Odczyt ze skanu · XII 2026
+
+284. [„Głos Koszaliński”, wyniki PGR w roku gospodarczym](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664) · PL  
+   8 VIII 1968, nr 190, s. 5. Dochody gospodarstw państwowych w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+285. [„Głos Koszaliński”, Finały Olimpiady Wiedzy Rolniczej](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71462) · PL  
+   31 I 1972, nr 31, s. 1–2. Lista sześciorga najlepszych w finale wojewódzkim w Szczecinku. — Tekst rozpoznany maszynowo · XII 2026
+
+286. [„Dziennik Człuchowski”, Żonaci przeciwko żonatym](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81623) · PL  
+   7 VII 2006, s. 13. Otwarcie nowego boiska w Krzemieniewie i mecz z Wyczechami. — Tekst rozpoznany maszynowo · XII 2026
+
+287. [„Dziennik Człuchowski”, Krzemień Krzemieniewo po pierwszym meczu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) · PL  
+   30 III 2007, s. 13. Nowa drużyna w klasie B. — Tekst rozpoznany maszynowo · XII 2026
+
+288. [„Dziennik Człuchowski”, Liga już gra](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82351) · PL  
+   24 IV 2009, s. 15. Wyniki i tabela piłkarskiej ligi powiatowej. — Tekst rozpoznany maszynowo · XII 2026
+
+289. [„Dziennik Człuchowski”, Jak Paulina i Marta](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82038) · PL  
+   2 II 2007, s. 11. Dzień sportu w szkole w Krzemieniewie. — Tekst rozpoznany maszynowo · XII 2026
+
+290. [„Dziennik Człuchowski”, Mistrzostwo powiatu dla Rzeczenicy](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347) · PL  
+   27 III 2009, s. 14. Turniej szkół podstawowych w mini siatkówce. — Tekst rozpoznany maszynowo · XII 2026
+
+291. [„Dziennik Człuchowski”, Zagrypione dzieci](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) · PL  
+   20 XI 2009, s. 1 i 4. Zawieszone lekcje w szkole w Krzemieniewie. — Tekst rozpoznany maszynowo · XII 2026
+
+292. [„Dziennik Człuchowski”, frekwencja w szkołach](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+   27 XI 2009, s. 3. Powrót uczniów do szkoły w Krzemieniewie. — Tekst rozpoznany maszynowo · XII 2026
+
+293. [„Dziennik Człuchowski”, plany budowy świetlic w gminie Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) · PL  
+   16 IV 2010, nr 15, s. 14. Klub Animacji Społecznej w Krzemieniewie przed budową. — Tekst rozpoznany maszynowo · XII 2026
+
+294. [„Dziennik Człuchowski”, wykaz lokali wyborczych](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82661) · PL  
+   19 XI 2010, nr 46, s. 13. Lokale w gminie Czarne na wybory samorządowe. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
