@@ -649,7 +649,9 @@ W książce telefonicznej Rzeszy z 1942 roku abonentów z Krummensee trzeba s
 
 Wśród żydowskich rodzin związanych z wsią była rodzina Freundlich. Klara Freundlich, po mężu Gerwin, urodziła się tu 20 lutego 1888 roku. Jej córka Hella również przyszła na świat w Krzemieniewie, 10 stycznia 1923 roku. Kolejne miejsca w ich biografii to Lędyczek, Neuendorf i getto warszawskie, dokąd zostały deportowane. Dokładne daty ich śmierci pozostają nieustalone. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
 
-Arthur Wohlgemuth urodził się tutaj 25 listopada 1920 roku. Franz-Josef Wittstamm przypuszcza, że był synem Klary z pierwszego małżeństwa, z Martinem Wohlgemuthem. Z Krzemieniewa pochodziły także jej siostry, Erna i Selma. Obie wyszły za braci Bähr i obie zginęły w getcie warszawskim. Selma urodziła się 11 sierpnia 1892 roku. Przy Ernie w opracowaniu wydrukowano rok 1990, co jest oczywistą pomyłką. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
+Arthur Wohlgemuth urodził się tutaj 25 listopada 1920 roku. Franz-Josef Wittstamm przypuszcza, że był synem Klary z pierwszego małżeństwa, z Martinem Wohlgemuthem. Z Krzemieniewa pochodziły także jej siostry, Erna i Selma. Obie wyszły za braci Bähr i obie zginęły w getcie warszawskim. Selma urodziła się 11 sierpnia 1892 roku. Erna urodziła się 22 czerwca 1890 roku. [295](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) W opracowaniu wydrukowano przy niej przez pomyłkę rok 1990. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/)
+
+Mężowie Selmy i Erny, Sally i Leo Bährowie, urodzili się w [Lędyczku](https://adamzorib.github.io/ledyczek/#bahr1940). [295](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) W maju 1939 roku obie rodziny mieszkały w [Czarnem](https://adamzorib.github.io/czarne/miasto/). [47](https://spurenimvest.de/2024/03/09/gerwin-klara/) Ich córki, Henny i Edith, pracowały w Szczecinie jako pomoce domowe. W lutym 1940 roku wywieziono je stamtąd pod Lublin. Ostatni ślad po nich to dopisek na liście: „wysiedlona, kwiecień 1942”. [296](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
 Rodziców Klary opracowanie nie zna. Tropem może być kupiec B. Freundlich, który w 1914 roku miał we wsi telefon. Nazwisko jest to samo, ale pokrewieństwa nic jeszcze nie potwierdza. Trzeba szukać w aktach urzędu stanu cywilnego Krummensee. [47](https://spurenimvest.de/2024/03/09/gerwin-klara/) [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up)
 
@@ -1245,6 +1247,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 IV 1939** — Aleja lipowa, dąb i plac kościelny w Krzemieniewie trafiają na listę pomników przyrody. [228](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
 
 **25 II 1945** — Radziecka 19. Armia dochodzi do linii przez Krummensee. [137](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
+**3 IV 1942** — Klara Gerwin z córką Hellą oraz Selma i Erna Bähr, wszystkie z Krzemieniewa, wywiezione do getta w Warszawie. [295](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html)
 
 **25 II 1945** — Zajęcie wsi według kalendarza z „Głosu Słupskiego”. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -2464,6 +2468,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 294. [„Dziennik Człuchowski”, wykaz lokali wyborczych](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82661) · PL  
    19 XI 2010, nr 46, s. 13. Lokale w gminie Czarne na wybory samorządowe. — Tekst rozpoznany maszynowo · XII 2026
+
+295. [Lista wywiezionych do Warszawy, 3 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) · DE  
+   Poz. 210, 214–216, 226 i 230: rodziny Bähr i Gerwin z Neuendorf. Lista odtworzona po latach. — Odczyt ze skanu · XII 2026
+
+296. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   Poz. 44 i 45: Henny i Edith Bähr, córki sióstr Freundlich. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
