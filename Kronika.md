@@ -779,6 +779,8 @@ W sierpniu 1968 roku partyjna gazeta wyliczyła, które gospodarstwa państwowe
 
 Wiosną 1969 roku w PGR Krzemieniewo budowano magazyny suszarni zielonek, w której suszono skoszoną trawę i lucernę na paszę. Pracowały tam brygady przedsiębiorstwa budowlanego z Człuchowa. W kwietniu gazeta wydrukowała zdjęcie z tej budowy. [238](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
+Jedną z tych brygad gazeta pochwaliła na początku kwietnia jako najwydajniejszą w przedsiębiorstwie. Pracowało w niej dziesięciu ludzi: murarze, tynkarze, cieśle, zbrojarze i betoniarze. Mieszkali w okolicach Czerska. „Gdy trzeba, pracujemy nawet po 14 godzin na dobę”, mówił brygadzista. Zarobek dzielili po równo. [301](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69727)
+
 Siedemnaście lat później gospodarstwo miało już osobny zespół obór na północ od wsi. Największa miała kształt litery H. Dalej, przy drodze, mapa z 1986 roku podpisuje mieszalnię pasz. [271](https://www.geoportal.gov.pl/pl/dane/mapy/) [Po oborach został zarośnięty prostokąt](https://adamzorib.github.io/czarne/rok-1986.html#krzemieniewo).
 
 Po wodę trzeba było sięgnąć bardzo głęboko. Pierwszą studnię PGR, na 125 metrów, wywiercono w 1968 roku. Druga, z 1973 roku, ma 129 metrów. Głębszej nie znaleźliśmy w żadnej wsi, która ma swoją kronikę w tej serii. [272](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
@@ -857,6 +859,12 @@ W listopadzie 2007 roku parafia świętowała sześćdziesiąt lat od poświęce
 
 Odbudowę zakończono w 2009 roku. Proboszcz mówił, że kościół postawiono „od fundamentów”. W środku pojawiły się nowa droga krzyżowa, oświetlenie i chór z emporą, którą też pomalowała Stanisława Sierant. Na remont czekał jeszcze dzwon z 1607 roku. W parafii było zameldowanych około 1100 osób, ale wielu wyjechało do pracy za granicę. Przed księdzem Klażyńskim proboszczami byli Stanisław Niewiński, od 1991 roku Bolesław Czapor i od 1994 roku Anatol Wołoszyn. [259](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
+### Różowy opłatek
+
+Przed Bożym Narodzeniem 2001 roku proboszcz Józef Klażyński opowiadał gazecie o opłatku. „Oznacza poczucie wielkiej wspólnoty”, mówił. Dziennikarz żałował, że zanika zwyczaj częstowania opłatkiem zwierząt. Dawniej, jak napisał, było to powszechne. Dla zwierząt wyrabiano nawet osobne opłatki, różowe. [303](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67624)
+
+Ksiądz spędził sześć lat w Szwecji, jako wikary przy katedrze w Sztokholmie. Tam na wigilijnym stole najważniejsza była szynka, a opłatkiem się nie dzielono. Robili to tylko Polacy i Chorwaci. Przybysze z Ameryki Łacińskiej zwyczaju nie znali, ale bardzo cenili sobie, gdy ksiądz przychodził do nich z opłatkiem. [303](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67624)
+
 ### Pierwsze miejsce w Bińczu
 
 „Zwyciężyło Krzemieniewo”. Taki tytuł znalazł się w gazecie 1 sierpnia 1988 roku. Na boisku w Bińczu rywalizowało dziewięć wsi. Były rzut lotką dla sołtysów, pchnięcie kulą, strzelanie z wiatrówki i sztafeta, a na koniec przeciąganie liny i cięcie bali. Drużynę z Krzemieniewa nazwano bezkonkurencyjną. Następne miejsca zajęły Wyczechy, Bińcze i Sokole. W zawodach strażackich miejscowa OSP była trzecia, za Wyczechami i Bińczem. [113](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
@@ -933,9 +941,15 @@ W marcu 2007 roku wieś znowu miała drużynę w klasie B. Nazywała się ZMW 
 
 Dwa lata później Krzemień grał w lidze powiatowej. W kwietniu 2009 roku tracił osiem punktów do prowadzącej drużyny ze Szczytna. [288](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82351) Kiedy przestał grać, nie wiemy.
 
+### Trzy godziny zbierania wrotyczu
+
+Latem 2006 roku trzej młodzi mieszkańcy Krzemieniewa zawieźli do skupu w [Skowarnkach](https://adamzorib.github.io/skowarnki/) kilkadziesiąt kilogramów wrotyczu, ziela o żółtych kwiatach. Zbierali go trzy godziny i dostali około dziewiętnastu złotych. „Jeśli trafi się na dobre miejsce, można nawet dość przyzwoicie zarobić”, mówili. [304](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
 ### Zawody na wodzie i na lądzie
 
 W 2000 roku Krzemieniewo wygrało turniej wsi, dlatego rok później było jego gospodarzem. W lipcu 2001 roku Rafał Żarnowski wygrał łowienie ryb w stawie, Alicja Gorgol rzut piłką lekarską, a Andrzej Broniewicz podnoszenie ciężarka i pchnięcie kulą. Wygrali zawodnicy Nadziejewa przed Wyczechami i gospodarzami. [69](https://bibliotekacyfrowa.eu/Content/7957/9423-0001.pdf#page=7)
+
+Na tym turnieju pierwszy raz zaśpiewało razem dwoje młodych ludzi z Człuchowa i Debrzna. Wybrali „Powiedz” zespołu Ich Troje i dostali burzę oklasków. Tydzień później stanęli do eliminacji telewizyjnej „Drogi do gwiazd”. [302](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
 650 lat od nadania ziemi świętowano w 2004 roku. Podczas jarmarku i festiwalu wystąpiło 213 wykonawców w 15 zespołach. Pierwszą nagrodę zdobyły „Pomorzanki” z Czarnego. Dopiero w styczniu 2006 roku prasa informowała o formalnej zmianie rodzaju miejscowości z osady na wieś. [70](https://bibliotekacyfrowa.eu/Content/490/523.pdf#page=16) [71](https://bibliotekacyfrowa.eu/Content/78243/85388.pdf#page=9) [72](https://bibliotekacyfrowa.eu/Content/30991/34682-0001.pdf#page=8)
 
@@ -964,6 +978,8 @@ W marcu 2009 roku gazeta podała, że dziewczęta z tej szkoły wygrały mistr
 Jesienią 2009 roku w szkole zabrakło uczniów. W środę 18 listopada na lekcje przyszło tylko 32 z 94 dzieci. W czwartej klasie nie było nikogo. Za zgodą kuratora lekcje na dwa dni odwołano. Gazeta pisała o grypie. Sanepid odpowiadał, że samej grypy zgłoszono niewiele, a dzieci miały głównie choroby do niej podobne. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465)
 
 W poniedziałek przyszło już 70 uczniów, we wtorek 74. Stracone lekcje miały być odrobione w dwie soboty. [292](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+
+W piątek 29 stycznia 2010 roku dzieci zatrzymał śnieg. Kierowca autobusu nie chciał jechać po zasypanej drodze i na lekcjach zabrakło kilkanaściorga uczniów. Burmistrz Jan Zieniuk przyznał mu rację. Między Krzemieniewem a Sierpowem nie dało się przejechać. [305](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) W grudniu tego samego roku dyrektor powiatowych dróg wspominał, że na trasie z Czarnego przez Krzemieniewo do Domisławia bywały zaspy na półtora metra. [306](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82663)
 
 ### Sześć nazw w jednym statucie
 
@@ -1294,6 +1310,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1968** — Pierwsza studnia PGR, 125 metrów. [272](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
 
+**3 IV 1969** — Gazeta chwali brygadę, która stawia magazyny w PGR Krzemieniewo. [301](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69727)
+
 **1970** — W opisie gminy wieś ma 448 mieszkańców. [1](https://czarne.pl/solestwo-krzemieniewo.html)
 
 **1970** — Z 1185 hektarów ziemi ornej 340 ma klasę III. Rolnicy uprawiają 157 hektarów. [266](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
@@ -1342,6 +1360,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 2001** — Gotowa dokumentacja sali i zapowiedź przetargu. [93](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
 
+**21 XII 2001** — Proboszcz opowiada gazecie o opłatku i o Wigilii w Szwecji. [303](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67624)
+
 **II 2002** — Koniec remontu dachu kościoła. Wcześniej jego ciężar rozpychał ściany. [246](https://bibliotekacyfrowa.eu/Content/67390/PDF/74115.pdf#page=2)
 
 **1 III 2002** — Informacja o utworzeniu koła ZMW. [94](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=6)
@@ -1360,6 +1380,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **lato 2006** — Otwarcie nowego boiska i mecz żonatych z Krzemieniewa i Wyczech. [286](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81623)
 
+**VIII 2006** — Trzej młodzi z Krzemieniewa sprzedają w Skowarnkach wrotycz. [304](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
 **IX 2006** — Gminne dożynki w Krzemieniewie po suchym lecie. [252](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13)
 
 **XII 2006** — Mikołajkowa Spartakiada w szkole, jedyna w województwie. [253](https://bibliotekacyfrowa.eu/Content/82034/89349.pdf#page=12)
@@ -1377,6 +1399,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1998–2009** — Odbudowa kościoła. Proboszcz: „od fundamentów”. [259](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
 **18 XI 2009** — Do szkoły przychodzi 32 z 94 uczniów. Lekcje zawieszono na dwa dni. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465)
+
+**29 I 2010** — Zasypana droga do Sierpowa. W szkole brakuje kilkanaściorga dzieci. [305](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
 **XI 2010** — Klub Animacji Społecznej w Krzemieniewie jest już lokalem wyborczym. [294](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82661)
 
@@ -2496,6 +2520,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 300. [Berliner Börsen-Zeitung, 29 X 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) · DE  
    S. 4: „Büttner aus Krummensee” sprzedaje majątek Buchholz. — Odczyt ze skanu · XII 2026
+
+301. [„Głos Słupski”, 3 IV 1969, nr 80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69727) · PL  
+   S. 5: o przedsiębiorstwie, które budowało dla pegeerów powiatu człuchowskiego, i o brygadzie pracującej w PGR Krzemieniewo. — Tekst rozpoznany maszynowo · XII 2026
+
+302. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) · PL  
+   S. 5: rozmowa z duetem, który pierwszy raz zaśpiewał razem na turnieju wsi w Krzemieniewie. — Tekst rozpoznany maszynowo · XII 2026
+
+303. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67624) · PL  
+   S. 8: „Łamiąc się chlebem”, rozmowa z ks. Józefem Klażyńskim. — Odczyt ze skanu · XII 2026
+
+304. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
+   S. 12: reportaż ze Skowarnek, w nim trzej zbieracze wrotyczu z Krzemieniewa. — Tekst rozpoznany maszynowo · XII 2026
+
+305. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) · PL  
+   S. 1: odwołane lekcje i zasypane drogi w powiecie. — Tekst rozpoznany maszynowo · XII 2026
+
+306. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 XII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82663) · PL  
+   S. 3: „Znowu nas zawieje i zasypie?”, dyrektor powiatowych dróg o najtrudniejszych odcinkach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
