@@ -378,7 +378,9 @@ W 1911 roku gdański almanach szkolny umieścił Krummensee wśród szkół z 
 
 W lutym 1913 roku do Krummensee powołano początkującego nauczyciela Drawerta. Imienia gazeta nie podała. [225](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_044_168290/page/n5/mode/2up)
 
-Czterdzieści lat po wykazie z 1887 roku szkoła miała jedną klasę, a dzieci było już mniej niż połowa. 1 maja 1927 roku naliczono ich 45, 23 chłopców i 22 dziewczynki. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+We wrześniu 1920 roku uczył tu Rekow. Przez berlińską gazetę szukał od zaraz uczciwej dziewczyny albo bezdzietnej wdowy, która poprowadzi mu małe gospodarstwo domowe. Nazwę wsi wydrukowano z błędem, jako Keumensee, ale poczta Domslaff pasuje do Krzemieniewa. [283](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RPGSQGMYBDAH7Y6FQJ6LLLCDP3GPSVSX?issuepage=4)
+
+Czterdzieści lat po wykazie z 1887 roku szkoła miała jedną klasę, a dzieci było już mniej niż połowa. 1 maja 1927 roku naliczono ich 45, 23 chłopców i 22 dziewczynki. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ![Nauczyciel, pastor i patron](assets/pom91.jpg)
 
@@ -500,15 +502,33 @@ W latach 1917–1918 w wykazie członków Towarzystwa Naukowego w Toruniu prz
 
 ### Büttner przejmuje dobra
 
+Wiosną 1911 roku dwór był na sprzedaż. W ogłoszeniu wyliczono 2035 mórg, w tym około 1380 mórg pól i 500 mórg lasu. Dom miał piętnaście pokojów, obok był park. Do majątku należały gorzelnia, mleczarnia parowa i gospoda. Właściciel był też patronem szkoły i kościoła. Trzymano 26 koni, 70 sztuk bydła, 380 owiec i 70 świń. Kupujący musiał od razu wpłacić 400 000 marek. [276](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QA3SIVLKYIGOPRV3OG3IYYZOCUX3EDN3?issuepage=16)
+
+![Dwór na sprzedaż](assets/dwor1911.webp)
+
+Ogłoszenie z 26 kwietnia 1911 roku. Crummensee to dawna pisownia niemieckiej nazwy Krzemieniewa. [276](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QA3SIVLKYIGOPRV3OG3IYYZOCUX3EDN3?issuepage=16)
+
+Pod koniec sierpnia 1912 roku berlińska gazeta podała, że rodzina Stendell sprzedała Krummensee razem z folwarkiem Amalienruh. Było to około 3000 mórg za 1 115 000 marek. Nabywcy nie wymieniono. [277](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HHMA5J24MTGIMEXFYYWO6ZT2H72EVPF?issuepage=25) Według książki adresowej z 1903 roku oba majątki miały razem 1012 hektarów, czyli prawie 4000 mórg. [121](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
 W grudniu 1912 roku prasa podała, że Wilhelm Büttner sprzedał w Buchholz czterystumorgowe gospodarstwo za 200 tysięcy marek i przejmuje dobra Krummensee. Nazwisko zostało tu na dłużej. W wykazie z 1922 roku przy majątku liczącym 524 hektary figuruje Wilhelm Buettner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 ![Zmiana właściciela w grudniu 1912 roku](assets/buettner12.jpg)
 
 Ostatnie zdanie mówi o przejęciu dóbr Krummensee. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
 
+W styczniu 1913 roku ziemię sprzedawał też Czeczynski. Miał we wsi 345 mórg, wodociąg, parową młocarnię i budynki murowane oprócz stodoły. Sprzedażą zajął się Max Sorgatz, kupiec z Flatow, dzisiejszego Złotowa. Zaprosił chętnych na sobotę 1 lutego 1913 roku w południe do gospody Freundlicha. Można było kupić całość albo część. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=14)
+
+W lipcu gazeta podała, że Sorgatz sprzedał 180 mórg z zabudowaniami za około 100 000 marek. Kupił je Rahnenführer ze Schwente. Resztę dzielono na części. [280](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSC5RNRWCGX5HYZZLEBZGRRL32NSIKJL?issuepage=3) Czeczynskiego może dotyczyć wiadomość z maja. Rolnik Leo Czescynski z Krummensee kupił wtedy gospodarstwo pod Ratzebuhr, dzisiejszym Okonkiem, podobno za 148 000 marek. [279](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EF3B44LV4HBFIDC5XVZQR2H72LCCTWDO?issuepage=14)
+
+### Dwaj zabici w marcu 1920 roku
+
+W połowie marca 1920 roku w majątku Krummensee zastrzelono w nocy dwóch mężczyzn. Carl Buettner miał 28 lat i był jedynym synem właściciela. Dr Fritz Krensel, lekarz, miał 44 lata i był jego szwagrem. Zostawił żonę Luise i małego syna. W zawiadomieniu z 16 marca rodzina napisała, że zginęli z ręki mordercy, kiedy bronili bliskich. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MHWFK3SDUF52X5TX5BFSGFYYG3OFQOY2?issuepage=4)
+
+Pod koniec maja ta sama gazeta podała więcej. Obu miano zastrzelić w ogrodzie dworu, po zebraniu robotników majątku. [282](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MCHTDXY2BVVUVAEVSIJTEWQJ5WFOM7XK?issuepage=2) Gazeta była po stronie właścicieli ziemskich. W artykule stoi też, że miejscowi przywódcy związku robotników rolnych podburzają ludzi w powiecie i stawiają coraz nowe żądania. [282](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MCHTDXY2BVVUVAEVSIJTEWQJ5WFOM7XK?issuepage=2) Sprawców nie wskazano. Kto strzelał i czy kogoś skazano, nie wiemy.
+
 ### Twaróg, sery i trzydzieści pięć świń
 
-W sierpniu 1913 roku P. Brämer z Crummensee ogłosił w gazecie mleczarskiej, że może sprzedać jeszcze trzy do czterech cetnarów twarogu tygodniowo, czyli od 150 do 200 kilogramów. Nieznajomym wysyłał próbkę tylko za zaliczeniem. To najstarszy ślad mleczarni w Krzemieniewie, jaki znamy. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up)
+W sierpniu 1913 roku P. Brämer z Crummensee ogłosił w gazecie mleczarskiej, że może sprzedać jeszcze trzy do czterech cetnarów twarogu tygodniowo, czyli od 150 do 200 kilogramów. Nieznajomym wysyłał próbkę tylko za zaliczeniem. [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up) Mleczarnia była tu już wcześniej. W 1911 roku mleczarnia parowa należała do majątku. [276](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QA3SIVLKYIGOPRV3OG3IYYZOCUX3EDN3?issuepage=16)
 
 ![Twaróg z Crummensee](assets/braemer13.webp)
 
@@ -1160,7 +1180,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1911** — Rudolf Hundt opisuje wzgórza i skamieniałości koło wsi. [223](https://archive.org/details/schriftende1319111914natu/page/n422/mode/2up)
 
+**IV 1911** — Dwór z gorzelnią, mleczarnią i gospodą na sprzedaż. [276](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QA3SIVLKYIGOPRV3OG3IYYZOCUX3EDN3?issuepage=16)
+
+**VIII 1912** — Rodzina Stendell sprzedaje Krummensee i Amalienruh. [277](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HHMA5J24MTGIMEXFYYWO6ZT2H72EVPF?issuepage=25)
+
 **XII 1912** — Dobra przejmuje Büttner. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up)
+
+**1 II 1913** — Zapowiedziana sprzedaż ziemi Czeczynskiego w gospodzie Freundlicha. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=14)
 
 **II 1913** — Do szkoły powołano nauczyciela Drawerta. [225](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_044_168290/page/n5/mode/2up)
 
@@ -1171,6 +1197,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1918** — Na listach strat 28 wpisów o śmierci żołnierzy urodzonych w Krummensee. [142](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **XI 1919** — Otto Schulz chce ustawić w mleczarni silnik elektryczny. [128](https://archive.org/details/molkereizeitung332unse/page/n435/mode/1up)
+
+**III 1920** — W majątku zastrzelono syna i zięcia właściciela. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MHWFK3SDUF52X5TX5BFSGFYYG3OFQOY2?issuepage=4)
+
+**IX 1920** — Nauczyciel Rekow szuka gospodyni. [283](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RPGSQGMYBDAH7Y6FQJ6LLLCDP3GPSVSX?issuepage=4)
 
 **IV 1922** — Ogłoszenie mleczarni podpisuje Aug. Bentler. [133](https://archive.org/details/molkereizeitung361unse/page/n619/mode/1up)
 
@@ -1501,7 +1531,7 @@ Im Steuerregister von 1570 heißt der Ort Krommesehe. Joannes Kleist zahlte für
 
 Im westpreußischen Katasterindex von 1772/73 findet man den Ort als Crummensee. Die Einträge unter Brunmunsie könnten sich ebenfalls auf Krummensee beziehen. Zahlreiche Namen stimmen überein. Bei der Volkszählung von 1885 wurden die Landgemeinde (279 Einwohner) und der Gutsbezirk (262) getrennt erfasst. [13](https://www.odessa3.org/collections/land/wprussia/) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [35](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Seit dem 1. Juni 1884 hatte Crummensee eine Postagentur, seit September auch den Telegraphen. Der Rittergutsbesitzer Wilhelm Stendell starb am 16. Juni 1897. Amalienruh wurde 1898 ein eigener Gutsbezirk, und Ende 1912 übernahm Wilhelm Büttner das Gut Krummensee. Die Dampfmolkerei Crummensee ist durch Anzeigen von 1913 bis 1923 belegt. Auf dem Leitungsplan des Elektrizitätswerks Vangerow-Breitenfelde, der den Stand vom 1. Juli 1906 zeigt, ist bei Krummensee kein Transformator eingezeichnet. [136](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up) [134](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up) Im Oktober 1914 hatte der Kaufmann B. Freundlich in Crummensee die Rufnummer 2 im Netz Domslaff. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up) Im Reichstelefonbuch von 1942 stehen Buettner und die Gutsverwaltung Amalienruh unter Domslaff. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up) [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [110](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+Seit dem 1. Juni 1884 hatte Crummensee eine Postagentur, seit September auch den Telegraphen. Der Rittergutsbesitzer Wilhelm Stendell starb am 16. Juni 1897. Amalienruh wurde 1898 ein eigener Gutsbezirk, und Ende 1912 übernahm Wilhelm Büttner das Gut Krummensee. Die Dampfmolkerei Crummensee ist durch Anzeigen von 1911 bis 1923 belegt. Auf dem Leitungsplan des Elektrizitätswerks Vangerow-Breitenfelde, der den Stand vom 1. Juli 1906 zeigt, ist bei Krummensee kein Transformator eingezeichnet. [136](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) [123](https://archive.org/details/molkereizeitung272unse/page/n258/mode/1up) [134](https://archive.org/details/molkereizeitung371unse/page/n67/mode/1up) Im Oktober 1914 hatte der Kaufmann B. Freundlich in Crummensee die Rufnummer 2 im Netz Domslaff. [126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n100/mode/1up) Im Reichstelefonbuch von 1942 stehen Buettner und die Gutsverwaltung Amalienruh unter Domslaff. [102](https://archive.org/details/pbc.gda.pl.Nr_23_76272/page/n1/mode/1up) [103](https://archive.org/details/pbc.gda.pl.Nr_38_76295/page/n4/mode/1up) [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515/page/n3/mode/1up) [107](https://archive.org/details/pbc.gda.pl.Nr_24_76066/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1/mode/1up) [110](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
 1863 wollte der Bauer Carl Mix auf seinem Land einen Ziegelbrennofen anlegen. Seit November 1883 war der Lehrer Steinhaus Standesbeamter des Bezirks Krummensee. In den deutschen Verlustlisten des Ersten Weltkriegs beziehen sich 108 Einträge auf Krummensee im Kreis Schlochau, 28 davon melden einen Todesfall. Angegeben ist in der Regel der Geburtsort. [139](https://archive.org/details/pbc.gda.pl.Nr_28_74864/page/n6/mode/1up) [141](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) [142](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -2339,6 +2369,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 275. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 51, i s. 488–489, nr 135 „Krummensee”: gmina 238 osób, obszar dworski 253, razem 51 domów; w 1867 roku 252 i 322 osoby. Obszar dworski stoi na obrazie 502. — Odczyt ze skanu · XII 2026
+
+276. [Deutsche Tageszeitung, 26 IV 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QA3SIVLKYIGOPRV3OG3IYYZOCUX3EDN3?issuepage=16) · DE  
+   S. 16, ogłoszenie: „Brennereirittergut Crummensee”, 2035 mórg, gorzelnia, mleczarnia parowa i gospoda. — Odczyt ze skanu · XII 2026
+
+277. [Berliner Tageblatt, 28 VIII 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HHMA5J24MTGIMEXFYYWO6ZT2H72EVPF?issuepage=25) · DE  
+   S. 25: rodzina Stendell sprzedaje Krummensee z folwarkiem Amalienruh za 1 115 000 marek. — Odczyt ze skanu · XII 2026
+
+278. [Deutsche Tageszeitung, 27 I 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=14) · DE  
+   S. 14, ogłoszenie Maxa Sorgatza z Flatow o sprzedaży gospodarstwa Czeczynskiego w częściach. — Odczyt ze skanu · XII 2026
+
+279. [Deutsche Tageszeitung, 21 V 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EF3B44LV4HBFIDC5XVZQR2H72LCCTWDO?issuepage=14) · DE  
+   S. 14: Leo Czescynski z Krummensee kupuje gospodarstwo Dahlkego pod Ratzebuhr. — Odczyt ze skanu · XII 2026
+
+280. [Königsberger Hartungsche Zeitung, 18 VII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSC5RNRWCGX5HYZZLEBZGRRL32NSIKJL?issuepage=3) · DE  
+   S. 3: Sorgatz sprzedaje 180 mórg z budynkami Rahnenführerowi ze Schwente. — Odczyt ze skanu · XII 2026
+
+281. [Deutsche Tageszeitung, 27 III 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MHWFK3SDUF52X5TX5BFSGFYYG3OFQOY2?issuepage=4) · DE  
+   S. 4, zawiadomienie o śmierci Carla Buettnera i dr. Fritza Krensela, Crummensee, 16 III 1920. — Odczyt ze skanu · XII 2026
+
+282. [Deutsche Tageszeitung, 27 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MCHTDXY2BVVUVAEVSIJTEWQJ5WFOM7XK?issuepage=2) · DE  
+   S. 2, przegląd zajść w majątkach. W Crummensee po zebraniu robotników zastrzelono syna i zięcia właściciela. — Odczyt ze skanu · XII 2026
+
+283. [Berliner Abendpost, 14 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RPGSQGMYBDAH7Y6FQJ6LLLCDP3GPSVSX?issuepage=4) · DE  
+   S. 4, ogłoszenie nauczyciela Rekowa. W druku „Keumensee, Post Domslaff”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
