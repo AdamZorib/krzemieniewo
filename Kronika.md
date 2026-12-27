@@ -300,7 +300,7 @@ W 1827 roku Krzemieniewo i Sierpowo weszły w skład ewangelickiej parafii w�
 
 ### Remont kościoła i pierwsze organy
 
-Jesienią 1866 roku pastorem w Lędyczku został Gustav Daniel Natango Hartwich, wcześniej rektor w Mewe, dzisiejszym Gniewie. [185](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) W 1871 roku ze zborem w Krzemieniewie związano na stałe również ewangelików ze Skowarnek. Dwa lata później odnowiono wnętrze. Stendell, patron kościoła, dał cały materiał, a Holtz ze Skowarnek 50 talarów. Resztę pokryła gmina kościelna, sięgając także po około 200 talarów z majątku kościoła. Patron i gmina sprawili przy tym za 380 talarów pierwsze organy. Stendellowie i Holtzowie podarowali też brązowy żyrandol, alabastrowy krzyż na ołtarz, nakrycie na naczynia do komunii i srebrny dzbanek. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+Jesienią 1866 roku pastorem w Lędyczku został Gustav Daniel Natango Hartwich, wcześniej rektor w Mewe, dzisiejszym Gniewie. [185](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) W maju 1869 roku gazeta pochwaliła go, bo na zjazd nauczycieli do Berlina miał jechać ze [wszystkimi nauczycielami z parafii](https://adamzorib.github.io/ledyczek/#berlin1869). [308](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) W 1871 roku ze zborem w Krzemieniewie związano na stałe również ewangelików ze Skowarnek. Dwa lata później odnowiono wnętrze. Stendell, patron kościoła, dał cały materiał, a Holtz ze Skowarnek 50 talarów. Resztę pokryła gmina kościelna, sięgając także po około 200 talarów z majątku kościoła. Patron i gmina sprawili przy tym za 380 talarów pierwsze organy. Stendellowie i Holtzowie podarowali też brązowy żyrandol, alabastrowy krzyż na ołtarz, nakrycie na naczynia do komunii i srebrny dzbanek. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
 ![Trzy okna](assets/foto8.webp)
 
@@ -425,6 +425,8 @@ W samym jeziorze zanotował grzybienie białe. Tego samego dnia w wąwozie przy 
 ### Droga z jarmarku
 
 22 października 1888 roku mieszkanka Krummensee, w gazecie „Frau H.”, była z dwunastoletnim synem na jarmarku w Hammerstein. Pod wieczór ruszyła do domu sama. Chłopiec miał wrócić z wujem. Niedaleko za miastem została napadnięta i zamordowana. Mąż wyszedł z synem na poszukiwania o jedenastej w nocy. Nad ranem znalazł jej ciało w rowie przy szosie. Nie ustaliliśmy, czy wykryto sprawcę. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690457/page/n2/mode/1up)
+
+Gazeta z Torunia powtórzyła za gdańską inną wersję. Ciało mieli znaleźć rano robotnicy, przy stodołach koło nowego mostu kolejowego. Kobieta była żoną robotnika dniówkowego i została uduszona. Zabrano jej 90 marek w złocie i srebrze. Świadkowie widzieli wcześniej u niej te pieniądze. 25 października nie było jeszcze śladu sprawcy. W tej gazecie jej nazwisko zaczyna się na K., a nie na H. [307](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_254_153959/page/n1)
 
 Pół roku później w jeziorze koło Schönwerder, dzisiejszych Skowarnek, znaleziono ciało robotnika Bösego z Krummensee. Zimą pracował w lasach bärenwaldzkich i nagle zniknął. Ślady miały wskazywać, że najpierw go zakopano, a potem wrzucono do wody. Także tu nie znamy wyniku śledztwa. Gazeta nie łączyła obu spraw. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
 
@@ -2500,6 +2502,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 306. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 XII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82663) · PL  
    S. 3: „Znowu nas zawieje i zasypie?”, dyrektor powiatowych dróg o najtrudniejszych odcinkach. — Tekst rozpoznany maszynowo · XII 2026
+
+307. [„Thorner Presse”, nr 254, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_254_153959/page/n1) · DE  
+   S. 2, wiadomość z Czarnego z 25 października, za „Danziger Zeitung”: zabójstwo mieszkanki Krummensee wracającej z jarmarku. — Odczyt ze skanu · XII 2026
+
+308. [„Danziger Zeitung”, nr 5446, 12 V 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) · DE  
+   Zapowiedź zjazdu nauczycieli w Berlinie: z parafii w Lędyczku mają jechać wszyscy z pastorem Hartwichem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
