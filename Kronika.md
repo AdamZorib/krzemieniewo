@@ -26,6 +26,8 @@ O czasach książęcych wiadomo tyle: do początku XIV wieku okolicą zarządza�
 
 Winrich von Kniprode nadał Hermanowi Schutsakowi i jego spadkobiercom ziemię na prawie chełmińskim. Dostali 64 włóki razem z jeziorami, które leżały w granicach nadania. W zamian posiadacz miał stawać do służby wojskowej w zbroi i uczestniczyć w budowie, naprawianiu oraz burzeniu umocnień. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-47)
+
 ![Numer 47. Nadanie dla Hermana](assets/p80.jpg)
 
 Liczbę włók zapisano rzymskimi cyframi LXIIII. To strona wydania źródłowego z 1921 roku. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -38,7 +40,9 @@ Wśród świadków występują skarbnik Johan von Langerak i komtur człuchowsk
 
 ### Święto Jakuba, 25 lipca 1378
 
-Z nadwyżki gruntu, zwanej po niemiecku *Übermaß*, skorzystał Jakub Kruse. Komtur człuchowski Konrad von Walrode, znany też jako Konrad Wallenrod, dołączył mu dodatkowe włóki do starszego nadania. Powód podano wprost. Kruse służył zakonowi często i wiernie. Dodatkowa ziemia miała pomóc w wykonywaniu dotychczasowych obowiązków. Nie naliczono od nich nowej daniny w owsie, robocizny ani odrębnej służby. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+Z nadwyżki gruntu, zwanej po niemiecku *Übermaß*, skorzystał Jakub Kruse. Komtur człuchowski Konrad von Walrode, znany też jako Konrad Wallenrod, dołączył mu dodatkowe włóki do starszego nadania. Powód podano wprost. Kruse służył zakonowi często i wiernie. Dodatkowa ziemia miała pomóc w wykonywaniu dotychczasowych obowiązków. Nie naliczono od nich owsa zwanego niewieścim („vrowenhabir”), robocizny ani odrębnej służby. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [4](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-120)
 
 ![Numer 120. Ziemia po ponownym pomiarze](assets/p151.jpg)
 
@@ -254,7 +258,7 @@ Jest jeszcze jedno nazwisko. W 1857 roku dziennik urzędowy podał, że właśc
 
 Na początku lat siedemdziesiątych XIX wieku osuszano pola dóbr Breitenfelde i Crummensee. Budżety państwa na 1871 i 1872 rok wymieniają ten drenaż wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono, ile przypadło na Krzemieniewo i czy roboty ukończono, nie wiemy. [186](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [187](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [188](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
-W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie nadzorczej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) Mniej więcej w tym samym czasie zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. W 1901 roku okręgiem Krummensee kierowali ludzie z sąsiednich wsi. Naczelnikiem mianowano Retzlaffa z [Sokola](https://adamzorib.github.io/sokole/), a zastępcą Klamrotha z Domisławia. [219](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
+W styczniu 1870 roku właścicielem był już Wilhelm Stendell. Zasiadał wtedy w radzie nadzorczej spółdzielni „Der Landverband”. [198](https://www.digitale-sammlungen.de/de/view/bsb10486516?page=221) W marcu 1870 roku gazeta z Gdańska podała, że spółdzielnia ma 55 członków. Pożyczała pieniądze, przyjmowała oszczędności na procent i pośredniczyła na przykład w sprzedaży wełny. [310](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604397/page/n1) Zimą z 1869 na 1870 rok Stendell zapisał się na udziały w przyszłej kolei, na dwa tysiące talarów. Czy zapłacił, nie wiemy. [199](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Stendell był tu też w czerwcu 1874 roku. Gdańska gazeta wymieniła go wtedy wśród naczelników obwodów, których zaprzysiężono w powiecie człuchowskim. Taki naczelnik pilnował porządku i policji w kilku miejscowościach. Zapis brzmi „Stendell-Krummensee”. W 1901 roku okręgiem Krummensee kierowali ludzie z sąsiednich wsi. Naczelnikiem mianowano Retzlaffa z [Sokola](https://adamzorib.github.io/sokole/), a zastępcą Klamrotha z Domisławia. [219](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1/mode/1up)
 
 Jesienią 1874 roku ogłoszono podział powiatu na okręgi stanu cywilnego. W nich miano zapisywać urodzenia, śluby i zgony. Okręg numer 8 nazwano Krummensee, ale urzędnikiem został baron von Ledebur z Breitenfelde. Należały do niego też Domslaff, Schönwerder i Eggebrechtsmühle. [189](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -370,7 +374,7 @@ Własny obszar administracyjny zajmował 475 ha. [35](https://pbc.gda.pl/dlibra/
 
 ### Z dworu do buraków
 
-Część mieszkańców powiatu spędzała lato setki kilometrów od domu. Jeździli do Saksonii i okolic, do pracy przy burakach cukrowych. Po niemiecku nazywano to Sachsengängerei, po polsku „na saksy”. W 1888 roku wyjechało tak z powiatu człuchowskiego 2249 osób. Książka Karla Kaergera z 1890 roku podaje liczby dla poszczególnych miejscowości. Z gminy Krzemieniewo, w której mieszkało 279 osób, wyjeżdżała jedna. Z majątku, przy 262 mieszkańcach, aż osiem. [229](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+Część mieszkańców powiatu spędzała lato setki kilometrów od domu. Jeździli do Saksonii i okolic, do pracy przy burakach cukrowych. Po niemiecku nazywano to Sachsengängerei, po polsku „na saksy”. Już w grudniu 1877 roku gazeta pisała, że od kilku lat wiele kobiet z powiatu jeździ na lato i jesień do pracy w Saksonii. Z samej [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#saksy1877) wyjechało w poprzednim roku ponad osiemdziesiąt osób. [309](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81661341/page/n2) W 1888 roku wyjechało tak z powiatu człuchowskiego 2249 osób. Książka Karla Kaergera z 1890 roku podaje liczby dla poszczególnych miejscowości. Z gminy Krzemieniewo, w której mieszkało 279 osób, wyjeżdżała jedna. Z majątku, przy 262 mieszkańcach, aż osiem. [229](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 Wyjazdy zaczynały się 1 kwietnia. Grupa zbierała się na stacji kolejowej. Na wspólnie wynajętych wozach drabiniastych jechały ciężkie drewniane skrzynie i grube pierzyny dziewcząt, a obok nich lżejsze kosze i kufry mężczyzn. Podróżowano wagonami czwartej klasy, przez Berlin. Na miejscu czekał dom noclegowy, który nazywano koszarami. W tym, który Kaerger opisał dokładnie, było żelazne łóżko z siennikiem i wełniany koc. [230](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=52)
 
@@ -1110,7 +1114,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 II 1586** — Ordynacja Jakuba Tulichiusa dla Krzemieniewa i Łoży. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
-**3 IV 1589** — Ordynacja Johanna Bornego dla tych samych kościołów. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+**3 IV 1589** — Ordynacja Johanna Bornego dla Krzemieniewa i Łoży. [147](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
 **1617** — Kościół zaliczony do dekanatu w Czarnem. [161](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
@@ -2509,6 +2513,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 308. [„Danziger Zeitung”, nr 5446, 12 V 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) · DE  
    Zapowiedź zjazdu nauczycieli w Berlinie: z parafii w Lędyczku mają jechać wszyscy z pastorem Hartwichem. — Odczyt ze skanu · XII 2026
 
+309. [„Danziger Zeitung”, nr 10708, 15 XII 1877, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81661341/page/n2) · DE  
+   S. 3, przedruk z gazety „W. V.”: „gorączka wychodźcza” w powiecie człuchowskim i osiemdziesiąt osób ze Stegers. — Odczyt ze skanu · XII 2026
+
+310. [„Danziger Zeitung”, nr 5975, 19 III 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604397/page/n1) · DE  
+   S. 2–3, list z Człuchowa z 18 marca: spółdzielnia „Landverband”, jej zadania i 55 członków. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Dzieci i otoczenie są wyobrażone. Cztery zdjęcia i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Ruthenberg ze zbiorów IfL w Lipsku, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Dzieci i otoczenie są wyobrażone. Cztery zdjęcia i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Ruthenberg ze zbiorów IfL w Lipsku, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Krzemieniewa, w: Ziemia Czarne, https://adamzorib.github.io/krzemieniewo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
