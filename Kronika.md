@@ -432,7 +432,7 @@ W maju 1890 roku gazeta z Elbląga podała wyrok sądu wojskowego. Muszkieter Fe
 
 ### Aleja lipowa i dziedziniec
 
-Gmina opisuje parterowy murowany dwór z połowy XIX wieku, do którego wiodła aleja lipowa. W programie opieki nad zabytkami pojawia się pałac z 1889 roku i pozostałości założenia po północnej stronie wsi. Nie wiadomo, czy druga data oznacza przebudowę, czy budowę kolejnej siedziby. [1](https://czarne.pl/solestwo-krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+Gmina opisuje parterowy murowany dwór z połowy XIX wieku, do którego wiodła aleja lipowa. W programie opieki nad zabytkami pojawia się pałac z 1889 roku i pozostałości założenia po północnej stronie wsi. Nie wiadomo, czy druga data oznacza przebudowę, czy budowę kolejnej siedziby. Według tego samego programu z pałacu zostały w 2015 roku ruiny murów i szkielet dachu, a park zniszczyła głównie wycinka starych drzew. [1](https://czarne.pl/solestwo-krzemieniewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ![Zespół majątku](assets/plan33.jpg)
 
@@ -500,7 +500,7 @@ Osobny wiersz w spisie, te same miejscowości w rubrykach dotyczących kościo
 
 Na niemieckiej mapie można mieszkać w *Amalienruh*, a w spisie figurować pod Krummensee. Tak jest z Malinowem. Gminny opis dawnego majątku wymienia trzy sąsiadujące ze sobą części. Do pałacu przylegał park, obok było podwórze gospodarcze, a rodziny pracowników mieszkały w osobnej kolonii. Wiek najstarszego ze wskazanych budynków gospodarczych, obory, określono datą 1880. [40](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-W czerwcu 1998 roku w pałacu mieszkała już tylko jedna rodzina. [67](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6) Późniejszy opis konserwatorski mówi o pojedynczych zagrodach dawnej kolonii. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+W czerwcu 1998 roku w pałacu mieszkała już tylko jedna rodzina. [67](https://bibliotekacyfrowa.eu/Content/13509/7805-0001.pdf#page=6) Późniejszy opis konserwatorski mówi o pojedynczych zagrodach dawnej kolonii. Z pałacu zostały ruiny ścian w zaniedbanym parku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ![Trzy części Malinowa](assets/malinowo16.jpg)
 
