@@ -977,7 +977,7 @@ Staw pozostał wspólną sprawą. W 2020 roku odmulono go z funduszu sołeckie
 
 ### Woda koloru herbaty i oczyszczalnia
 
-Latem 2007 roku z kranów w Krzemieniewie leciała woda koloru herbaty. Miała smak żelaza. Proboszcz mówił gazecie, że trwa to od roku. Żelaza było dwa razy więcej, niż dopuszczała norma, ale sanepid uznał, że zdrowiu to nie zagraża. Wodociąg miał ponad trzydzieści lat. Prowadziła go spółdzielnia mieszkaniowa „Nowość” z Kijna. Burmistrz proponował, żeby przejęła go gmina. [255](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
+Latem 2007 roku z kranów w Krzemieniewie leciała woda koloru herbaty. Miała smak żelaza. Proboszcz mówił gazecie, że trwa to od roku. Żelaza było dwa razy więcej, niż dopuszczała norma, 0,4 miligrama zamiast 0,2, ale sanepid uznał, że zdrowiu to nie zagraża. Wodociąg miał ponad trzydzieści lat. Prowadziła go spółdzielnia mieszkaniowa „Nowość” z Kijna. Burmistrz proponował, żeby przejęła go gmina. [255](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
 
 Dwa tygodnie później odpowiedziała spółdzielnia. Jej przedstawicielka, Halina Wnuk, mówiła, że sieć płucze się w każdy poniedziałek, a skarg nie było. Przypuszczała, że zażelaziony jest tylko odcinek prowadzący do plebanii. [256](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3)
 
